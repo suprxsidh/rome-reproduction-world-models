@@ -1,0 +1,244 @@
+{
+ "model": "ball_simple_s0",
+ "layer": 1,
+ "train": {
+  "steps": 400,
+  "bs": 64
+ },
+ "summary": {
+  "unedited": {
+   "n_keys": 400.0,
+   "next_state": 0.0,
+   "y_vy": 0.0,
+   "x_vx": 0.9986,
+   "dream10": 0.0,
+   "dream50": 0.0
+  },
+  "rome_broad": {
+   "n_keys": 400.0,
+   "fit_nll": 5.8649,
+   "next_state": 0.0,
+   "y_vy": 0.0,
+   "x_vx": 0.9931,
+   "dream10": 0.0,
+   "dream50": 0.0
+  },
+  "multikey_lam0.1": {
+   "n_keys": 400.0,
+   "fit_nll": 0.0454,
+   "rank": 64.0,
+   "next_state": 0.1096,
+   "y_vy": 0.1134,
+   "x_vx": 0.9711,
+   "dream10": 0.0,
+   "dream50": 0.0
+  },
+  "multikey_lam1.0": {
+   "n_keys": 400.0,
+   "fit_nll": 0.0454,
+   "rank": 64.0,
+   "next_state": 0.0429,
+   "y_vy": 0.0429,
+   "x_vx": 0.9981,
+   "dream10": 0.0,
+   "dream50": 0.0
+  },
+  "multikey_lam10.0": {
+   "n_keys": 400.0,
+   "fit_nll": 0.0454,
+   "rank": 64.0,
+   "next_state": 0.0,
+   "y_vy": 0.0,
+   "x_vx": 0.9984,
+   "dream10": 0.0,
+   "dream50": 0.0
+  },
+  "lora_r1": {
+   "n_keys": 400.0,
+   "train_loss": 2.324,
+   "next_state": 0.0,
+   "y_vy": 0.0,
+   "x_vx": 0.9831,
+   "dream10": 0.0,
+   "dream50": 0.0
+  },
+  "lora_r2": {
+   "n_keys": 400.0,
+   "train_loss": 2.0695,
+   "next_state": 0.0001,
+   "y_vy": 0.0001,
+   "x_vx": 0.994,
+   "dream10": 0.0,
+   "dream50": 0.0
+  },
+  "lora_r4": {
+   "n_keys": 400.0,
+   "train_loss": 1.573,
+   "next_state": 0.0114,
+   "y_vy": 0.0119,
+   "x_vx": 0.9783,
+   "dream10": 0.0,
+   "dream50": 0.0
+  },
+  "lora_r8": {
+   "n_keys": 400.0,
+   "train_loss": 1.2111,
+   "next_state": 0.0657,
+   "y_vy": 0.0663,
+   "x_vx": 0.984,
+   "dream10": 0.0,
+   "dream50": 0.0
+  },
+  "lora_r16": {
+   "n_keys": 400.0,
+   "train_loss": 1.004,
+   "next_state": 0.1039,
+   "y_vy": 0.104,
+   "x_vx": 0.9899,
+   "dream10": 0.0,
+   "dream50": 0.0
+  },
+  "steer": {
+   "n_keys": 400.0,
+   "train_loss": 3.288,
+   "next_state": 0.0,
+   "y_vy": 0.0,
+   "x_vx": 0.958,
+   "dream10": 0.0,
+   "dream50": 0.0
+  },
+  "finetune": {
+   "n_keys": 400.0,
+   "train_loss": 0.1252,
+   "next_state": 0.8563,
+   "y_vy": 0.8576,
+   "x_vx": 0.9984,
+   "dream10": 0.22,
+   "dream50": 0.005
+  }
+ },
+ "rows": [
+  {
+   "method": "unedited",
+   "n_keys": 400,
+   "next_state": 0.0,
+   "y_vy": 0.0,
+   "x_vx": 0.9985714554786682,
+   "dream10": 0.0,
+   "dream50": 0.0
+  },
+  {
+   "method": "rome_broad",
+   "n_keys": 400,
+   "fit_nll": 5.864912509918213,
+   "next_state": 0.0,
+   "y_vy": 0.0,
+   "x_vx": 0.99314284324646,
+   "dream10": 0.0,
+   "dream50": 0.0
+  },
+  {
+   "method": "multikey_lam0.1",
+   "n_keys": 400,
+   "fit_nll": 0.04544292762875557,
+   "rank": 64,
+   "next_state": 0.1095714271068573,
+   "y_vy": 0.11342857033014297,
+   "x_vx": 0.9711428284645081,
+   "dream10": 0.0,
+   "dream50": 0.0
+  },
+  {
+   "method": "multikey_lam1.0",
+   "n_keys": 400,
+   "fit_nll": 0.04544292762875557,
+   "rank": 64,
+   "next_state": 0.04285714402794838,
+   "y_vy": 0.04285714402794838,
+   "x_vx": 0.9981428384780884,
+   "dream10": 0.0,
+   "dream50": 0.0
+  },
+  {
+   "method": "multikey_lam10.0",
+   "n_keys": 400,
+   "fit_nll": 0.04544292762875557,
+   "rank": 64,
+   "next_state": 0.0,
+   "y_vy": 0.0,
+   "x_vx": 0.9984285831451416,
+   "dream10": 0.0,
+   "dream50": 0.0
+  },
+  {
+   "method": "lora_r1",
+   "n_keys": 400,
+   "train_loss": 2.324,
+   "next_state": 0.0,
+   "y_vy": 0.0,
+   "x_vx": 0.9831428527832031,
+   "dream10": 0.0,
+   "dream50": 0.0
+  },
+  {
+   "method": "lora_r2",
+   "n_keys": 400,
+   "train_loss": 2.0695,
+   "next_state": 0.0001428571413271129,
+   "y_vy": 0.0001428571413271129,
+   "x_vx": 0.9940000176429749,
+   "dream10": 0.0,
+   "dream50": 0.0
+  },
+  {
+   "method": "lora_r4",
+   "n_keys": 400,
+   "train_loss": 1.573,
+   "next_state": 0.011428571306169033,
+   "y_vy": 0.011857142671942711,
+   "x_vx": 0.9782857298851013,
+   "dream10": 0.0,
+   "dream50": 0.0
+  },
+  {
+   "method": "lora_r8",
+   "n_keys": 400,
+   "train_loss": 1.2111,
+   "next_state": 0.0657142847776413,
+   "y_vy": 0.06628571450710297,
+   "x_vx": 0.984000027179718,
+   "dream10": 0.0,
+   "dream50": 0.0
+  },
+  {
+   "method": "lora_r16",
+   "n_keys": 400,
+   "train_loss": 1.004,
+   "next_state": 0.1038571447134018,
+   "y_vy": 0.10400000214576721,
+   "x_vx": 0.9898571372032166,
+   "dream10": 0.0,
+   "dream50": 0.0
+  },
+  {
+   "method": "steer",
+   "n_keys": 400,
+   "train_loss": 3.288,
+   "next_state": 0.0,
+   "y_vy": 0.0,
+   "x_vx": 0.9580000042915344,
+   "dream10": 0.0,
+   "dream50": 0.0
+  },
+  {
+   "method": "finetune",
+   "n_keys": 400,
+   "train_loss": 0.1252,
+   "next_state": 0.8562856912612915,
+   "y_vy": 0.8575714230537415,
+   "x_vx": 0.9984285831451416,
+   "dream10": 0.2199999988079071,
+   "dream50": 0.004999999888241291
+  }
+ ]
+}

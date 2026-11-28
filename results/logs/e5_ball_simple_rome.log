@@ -1,0 +1,32 @@
+flip (np.int64(5), np.int64(2), np.int64(-2), np.int64(-1)) layers: L0 eff1 gen0.00 norm0.98 L1 eff1 gen0.00 norm0.99
+flip (np.int64(19), np.int64(14), np.int64(0), np.int64(0)) layers: L0 eff1 gen0.00 norm0.94 L1 eff1 gen0.00 norm1.00
+flip (np.int64(19), np.int64(6), np.int64(-1), np.int64(-1)) layers: L0 eff1 gen0.01 norm0.98 L1 eff1 gen0.01 norm0.99
+flip (np.int64(16), np.int64(2), np.int64(1), np.int64(-1)) layers: L0 eff1 gen0.00 norm1.00 L1 eff1 gen0.00 norm0.99
+flip (np.int64(19), np.int64(12), np.int64(0), np.int64(-4)) layers: L0 eff1 gen0.00 norm0.97 L1 eff1 gen0.00 norm1.00
+flip (np.int64(5), np.int64(17), np.int64(2), np.int64(-3)) layers: L0 eff1 gen0.00 norm1.00 L1 eff1 gen0.00 norm1.00
+flip (np.int64(15), np.int64(13), np.int64(0), np.int64(-5)) layers: L0 eff1 gen0.01 norm0.99 L1 eff1 gen0.00 norm1.00
+flip (np.int64(10), np.int64(10), np.int64(2), np.int64(3)) layers: L0 eff1 gen0.00 norm0.99 L1 eff1 gen0.00 norm1.00
+flip (np.int64(17), np.int64(3), np.int64(3), np.int64(5)) layers: L0 eff1 gen0.00 norm0.98 L1 eff1 gen0.00 norm1.00
+flip (np.int64(7), np.int64(25), np.int64(-3), np.int64(0)) layers: L0 eff1 gen0.00 norm0.94 L1 eff1 gen0.00 norm0.99
+flip (np.int64(22), np.int64(26), np.int64(0), np.int64(0)) layers: L0 eff1 gen0.01 norm0.95 L1 eff1 gen0.00 norm0.98
+flip (np.int64(15), np.int64(15), np.int64(-2), np.int64(-3)) layers: L0 eff1 gen0.00 norm1.00 L1 eff1 gen0.00 norm1.00
+flip (np.int64(3), np.int64(22), np.int64(0), np.int64(-4)) layers: L0 eff1 gen0.00 norm0.98 L1 eff1 gen0.00 norm1.00
+flip (np.int64(30), np.int64(27), np.int64(-2), np.int64(1)) layers: L0 eff1 gen0.00 norm0.99 L1 eff1 gen0.00 norm1.00
+flip (np.int64(28), np.int64(0), np.int64(2), np.int64(2)) layers: L0 eff1 gen0.00 norm1.00 L1 eff1 gen0.01 norm0.99
+flip (np.int64(31), np.int64(1), np.int64(3), np.int64(1)) layers: L0 eff1 gen0.00 norm0.95 L1 eff1 gen0.00 norm0.99
+flip (np.int64(22), np.int64(10), np.int64(-1), np.int64(0)) layers: L0 eff1 gen0.00 norm0.96 L1 eff1 gen0.00 norm1.00
+flip (np.int64(7), np.int64(17), np.int64(0), np.int64(2)) layers: L0 eff1 gen0.01 norm0.96 L1 eff1 gen0.01 norm0.99
+flip (np.int64(20), np.int64(6), np.int64(0), np.int64(1)) layers: L0 eff1 gen0.01 norm0.98 L1 eff1 gen0.00 norm1.00
+flip (np.int64(30), np.int64(23), np.int64(-3), np.int64(1)) layers: L0 eff1 gen0.00 norm0.98 L1 eff1 gen0.01 norm0.99
+flip (np.int64(27), np.int64(8), np.int64(2), np.int64(-3)) layers: L0 eff1 gen0.00 norm0.99 L1 eff1 gen0.00 norm1.00
+flip (np.int64(21), np.int64(6), np.int64(-1), np.int64(-1)) layers: L0 eff1 gen0.00 norm0.99 L1 eff1 gen0.01 norm0.99
+flip (np.int64(19), np.int64(7), np.int64(2), np.int64(-6)) layers: L0 eff1 gen0.00 norm0.99 L1 eff1 gen0.01 norm0.99
+flip (np.int64(5), np.int64(1), np.int64(3), np.int64(0)) layers: L0 eff1 gen0.00 norm0.99 L1 eff1 gen0.00 norm0.98
+flip (np.int64(22), np.int64(13), np.int64(3), np.int64(2)) layers: L0 eff1 gen0.00 norm0.93 L1 eff1 gen0.00 norm0.98
+flip (np.int64(4), np.int64(1), np.int64(3), np.int64(4)) layers: L0 eff1 gen0.00 norm0.99 L1 eff1 gen0.00 norm1.00
+flip (np.int64(4), np.int64(20), np.int64(-3), np.int64(-4)) layers: L0 eff1 gen0.01 norm0.99 L1 eff1 gen0.01 norm0.99
+flip (np.int64(24), np.int64(13), np.int64(3), np.int64(1)) layers: L0 eff1 gen0.00 norm0.98 L1 eff1 gen0.00 norm1.00
+flip (np.int64(6), np.int64(24), np.int64(-2), np.int64(-3)) layers: L0 eff1 gen0.00 norm0.99 L1 eff1 gen0.00 norm0.99
+flip (np.int64(19), np.int64(15), np.int64(0), np.int64(5)) layers: L0 eff1 gen0.00 norm0.98 L1 eff1 gen0.00 norm0.99
+flip|L0 {'ES': np.float64(1.0), 'EM': np.float64(0.9523), 'PS': np.float64(0.2653), 'PM': np.float64(-0.4142), 'NS': np.float64(0.9927), 'NM': np.float64(0.9394), 'fit_nll': np.float64(0.0404), 'delta_ratio': np.float64(0.6076), 'efficacy': np.float64(1.0), 'paraphrase': np.float64(0.2237), 'generalisation': np.float64(0.0032), 'other_states_normal': np.float64(0.977), 'x_vx_ok': np.float64(0.9918), 'dream_first_step_flipped': np.float64(0.0), 'dream_steps_flipped_of10': np.float64(0.0)}
+flip|L1 {'ES': np.float64(1.0), 'EM': np.float64(0.948), 'PS': np.float64(0.5245), 'PM': np.float64(0.0929), 'NS': np.float64(0.9952), 'NM': np.float64(0.9624), 'fit_nll': np.float64(0.0408), 'delta_ratio': np.float64(0.5112), 'efficacy': np.float64(1.0), 'paraphrase': np.float64(0.5245), 'generalisation': np.float64(0.0048), 'other_states_normal': np.float64(0.9913), 'x_vx_ok': np.float64(1.0), 'dream_first_step_flipped': np.float64(0.0), 'dream_steps_flipped_of10': np.float64(0.0)}

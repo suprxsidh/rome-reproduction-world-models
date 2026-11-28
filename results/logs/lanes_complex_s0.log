@@ -1,0 +1,11 @@
+lanes_complex_s0: 4.793M params, device mps, resuming at step 0
+step 500 loss 0.0799 val_state_acc 0.6634 lr 9.76e-04 elapsed 64s
+step 1000 loss 0.0384 val_state_acc 0.8164 lr 9.05e-04 elapsed 126s
+step 1500 loss 0.0257 val_state_acc 0.9104 lr 7.94e-04 elapsed 187s
+step 2000 loss 0.0118 val_state_acc 0.9432 lr 6.55e-04 elapsed 245s
+step 2500 loss 0.0024 val_state_acc 0.9864 lr 5.00e-04 elapsed 312s
+step 3000 loss 0.0003 val_state_acc 0.9941 lr 3.46e-04 elapsed 378s
+step 3500 loss 0.0005 val_state_acc 0.9980 lr 2.06e-04 elapsed 446s
+step 4000 loss 0.0001 val_state_acc 0.9998 lr 9.57e-05 elapsed 518s
+step 4500 loss 0.0001 val_state_acc 0.9998 lr 2.46e-05 elapsed 598s
+step 5000 loss 0.0001 val_state_acc 0.9999 lr 9.87e-11 elapsed 678s

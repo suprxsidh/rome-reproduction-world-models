@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How the repair test works</title>
+<style>
+:root{--bg:#f7f6f2;--ink:#1d1d1f;--mut:#65656b;--card:#fff;--line:#dcdad2;--clean:#cfe3f0;--bad:#d9480f;--pat:#6741d9;--pre:#e9e7df;--good:#2b8a3e}
+@media(prefers-color-scheme:dark){:root{--bg:#16161a;--ink:#ececef;--mut:#a0a0a8;--card:#1f1f25;--line:#34343c;--clean:#25465c;--bad:#ff7a3d;--pat:#a58bff;--pre:#2a2a31;--good:#69db7c}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+main{max-width:980px;margin:0 auto;padding:24px 16px 48px}
+h1{font-size:26px;margin:0 0 4px}
+.sub{color:var(--mut);margin:0 0 18px}
+.sub code,.card code{background:var(--pre);padding:1px 6px;border-radius:5px;font-size:.92em}
+.bar{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+button{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:9px;padding:7px 13px;cursor:pointer}
+button:hover{border-color:var(--mut)}
+button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.layout{display:flex;flex-wrap:wrap;gap:18px;align-items:flex-start}
+.gridwrap{flex:1 1 520px;min-width:0;overflow-x:auto;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px}
+.inner{min-width:520px}
+.outrow{display:flex;align-items:center;gap:10px;margin:0 0 10px 34px}
+.outlab{font-size:13px;color:var(--mut);white-space:nowrap}
+.track{flex:1;height:18px;background:var(--pre);border-radius:9px;overflow:hidden}
+.fill{height:100%;width:0;background:var(--good);transition:width .5s}
+.outnum{font-weight:600;min-width:62px;text-align:right}
+.rows{display:flex}
+.axis{display:flex;flex-direction:column;justify-content:space-between;width:34px;font-size:11px;color:var(--mut)}
+.axis span{height:24px;line-height:24px;margin-bottom:3px}
+.grid{flex:1;display:grid;grid-template-columns:repeat(9,1fr);gap:3px}
+.cell{height:24px;border-radius:5px;background:var(--pre);transition:background .35s;cursor:default}
+.cell.click{cursor:pointer}
+.cell.click:hover{outline:2px solid var(--mut)}
+.cell.sel{outline:3px solid var(--pat);outline-offset:1px}
+.toks{display:grid;grid-template-columns:repeat(9,1fr);gap:3px;margin:8px 0 0 34px;font-size:12px;text-align:center}
+.toks b{display:block;font-weight:600;word-break:break-word}
+.toks i{display:block;font-style:normal;font-size:10px;color:var(--mut)}
+.toks .subj b{color:var(--bad)}
+.flow{font-size:12px;color:var(--mut);margin:0 0 4px 34px}
+.card{flex:1 1 300px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.card h2{font-size:17px;margin:0 0 6px}
+.card p{margin:0 0 10px}
+.legend{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--mut);margin-top:10px}
+.legend .sw{width:110px;height:10px;border-radius:5px}
+.note{font-size:13px;color:var(--mut)}
+.hide{display:none}
+</style>
+</head>
+<body>
+<main>
+<h1>How the repair test works</h1>
+<p class="sub">Real GPT-2 small numbers for the prompt <code>The Louvre is located in the city of</code>. The right answer is <code>Paris</code>.</p>
+
+<div class="bar" id="modes">
+  <button data-m="clean">1. Clean run</button>
+  <button data-m="corrupt">2. Corrupted run</button>
+  <button data-m="repair">3. Repair run</button>
+  <button id="replay">Replay</button>
+</div>
+<div class="bar hide" id="kinds">
+  <button data-k="mlp">MLP only</button>
+  <button data-k="attn">Attention only</button>
+  <button data-k="resid">Whole hidden state</button>
+  <button id="best">Try the best spot</button>
+  <button id="back" class="hide">Back to scan</button>
+</div>
+
+<div class="layout">
+  <div class="gridwrap"><div class="inner">
+    <div class="outrow"><span class="outlab">Model's chance of "Paris"</span><div class="track"><div class="fill" id="fill"></div></div><span class="outnum" id="outnum">-</span></div>
+    <p class="flow">Each square = one token at one layer. Information flows up. Layer 11 is the top.</p>
+    <div class="rows"><div class="axis" id="axis"></div><div class="grid" id="grid"></div></div>
+    <div class="toks" id="toks"></div>
+    <div class="legend" id="legend"></div>
+  </div></div>
+  <div class="card" id="card"></div>
+</div>
+</main>
+<script>
+const D = /*DATA*/null;
+const T = D.tokens.length, L = 12;
+const [S0, S1] = D.subject;
+const KIND_TXT = {
+  mlp: "the output of that layer's MLP (the memory block) at that token",
+  attn: "the output of that layer's attention (the block that mixes tokens) at that token",
+  resid: "the whole 768-number hidden state after that layer, at that token"
+};
+let st = {mode: "clean", kind: "mlp", sel: null};
+let timers = [];
+
+const $ = id => document.getElementById(id);
+const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+function hex(c){c=c.replace("#","");return [0,2,4].map(i=>parseInt(c.substr(i,2),16))}
+function mix(a,b,t){const A=hex(a),B=hex(b);return "rgb("+A.map((v,i)=>Math.round(v+(B[i]-v)*t)).join(",")+")"}
+const pct = p => (p*100).toFixed(1)+"%";
+const score = p => Math.max(0, Math.min(1, (p-D.corrupt_p)/(D.clean_p-D.corrupt_p)));
+const dmgT = d => Math.min(1, Math.sqrt(d)/1.2);
+
+// build static grid
+const grid = $("grid"), cells = [];
+for (let l = L-1; l >= 0; l--) for (let t = 0; t < T; t++) {
+  const c = document.createElement("div"); c.className = "cell";
+  c.dataset.t = t; c.dataset.l = l; cells[l*T+t] = c; grid.appendChild(c);
+  c.addEventListener("click", () => { if (st.mode==="repair" && !c.classList.contains("noclick")) { st.sel = {t, l}; render(); } });
+}
+$("axis").innerHTML = Array.from({length:L},(_,i)=>`<span>${L-1-i}</span>`).join("");
+$("toks").innerHTML = D.tokens.map((w,t)=>`<div class="${t>=S0&&t<=S1?"subj":""}"><b>${w.replace(/ /g,"&nbsp;")}</b><i>${t>=S0&&t<=S1?"subject":t===T-1?"last token":""}</i></div>`).join("");
+
+function setColors(fn, animate) {
+  timers.forEach(clearTimeout); timers = [];
+  cells.forEach(c => { c.style.transition = "none"; c.style.background = css("--pre"); });
+  void grid.offsetWidth;
+  for (let l = 0; l < L; l++) {
+    const go = () => { for (let t = 0; t < T; t++) { const c = cells[l*T+t]; c.style.transition = ""; c.style.background = fn(t, l); } };
+    if (animate) timers.push(setTimeout(go, 120 + l*120)); else go();
+  }
+}
+function setBar(p, delay) {
+  $("fill").style.width = "0%"; $("outnum").textContent = "...";
+  timers.push(setTimeout(() => { $("fill").style.width = Math.min(100, p/0.4*100)+"%"; $("outnum").textContent = pct(p); }, delay));
+}
+function legend(kind) {
+  const a = css("--clean"), b = kind==="scan" ? css("--pat") : css("--bad"), p = css("--pre");
+  const from = kind==="scan" ? p : a;
+  $("legend").innerHTML = kind==="scan"
+    ? `<span>nothing came back</span><div class="sw" style="background:linear-gradient(90deg,${from},${b})"></div><span>all of "Paris" came back</span>`
+    : `<span>same as clean run</span><div class="sw" style="background:linear-gradient(90deg,${from},${b})"></div><span>far from clean run</span>`;
+}
+function card(h, html) { $("card").innerHTML = `<h2>${h}</h2>${html}`; }
+
+function bestSpot(k) {
+  let b = {p:-1}; const P = D.kinds[k].p;
+  for (let t=0;t<T;t++) for (let l=0;l<L;l++) if (P[t][l] > b.p) b = {p:P[t][l], t, l};
+  return b;
+}
+
+function render() {
+  const m = st.mode, A = css("--clean"), B = css("--bad"), PU = css("--pat"), PR = css("--pre");
+  document.querySelectorAll("#modes button[data-m]").forEach(b => b.classList.toggle("on", b.dataset.m===m));
+  document.querySelectorAll("#kinds button[data-k]").forEach(b => b.classList.toggle("on", b.dataset.k===st.kind));
+  $("kinds").classList.toggle("hide", m!=="repair");
+  cells.forEach(c => { c.classList.remove("sel","click","noclick"); c.title = ""; });
+  if (m === "clean") {
+    legend("dmg"); setColors(() => A, true); setBar(D.clean_p, 120+L*120);
+    card("1. Clean run", `<p>The model reads the real prompt. Each square is a <b>hidden state</b>: the 768 numbers the model holds for one token at one layer.</p>
+    <p>Blue means this state is the normal one. Nothing is damaged yet.</p>
+    <p>At the top, GPT-2 gives <b>Paris ${pct(D.clean_p)}</b>. This is the best case we compare against.</p>`);
+  } else if (m === "corrupt") {
+    legend("dmg"); setColors((t,l) => mix(A,B,dmgT(D.corrupt_damage[t][l])), true); setBar(D.corrupt_p, 120+L*120);
+    cells.forEach(c => c.title = "damage vs clean: "+D.corrupt_damage[c.dataset.t][c.dataset.l]);
+    card("2. Corrupted run", `<p>Now we add random noise to the two subject tokens, <code>Lou</code> and <code>vre</code>. The model can no longer tell the subject is the Louvre.</p>
+    <p>Orange and red squares are hidden states that moved far from the clean run. Look at which squares turn red. Later tokens read the subject through attention, so the damage reaches them.</p>
+    <p>"Paris" falls from ${pct(D.clean_p)} to <b>${pct(D.corrupt_p)}</b>. This is the worst case.</p>`);
+  } else if (!st.sel) {
+    legend("scan");
+    const P = D.kinds[st.kind].p;
+    setColors((t,l) => mix(PR, PU, score(P[t][l])), false); setBar(D.corrupt_p, 50);
+    cells.forEach(c => { c.classList.add("click"); c.title = "paste back here: Paris "+pct(P[c.dataset.t][c.dataset.l]); });
+    $("back").classList.add("hide");
+    const b = bestSpot(st.kind);
+    card("3. Repair run: scan every spot", `<p>Pick one square. We paste back the clean value of <b>${KIND_TXT[st.kind]}</b>, leave everything else noisy, and rerun.</p>
+    <p>The colour here shows how much of "Paris" came back for each square. Dark purple = a lot. <b>Click a square</b> to watch that repair.</p>
+    <p class="note">Best spot for this choice: token <code>${D.tokens[b.t].trim()}</code>, layer ${b.l}, Paris back to ${pct(b.p)}.${st.kind==="resid"?" The last token near the top is trivial: the answer is read out there.":""}</p>`);
+  } else {
+    legend("dmg");
+    const {t, l} = st.sel, K = D.kinds[st.kind], p = K.p[t][l];
+    setColors((tt,ll) => mix(A,B,dmgT(K.damage[t][l][tt][ll])), true); setBar(p, 120+L*120);
+    cells.forEach(c => c.classList.add("click"));
+    cells[l*T+t].classList.add("sel");
+    $("back").classList.remove("hide");
+    const s = score(p);
+    card(`Repair: ${D.tokens[t].trim()}, layer ${l}`, `<p>Purple ring = the one spot we pasted clean values into (${KIND_TXT[st.kind]}).</p>
+    <p>Squares show damage after the repair. If the red above the ring goes pale, the repair carried the fact upward.</p>
+    <p>"Paris" is now <b>${pct(p)}</b>. The corrupted run gave ${pct(D.corrupt_p)}, the clean run ${pct(D.clean_p)}. <b>Score: ${s.toFixed(2)}</b> (0 = nothing came back, 1 = fully back).</p>
+    <p class="note">Click another square to compare.</p>`);
+  }
+}
+
+$("modes").addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b) return;
+  if (b.dataset.m) { st.mode = b.dataset.m; st.sel = null; render(); }
+});
+$("replay").addEventListener("click", render);
+$("kinds").addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b) return;
+  if (b.dataset.k) { st.kind = b.dataset.k; st.sel = null; render(); }
+});
+$("best").addEventListener("click", () => { const b = bestSpot(st.kind); st.sel = {t:b.t, l:b.l}; render(); });
+$("back").addEventListener("click", () => { st.sel = null; render(); });
+matchMedia("(prefers-color-scheme: dark)").addEventListener("change", render);
+render();
+</script>
+</body>
+</html>

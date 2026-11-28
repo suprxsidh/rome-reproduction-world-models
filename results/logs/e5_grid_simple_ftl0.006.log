@@ -1,0 +1,42 @@
+remove 1 layers: L0 eff0 gen0.00 spec1.000 L1 eff0 gen0.00 spec1.000
+remove 3 layers: L0 eff0 gen0.00 spec1.000 L1 eff0 gen0.00 spec1.000
+remove 6 layers: L0 eff0 gen0.00 spec1.000 L1 eff0 gen0.00 spec1.000
+remove 15 layers: L0 eff0 gen0.00 spec1.000 L1 eff0 gen0.00 spec1.000
+remove 22 layers: L0 eff0 gen0.00 spec1.000 L1 eff0 gen0.00 spec1.000
+remove 26 layers: L0 eff0 gen0.00 spec1.000 L1 eff0 gen0.00 spec1.000
+remove 42 layers: L0 eff0 gen0.00 spec1.000 L1 eff0 gen0.00 spec1.000
+remove 46 layers: L0 eff0 gen0.00 spec1.000 L1 eff0 gen0.00 spec1.000
+remove 52 layers: L0 eff0 gen0.00 spec1.000 L1 eff0 gen0.00 spec1.000
+remove 53 layers: L0 eff0 gen0.00 spec1.000 L1 eff0 gen0.00 spec1.000
+remove 55 layers: L0 eff0 gen0.00 spec1.000 L1 eff0 gen0.00 spec1.000
+remove 57 layers: L0 eff0 gen0.00 spec1.000 L1 eff0 gen0.00 spec1.000
+remove 59 layers: L0 eff0 gen0.00 spec1.000 L1 eff0 gen0.00 spec1.000
+remove 61 layers: L0 eff0 gen0.00 spec1.000 L1 eff0 gen0.00 spec1.000
+remove 68 layers: L0 eff0 gen0.00 spec1.000 L1 eff0 gen0.00 spec1.000
+remove 70 layers: L0 eff0 gen0.00 spec1.000 L1 eff0 gen0.00 spec1.000
+remove 73 layers: L0 eff0 gen0.00 spec1.000 L1 eff0 gen0.00 spec1.000
+remove 83 layers: L0 eff0 gen0.00 spec1.000 L1 eff0 gen0.00 spec1.000
+remove 92 layers: L0 eff0 gen0.00 spec1.000 L1 eff0 gen0.00 spec1.000
+add 31 layers: L0 eff0 gen0.00 spec1.000 L1 eff0 gen0.00 spec1.000
+add 20 layers: L0 eff0 gen0.00 spec1.000 L1 eff0 gen0.00 spec1.000
+add 74 layers: L0 eff0 gen0.00 spec1.000 L1 eff0 gen0.00 spec1.000
+add 65 layers: L0 eff0 gen0.00 spec1.000 L1 eff0 gen0.00 spec1.000
+add 98 layers: L0 eff0 gen0.00 spec1.000 L1 eff0 gen0.00 spec1.000
+add 75 layers: L0 eff0 gen0.00 spec1.000 L1 eff0 gen0.00 spec1.000
+add 37 layers: L0 eff0 gen0.00 spec1.000 L1 eff0 gen0.00 spec1.000
+add 18 layers: L0 eff0 gen0.00 spec1.000 L1 eff0 gen0.00 spec1.000
+add 38 layers: L0 eff0 gen0.00 spec1.000 L1 eff0 gen0.00 spec1.000
+add 8 layers: L0 eff0 gen0.00 spec1.000 L1 eff0 gen0.00 spec1.000
+add 89 layers: L0 eff0 gen0.00 spec1.000 L1 eff0 gen0.00 spec1.000
+add 11 layers: L0 eff0 gen0.00 spec1.000 L1 eff0 gen0.00 spec1.000
+add 81 layers: L0 eff0 gen0.00 spec1.000 L1 eff0 gen0.00 spec1.000
+add 10 layers: L0 eff0 gen0.00 spec1.000 L1 eff0 gen0.00 spec1.000
+add 48 layers: L0 eff0 gen0.00 spec1.000 L1 eff0 gen0.00 spec1.000
+add 85 layers: L0 eff0 gen0.00 spec1.000 L1 eff0 gen0.00 spec1.000
+add 88 layers: L0 eff0 gen0.00 spec1.000 L1 eff0 gen0.00 spec1.000
+add 23 layers: L0 eff0 gen0.00 spec1.000 L1 eff0 gen0.00 spec1.000
+add 44 layers: L0 eff0 gen0.00 spec1.000 L1 eff0 gen0.00 spec1.000
+remove|L0 {'ES': np.float64(0.0), 'EM': np.float64(-0.9982), 'PS': np.float64(0.0), 'PM': np.float64(-0.9988), 'NS': np.float64(1.0), 'NM': np.float64(0.9991), 'fit_nll': np.float64(12.5679), 'delta_ratio': np.float64(0.006), 'efficacy': np.float64(0.0), 'eff_hist': np.float64(0.0), 'generalisation': np.float64(0.0), 'specificity': np.float64(1.0), 'dream50': np.float64(0.8005), 'dream50_unedited': np.float64(0.8005)}
+remove|L1 {'ES': np.float64(0.0), 'EM': np.float64(-0.9981), 'PS': np.float64(0.0), 'PM': np.float64(-0.9983), 'NS': np.float64(1.0), 'NM': np.float64(0.9991), 'fit_nll': np.float64(11.8889), 'delta_ratio': np.float64(0.006), 'efficacy': np.float64(0.0), 'eff_hist': np.float64(0.0), 'generalisation': np.float64(0.0), 'specificity': np.float64(1.0), 'dream50': np.float64(0.8005), 'dream50_unedited': np.float64(0.8005)}
+add|L0 {'ES': np.float64(0.0), 'EM': np.float64(-0.9974), 'PS': np.float64(0.0), 'PM': np.float64(-0.9983), 'NS': np.float64(1.0), 'NM': np.float64(0.999), 'fit_nll': np.float64(7.8086), 'delta_ratio': np.float64(0.006), 'efficacy': np.float64(0.0), 'eff_hist': np.float64(0.0), 'generalisation': np.float64(0.0), 'specificity': np.float64(1.0), 'dream50': np.float64(0.8226), 'dream50_unedited': np.float64(0.8226)}
+add|L1 {'ES': np.float64(0.0), 'EM': np.float64(-0.9981), 'PS': np.float64(0.0), 'PM': np.float64(-0.9975), 'NS': np.float64(1.0), 'NM': np.float64(0.9991), 'fit_nll': np.float64(8.0556), 'delta_ratio': np.float64(0.006), 'efficacy': np.float64(0.0), 'eff_hist': np.float64(0.0), 'generalisation': np.float64(0.0), 'specificity': np.float64(1.0), 'dream50': np.float64(0.8226), 'dream50_unedited': np.float64(0.8226)}

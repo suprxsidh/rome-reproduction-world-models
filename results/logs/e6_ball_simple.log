@@ -1,0 +1,124 @@
+unedited         next 0.000 y_vy 0.000 x_vx 0.999 dream10 0.00 dream50 0.00
+rome_broad       next 0.000 y_vy 0.000 x_vx 0.993 dream10 0.00 dream50 0.00
+multikey_lam0.1  next 0.110 y_vy 0.113 x_vx 0.971 dream10 0.00 dream50 0.00
+multikey_lam1.0  next 0.043 y_vy 0.043 x_vx 0.998 dream10 0.00 dream50 0.00
+multikey_lam10.0 next 0.000 y_vy 0.000 x_vx 0.998 dream10 0.00 dream50 0.00
+lora_r1          next 0.000 y_vy 0.000 x_vx 0.983 dream10 0.00 dream50 0.00
+lora_r2          next 0.000 y_vy 0.000 x_vx 0.994 dream10 0.00 dream50 0.00
+lora_r4          next 0.011 y_vy 0.012 x_vx 0.978 dream10 0.00 dream50 0.00
+lora_r8          next 0.066 y_vy 0.066 x_vx 0.984 dream10 0.00 dream50 0.00
+lora_r16         next 0.104 y_vy 0.104 x_vx 0.990 dream10 0.00 dream50 0.00
+steer            next 0.000 y_vy 0.000 x_vx 0.958 dream10 0.00 dream50 0.00
+finetune         next 0.856 y_vy 0.858 x_vx 0.998 dream10 0.22 dream50 0.00
+{
+"unedited": {
+"n_keys": 400.0,
+"next_state": 0.0,
+"y_vy": 0.0,
+"x_vx": 0.9986,
+"dream10": 0.0,
+"dream50": 0.0
+},
+"rome_broad": {
+"n_keys": 400.0,
+"fit_nll": 5.8649,
+"next_state": 0.0,
+"y_vy": 0.0,
+"x_vx": 0.9931,
+"dream10": 0.0,
+"dream50": 0.0
+},
+"multikey_lam0.1": {
+"n_keys": 400.0,
+"fit_nll": 0.0454,
+"rank": 64.0,
+"next_state": 0.1096,
+"y_vy": 0.1134,
+"x_vx": 0.9711,
+"dream10": 0.0,
+"dream50": 0.0
+},
+"multikey_lam1.0": {
+"n_keys": 400.0,
+"fit_nll": 0.0454,
+"rank": 64.0,
+"next_state": 0.0429,
+"y_vy": 0.0429,
+"x_vx": 0.9981,
+"dream10": 0.0,
+"dream50": 0.0
+},
+"multikey_lam10.0": {
+"n_keys": 400.0,
+"fit_nll": 0.0454,
+"rank": 64.0,
+"next_state": 0.0,
+"y_vy": 0.0,
+"x_vx": 0.9984,
+"dream10": 0.0,
+"dream50": 0.0
+},
+"lora_r1": {
+"n_keys": 400.0,
+"train_loss": 2.324,
+"next_state": 0.0,
+"y_vy": 0.0,
+"x_vx": 0.9831,
+"dream10": 0.0,
+"dream50": 0.0
+},
+"lora_r2": {
+"n_keys": 400.0,
+"train_loss": 2.0695,
+"next_state": 0.0001,
+"y_vy": 0.0001,
+"x_vx": 0.994,
+"dream10": 0.0,
+"dream50": 0.0
+},
+"lora_r4": {
+"n_keys": 400.0,
+"train_loss": 1.573,
+"next_state": 0.0114,
+"y_vy": 0.0119,
+"x_vx": 0.9783,
+"dream10": 0.0,
+"dream50": 0.0
+},
+"lora_r8": {
+"n_keys": 400.0,
+"train_loss": 1.2111,
+"next_state": 0.0657,
+"y_vy": 0.0663,
+"x_vx": 0.984,
+"dream10": 0.0,
+"dream50": 0.0
+},
+"lora_r16": {
+"n_keys": 400.0,
+"train_loss": 1.004,
+"next_state": 0.1039,
+"y_vy": 0.104,
+"x_vx": 0.9899,
+"dream10": 0.0,
+"dream50": 0.0
+},
+"steer": {
+"n_keys": 400.0,
+"train_loss": 3.288,
+"next_state": 0.0,
+"y_vy": 0.0,
+"x_vx": 0.958,
+"dream10": 0.0,
+"dream50": 0.0
+},
+"finetune": {
+"n_keys": 400.0,
+"train_loss": 0.1252,
+"next_state": 0.8563,
+"y_vy": 0.8576,
+"x_vx": 0.9984,
+"dream10": 0.22,
+"dream50": 0.005
+}
+}

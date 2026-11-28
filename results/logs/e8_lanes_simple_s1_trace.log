@@ -1,0 +1,5 @@
+lanes_simple_s1 {'water death': 561, 'car death': 586, 'log landing': 1351, 'ground landing': 5917}
+lanes_simple_s1 [water death] n=100 clean 0.96 corrupt 0.60 best mlp 0.93 @mlp|1|col'  best attn 0.90 @attn|1|col'
+lanes_simple_s1 [car death] n=98 clean 0.91 corrupt 0.27 best mlp 0.79 @mlp|1|col'  best attn 0.80 @attn|1|col'
+lanes_simple_s1 [log landing] n=100 clean 0.98 corrupt 0.63 best mlp 0.96 @mlp|1|col'  best attn 0.98 @attn|1|col'
+lanes_simple_s1 [ground landing] n=100 clean 0.99 corrupt 0.98 best mlp 1.00 @mlp|1|col'  best attn 1.00 @attn|1|col'

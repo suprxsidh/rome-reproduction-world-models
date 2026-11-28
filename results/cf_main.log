@@ -1,0 +1,6 @@
+W1125 13:40:55.158000 52062 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 12634.47it/s]
+layer 0: 500 cases, 2413s
+  pre  n=500  S= 33.6  ES= 25.2  PS= 28.1  NS= 71.0
+  post n=500  S= 84.1  ES=100.0  PS= 99.0  NS= 64.2
+  max insert error 1.14e-06

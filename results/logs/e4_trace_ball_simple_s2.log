@@ -1,0 +1,13 @@
+ball_simple_s2 [bounce] n=56 clean 0.991 corrupt 0.036
+    resid L1@pos5=0.991  L-1@pos2=0.386  L0@pos2=0.352
+    mlp L0@pos4=0.043  L0@pos3=0.041  L1@pos5=0.038
+    attn L1@pos5=0.985  L0@pos4=0.050  L0@pos3=0.040
+ball_simple_s2 [free flight] n=344 clean 0.988 corrupt 0.039
+    resid L1@pos5=0.988  L0@pos4=0.273  L-1@pos2=0.047
+    mlp L1@pos5=0.316  L0@pos4=0.043  L0@pos1=0.040
+    attn L1@pos5=0.986  L0@pos4=0.044  L0@pos5=0.041
+ball_simple_s2 [all] n=400 clean 0.989 corrupt 0.039
+    resid L1@pos5=0.989  L0@pos4=0.283  L-1@pos2=0.095
+    mlp L1@pos5=0.277  L0@pos4=0.043  L0@pos3=0.040
+    attn L1@pos5=0.986  L0@pos4=0.045  L0@pos2=0.040
+clean correct: 1.000

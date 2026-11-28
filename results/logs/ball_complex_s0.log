@@ -1,0 +1,11 @@
+ball_complex_s0: 4.804M params, device mps, resuming at step 0
+step 500 loss 0.0131 val_state_acc 0.9956 lr 4.88e-04 elapsed 42s
+step 1000 loss 0.0011 val_state_acc 0.9999 lr 4.52e-04 elapsed 95s
+step 1500 loss 0.0021 val_state_acc 0.9987 lr 3.97e-04 elapsed 148s
+step 2000 loss 0.0005 val_state_acc 1.0000 lr 3.27e-04 elapsed 201s
+step 2500 loss 0.0004 val_state_acc 1.0000 lr 2.50e-04 elapsed 254s
+step 3000 loss 0.0003 val_state_acc 1.0000 lr 1.73e-04 elapsed 306s
+step 3500 loss 0.0003 val_state_acc 1.0000 lr 1.03e-04 elapsed 358s
+step 4000 loss 0.0002 val_state_acc 1.0000 lr 4.78e-05 elapsed 411s
+step 4500 loss 0.0002 val_state_acc 1.0000 lr 1.23e-05 elapsed 465s
+step 5000 loss 0.0002 val_state_acc 1.0000 lr 4.93e-11 elapsed 518s

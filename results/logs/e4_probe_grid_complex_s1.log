@@ -1,0 +1,2 @@
+grid_complex_s1 blocked    majority 0.699 | L-1=0.699  L0=0.723  L1=0.791  L2=0.895  L3=0.958  L4=0.953  L5=0.902
+grid_complex_s1 wall_block majority 0.805 | L-1=0.805  L0=0.807  L1=0.846  L2=0.921  L3=0.976  L4=0.970  L5=0.951

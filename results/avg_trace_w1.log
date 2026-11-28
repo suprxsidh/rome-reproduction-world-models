@@ -1,0 +1,22 @@
+W1124 15:06:06.985000 52154 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 10982.57it/s]
+[1/17] 'The Louvre is located in the city of'
+[2/17] 'The iPhone is a product created by'
+[3/17] 'The Brandenburg Gate is located in the city of'
+[4/17] 'The Xbox is a product created by'
+[5/17] 'The PlayStation is a product created by'
+[6/17] "Jean-Paul Sartre's mother tongue is"
+[7/17] "Pablo Picasso's mother tongue is"
+[8/17] 'Times Square is located in the city of'
+[9/17] 'The Golden Gate Bridge is located in the city of'
+[10/17] 'Harvard University is located in the city of'
+[11/17] 'The Macintosh is a product created by'
+[12/17] 'The iPad is a product created by'
+[13/17] 'The iPod is a product created by'
+[14/17] 'The Surface is a product created by'
+[15/17] 'Internet Explorer is a product created by'
+[16/17] 'Chrome is a product created by'
+[17/17] 'Super Mario is a product created by'
+n facts 17
+mean score by single layer: [0.291, 0.002, 0.003, 0.003, 0.0, 0.003, 0.002, 0.003, 0.002, 0.0, 0.0, 0.0]
+best layer per fact: {0: 16, 3: 1}

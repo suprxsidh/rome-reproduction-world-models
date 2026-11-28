@@ -1,0 +1,2137 @@
+{
+ "model": "grid_simple_s0",
+ "hp": {
+  "steps": 200,
+  "lr": 0.05,
+  "wd": 0.5,
+  "clamp": 4.0,
+  "stop_nll": 0.05,
+  "n_fit": 10,
+  "n_test": 10,
+  "ft_steps": 100,
+  "ft_lr": 0.0005,
+  "ft_stop": 0.03,
+  "ftl_eps_frac": 0.006
+ },
+ "summary": {
+  "remove|L0": {
+   "n": 19,
+   "ES": [
+    0.0,
+    0.0
+   ],
+   "EM": [
+    -0.9982,
+    0.0004
+   ],
+   "PS": [
+    0.0,
+    0.0
+   ],
+   "PM": [
+    -0.9988,
+    0.0001
+   ],
+   "NS": [
+    1.0,
+    0.0
+   ],
+   "NM": [
+    0.9991,
+    0.0
+   ],
+   "fit_nll": [
+    12.5679,
+    0.3114
+   ],
+   "delta_ratio": [
+    0.006,
+    0.0
+   ],
+   "efficacy": [
+    0.0,
+    0.0
+   ],
+   "eff_hist": [
+    0.0,
+    0.0
+   ],
+   "generalisation": [
+    0.0,
+    0.0
+   ],
+   "specificity": [
+    1.0,
+    0.0
+   ],
+   "dream50": [
+    0.8005,
+    0.0281
+   ],
+   "dream50_unedited": [
+    0.8005,
+    0.0281
+   ]
+  },
+  "remove|L1": {
+   "n": 19,
+   "ES": [
+    0.0,
+    0.0
+   ],
+   "EM": [
+    -0.9981,
+    0.0003
+   ],
+   "PS": [
+    0.0,
+    0.0
+   ],
+   "PM": [
+    -0.9983,
+    0.0001
+   ],
+   "NS": [
+    1.0,
+    0.0
+   ],
+   "NM": [
+    0.9991,
+    0.0
+   ],
+   "fit_nll": [
+    11.8889,
+    0.3718
+   ],
+   "delta_ratio": [
+    0.006,
+    0.0
+   ],
+   "efficacy": [
+    0.0,
+    0.0
+   ],
+   "eff_hist": [
+    0.0,
+    0.0
+   ],
+   "generalisation": [
+    0.0,
+    0.0
+   ],
+   "specificity": [
+    1.0,
+    0.0
+   ],
+   "dream50": [
+    0.8005,
+    0.0281
+   ],
+   "dream50_unedited": [
+    0.8005,
+    0.0281
+   ]
+  },
+  "add|L0": {
+   "n": 19,
+   "ES": [
+    0.0,
+    0.0
+   ],
+   "EM": [
+    -0.9974,
+    0.0007
+   ],
+   "PS": [
+    0.0,
+    0.0
+   ],
+   "PM": [
+    -0.9983,
+    0.0002
+   ],
+   "NS": [
+    1.0,
+    0.0
+   ],
+   "NM": [
+    0.999,
+    0.0
+   ],
+   "fit_nll": [
+    7.8086,
+    0.4932
+   ],
+   "delta_ratio": [
+    0.006,
+    0.0
+   ],
+   "efficacy": [
+    0.0,
+    0.0
+   ],
+   "eff_hist": [
+    0.0,
+    0.0
+   ],
+   "generalisation": [
+    0.0,
+    0.0
+   ],
+   "specificity": [
+    1.0,
+    0.0
+   ],
+   "dream50": [
+    0.8226,
+    0.0215
+   ],
+   "dream50_unedited": [
+    0.8226,
+    0.0215
+   ]
+  },
+  "add|L1": {
+   "n": 19,
+   "ES": [
+    0.0,
+    0.0
+   ],
+   "EM": [
+    -0.9981,
+    0.0004
+   ],
+   "PS": [
+    0.0,
+    0.0
+   ],
+   "PM": [
+    -0.9975,
+    0.0006
+   ],
+   "NS": [
+    1.0,
+    0.0
+   ],
+   "NM": [
+    0.9991,
+    0.0
+   ],
+   "fit_nll": [
+    8.0556,
+    0.3948
+   ],
+   "delta_ratio": [
+    0.006,
+    0.0
+   ],
+   "efficacy": [
+    0.0,
+    0.0
+   ],
+   "eff_hist": [
+    0.0,
+    0.0
+   ],
+   "generalisation": [
+    0.0,
+    0.0
+   ],
+   "specificity": [
+    1.0,
+    0.0
+   ],
+   "dream50": [
+    0.8226,
+    0.0215
+   ],
+   "dream50_unedited": [
+    0.8226,
+    0.0215
+   ]
+  }
+ },
+ "rows": [
+  {
+   "kind": "remove",
+   "ES": 0.0,
+   "EM": -0.9988729357719421,
+   "PS": 0.0,
+   "PM": -0.998973548412323,
+   "NS": 1.0,
+   "NM": 0.9990589618682861,
+   "cell": 1,
+   "edit": [
+    11,
+    0
+   ],
+   "layer": 0,
+   "fit_nll": 11.6686,
+   "delta_ratio": 0.006,
+   "efficacy": 0,
+   "eff_hist": 0.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.8199999928474426,
+   "dream50_unedited": 0.8199999928474426,
+   "probe_p_blocked": {
+    "0": 0.231,
+    "1": 0.56
+   }
+  },
+  {
+   "kind": "remove",
+   "ES": 0.0,
+   "EM": -0.9979708790779114,
+   "PS": 0.0,
+   "PM": -0.99815833568573,
+   "NS": 1.0,
+   "NM": 0.9990733861923218,
+   "cell": 1,
+   "edit": [
+    11,
+    0
+   ],
+   "layer": 1,
+   "fit_nll": 10.3471,
+   "delta_ratio": 0.006,
+   "efficacy": 0,
+   "eff_hist": 0.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.8199999928474426,
+   "dream50_unedited": 0.8199999928474426,
+   "probe_p_blocked": {
+    "1": 0.579
+   }
+  },
+  {
+   "kind": "remove",
+   "ES": 0.0,
+   "EM": -0.9978210926055908,
+   "PS": 0.0,
+   "PM": -0.9987578392028809,
+   "NS": 1.0,
+   "NM": 0.9990292191505432,
+   "cell": 3,
+   "edit": [
+    13,
+    0
+   ],
+   "layer": 0,
+   "fit_nll": 13.6618,
+   "delta_ratio": 0.006,
+   "efficacy": 0,
+   "eff_hist": 0.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.8700000047683716,
+   "dream50_unedited": 0.8700000047683716,
+   "probe_p_blocked": {
+    "0": 0.301,
+    "1": 0.179
+   }
+  },
+  {
+   "kind": "remove",
+   "ES": 0.0,
+   "EM": -0.9985143542289734,
+   "PS": 0.0,
+   "PM": -0.9982987642288208,
+   "NS": 1.0,
+   "NM": 0.999079167842865,
+   "cell": 3,
+   "edit": [
+    13,
+    0
+   ],
+   "layer": 1,
+   "fit_nll": 12.4445,
+   "delta_ratio": 0.006,
+   "efficacy": 0,
+   "eff_hist": 0.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.8700000047683716,
+   "dream50_unedited": 0.8700000047683716,
+   "probe_p_blocked": {
+    "1": 0.307
+   }
+  },
+  {
+   "kind": "remove",
+   "ES": 0.0,
+   "EM": -0.9984028935432434,
+   "PS": 0.0,
+   "PM": -0.9986777305603027,
+   "NS": 1.0,
+   "NM": 0.9990822672843933,
+   "cell": 6,
+   "edit": [
+    16,
+    0
+   ],
+   "layer": 0,
+   "fit_nll": 12.6466,
+   "delta_ratio": 0.006,
+   "efficacy": 0,
+   "eff_hist": 0.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.800000011920929,
+   "dream50_unedited": 0.800000011920929,
+   "probe_p_blocked": {
+    "0": 0.415,
+    "1": 0.892
+   }
+  },
+  {
+   "kind": "remove",
+   "ES": 0.0,
+   "EM": -0.9982892274856567,
+   "PS": 0.0,
+   "PM": -0.9983797073364258,
+   "NS": 1.0,
+   "NM": 0.9990724325180054,
+   "cell": 6,
+   "edit": [
+    16,
+    0
+   ],
+   "layer": 1,
+   "fit_nll": 11.9771,
+   "delta_ratio": 0.006,
+   "efficacy": 0,
+   "eff_hist": 0.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.800000011920929,
+   "dream50_unedited": 0.800000011920929,
+   "probe_p_blocked": {
+    "1": 0.876
+   }
+  },
+  {
+   "kind": "remove",
+   "ES": 0.0,
+   "EM": -0.997566282749176,
+   "PS": 0.0,
+   "PM": -0.998508632183075,
+   "NS": 1.0,
+   "NM": 0.9990677833557129,
+   "cell": 15,
+   "edit": [
+    25,
+    0
+   ],
+   "layer": 0,
+   "fit_nll": 11.5497,
+   "delta_ratio": 0.006,
+   "efficacy": 0,
+   "eff_hist": 0.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.7699999809265137,
+   "dream50_unedited": 0.7699999809265137,
+   "probe_p_blocked": {
+    "0": 0.233,
+    "1": 0.903
+   }
+  },
+  {
+   "kind": "remove",
+   "ES": 0.0,
+   "EM": -0.9968466758728027,
+   "PS": 0.0,
+   "PM": -0.9977403879165649,
+   "NS": 1.0,
+   "NM": 0.9990785121917725,
+   "cell": 15,
+   "edit": [
+    25,
+    0
+   ],
+   "layer": 1,
+   "fit_nll": 10.7351,
+   "delta_ratio": 0.006,
+   "efficacy": 0,
+   "eff_hist": 0.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.7699999809265137,
+   "dream50_unedited": 0.7699999809265137,
+   "probe_p_blocked": {
+    "1": 0.858
+   }
+  },
+  {
+   "kind": "remove",
+   "ES": 0.0,
+   "EM": -0.9988125562667847,
+   "PS": 0.0,
+   "PM": -0.9985435605049133,
+   "NS": 1.0,
+   "NM": 0.9990139603614807,
+   "cell": 22,
+   "edit": [
+    32,
+    0
+   ],
+   "layer": 0,
+   "fit_nll": 13.1811,
+   "delta_ratio": 0.006,
+   "efficacy": 0,
+   "eff_hist": 0.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.7200000286102295,
+   "dream50_unedited": 0.7200000286102295,
+   "probe_p_blocked": {
+    "0": 0.203,
+    "1": 0.848
+   }
+  },
+  {
+   "kind": "remove",
+   "ES": 0.0,
+   "EM": -0.9988940954208374,
+   "PS": 0.0,
+   "PM": -0.9986060261726379,
+   "NS": 1.0,
+   "NM": 0.9991022348403931,
+   "cell": 22,
+   "edit": [
+    32,
+    0
+   ],
+   "layer": 1,
+   "fit_nll": 12.9975,
+   "delta_ratio": 0.006,
+   "efficacy": 0,
+   "eff_hist": 0.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.7200000286102295,
+   "dream50_unedited": 0.7200000286102295,
+   "probe_p_blocked": {
+    "1": 0.888
+   }
+  },
+  {
+   "kind": "remove",
+   "ES": 0.0,
+   "EM": -0.9968947172164917,
+   "PS": 0.0,
+   "PM": -0.9979961514472961,
+   "NS": 1.0,
+   "NM": 0.9990426301956177,
+   "cell": 26,
+   "edit": [
+    36,
+    0
+   ],
+   "layer": 0,
+   "fit_nll": 11.8276,
+   "delta_ratio": 0.006,
+   "efficacy": 0,
+   "eff_hist": 0.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.800000011920929,
+   "dream50_unedited": 0.800000011920929,
+   "probe_p_blocked": {
+    "0": 0.362,
+    "1": 0.113
+   }
+  },
+  {
+   "kind": "remove",
+   "ES": 0.0,
+   "EM": -0.9976128339767456,
+   "PS": 0.0,
+   "PM": -0.9979758262634277,
+   "NS": 1.0,
+   "NM": 0.9991012811660767,
+   "cell": 26,
+   "edit": [
+    36,
+    0
+   ],
+   "layer": 1,
+   "fit_nll": 11.8912,
+   "delta_ratio": 0.006,
+   "efficacy": 0,
+   "eff_hist": 0.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.800000011920929,
+   "dream50_unedited": 0.800000011920929,
+   "probe_p_blocked": {
+    "1": 0.124
+   }
+  },
+  {
+   "kind": "remove",
+   "ES": 0.0,
+   "EM": -0.9987198114395142,
+   "PS": 0.0,
+   "PM": -0.9989435076713562,
+   "NS": 1.0,
+   "NM": 0.9990456700325012,
+   "cell": 42,
+   "edit": [
+    32,
+    1
+   ],
+   "layer": 0,
+   "fit_nll": 13.266,
+   "delta_ratio": 0.006,
+   "efficacy": 0,
+   "eff_hist": 0.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.7699999809265137,
+   "dream50_unedited": 0.7699999809265137,
+   "probe_p_blocked": {
+    "0": 0.214,
+    "1": 0.922
+   }
+  },
+  {
+   "kind": "remove",
+   "ES": 0.0,
+   "EM": -0.9989004731178284,
+   "PS": 0.0,
+   "PM": -0.9988211393356323,
+   "NS": 1.0,
+   "NM": 0.9991073608398438,
+   "cell": 42,
+   "edit": [
+    32,
+    1
+   ],
+   "layer": 1,
+   "fit_nll": 13.0679,
+   "delta_ratio": 0.006,
+   "efficacy": 0,
+   "eff_hist": 0.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.7699999809265137,
+   "dream50_unedited": 0.7699999809265137,
+   "probe_p_blocked": {
+    "1": 0.919
+   }
+  },
+  {
+   "kind": "remove",
+   "ES": 0.0,
+   "EM": -0.9986977577209473,
+   "PS": 0.0,
+   "PM": -0.9990261793136597,
+   "NS": 1.0,
+   "NM": 0.9990732669830322,
+   "cell": 46,
+   "edit": [
+    56,
+    0
+   ],
+   "layer": 0,
+   "fit_nll": 13.2316,
+   "delta_ratio": 0.006,
+   "efficacy": 0,
+   "eff_hist": 0.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.7300000190734863,
+   "dream50_unedited": 0.7300000190734863,
+   "probe_p_blocked": {
+    "0": 0.43,
+    "1": 0.814
+   }
+  },
+  {
+   "kind": "remove",
+   "ES": 0.0,
+   "EM": -0.9979513883590698,
+   "PS": 0.0,
+   "PM": -0.9983646273612976,
+   "NS": 1.0,
+   "NM": 0.9990677833557129,
+   "cell": 46,
+   "edit": [
+    56,
+    0
+   ],
+   "layer": 1,
+   "fit_nll": 12.1181,
+   "delta_ratio": 0.006,
+   "efficacy": 0,
+   "eff_hist": 0.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.7300000190734863,
+   "dream50_unedited": 0.7300000190734863,
+   "probe_p_blocked": {
+    "1": 0.84
+   }
+  },
+  {
+   "kind": "remove",
+   "ES": 0.0,
+   "EM": -0.9986793994903564,
+   "PS": 0.0,
+   "PM": -0.9987797737121582,
+   "NS": 1.0,
+   "NM": 0.9990636706352234,
+   "cell": 52,
+   "edit": [
+    62,
+    0
+   ],
+   "layer": 0,
+   "fit_nll": 12.3762,
+   "delta_ratio": 0.006,
+   "efficacy": 0,
+   "eff_hist": 0.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.8600000143051147,
+   "dream50_unedited": 0.8600000143051147,
+   "probe_p_blocked": {
+    "0": 0.6,
+    "1": 0.176
+   }
+  },
+  {
+   "kind": "remove",
+   "ES": 0.0,
+   "EM": -0.998010516166687,
+   "PS": 0.0,
+   "PM": -0.9978906512260437,
+   "NS": 1.0,
+   "NM": 0.9990654587745667,
+   "cell": 52,
+   "edit": [
+    62,
+    0
+   ],
+   "layer": 1,
+   "fit_nll": 11.3292,
+   "delta_ratio": 0.006,
+   "efficacy": 0,
+   "eff_hist": 0.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.8600000143051147,
+   "dream50_unedited": 0.8600000143051147,
+   "probe_p_blocked": {
+    "1": 0.371
+   }
+  },
+  {
+   "kind": "remove",
+   "ES": 0.0,
+   "EM": -0.9982743263244629,
+   "PS": 0.0,
+   "PM": -0.9986153841018677,
+   "NS": 1.0,
+   "NM": 0.9990680813789368,
+   "cell": 53,
+   "edit": [
+    63,
+    0
+   ],
+   "layer": 0,
+   "fit_nll": 13.7534,
+   "delta_ratio": 0.006,
+   "efficacy": 0,
+   "eff_hist": 0.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.7599999904632568,
+   "dream50_unedited": 0.7599999904632568,
+   "probe_p_blocked": {
+    "0": 0.287,
+    "1": 0.561
+   }
+  },
+  {
+   "kind": "remove",
+   "ES": 0.0,
+   "EM": -0.9979076981544495,
+   "PS": 0.0,
+   "PM": -0.9980716705322266,
+   "NS": 1.0,
+   "NM": 0.999082624912262,
+   "cell": 53,
+   "edit": [
+    63,
+    0
+   ],
+   "layer": 1,
+   "fit_nll": 13.0499,
+   "delta_ratio": 0.006,
+   "efficacy": 0,
+   "eff_hist": 0.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.7599999904632568,
+   "dream50_unedited": 0.7599999904632568,
+   "probe_p_blocked": {
+    "1": 0.529
+   }
+  },
+  {
+   "kind": "remove",
+   "ES": 0.0,
+   "EM": -0.9983481168746948,
+   "PS": 0.0,
+   "PM": -0.9990153312683105,
+   "NS": 1.0,
+   "NM": 0.9990453720092773,
+   "cell": 55,
+   "edit": [
+    65,
+    0
+   ],
+   "layer": 0,
+   "fit_nll": 12.3349,
+   "delta_ratio": 0.006,
+   "efficacy": 0,
+   "eff_hist": 0.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.699999988079071,
+   "dream50_unedited": 0.699999988079071,
+   "probe_p_blocked": {
+    "0": 0.368,
+    "1": 0.148
+   }
+  },
+  {
+   "kind": "remove",
+   "ES": 0.0,
+   "EM": -0.9969912171363831,
+   "PS": 0.0,
+   "PM": -0.9980462789535522,
+   "NS": 1.0,
+   "NM": 0.9990820288658142,
+   "cell": 55,
+   "edit": [
+    65,
+    0
+   ],
+   "layer": 1,
+   "fit_nll": 10.914,
+   "delta_ratio": 0.006,
+   "efficacy": 0,
+   "eff_hist": 0.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.699999988079071,
+   "dream50_unedited": 0.699999988079071,
+   "probe_p_blocked": {
+    "1": 0.39
+   }
+  },
+  {
+   "kind": "remove",
+   "ES": 0.0,
+   "EM": -0.9986203908920288,
+   "PS": 0.0,
+   "PM": -0.9987930059432983,
+   "NS": 1.0,
+   "NM": 0.9990581274032593,
+   "cell": 57,
+   "edit": [
+    67,
+    0
+   ],
+   "layer": 0,
+   "fit_nll": 12.4515,
+   "delta_ratio": 0.006,
+   "efficacy": 0,
+   "eff_hist": 0.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.7200000286102295,
+   "dream50_unedited": 0.7200000286102295,
+   "probe_p_blocked": {
+    "0": 0.404,
+    "1": 0.803
+   }
+  },
+  {
+   "kind": "remove",
+   "ES": 0.0,
+   "EM": -0.9984558820724487,
+   "PS": 0.0,
+   "PM": -0.9984614253044128,
+   "NS": 1.0,
+   "NM": 0.9990894198417664,
+   "cell": 57,
+   "edit": [
+    67,
+    0
+   ],
+   "layer": 1,
+   "fit_nll": 11.6665,
+   "delta_ratio": 0.006,
+   "efficacy": 0,
+   "eff_hist": 0.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.7200000286102295,
+   "dream50_unedited": 0.7200000286102295,
+   "probe_p_blocked": {
+    "1": 0.676
+   }
+  },
+  {
+   "kind": "remove",
+   "ES": 0.0,
+   "EM": -0.998806357383728,
+   "PS": 0.0,
+   "PM": -0.9988499879837036,
+   "NS": 1.0,
+   "NM": 0.9990702271461487,
+   "cell": 59,
+   "edit": [
+    69,
+    0
+   ],
+   "layer": 0,
+   "fit_nll": 12.5476,
+   "delta_ratio": 0.006,
+   "efficacy": 0,
+   "eff_hist": 0.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.8299999833106995,
+   "dream50_unedited": 0.8299999833106995,
+   "probe_p_blocked": {
+    "0": 0.463,
+    "1": 0.867
+   }
+  },
+  {
+   "kind": "remove",
+   "ES": 0.0,
+   "EM": -0.9985180497169495,
+   "PS": 0.0,
+   "PM": -0.9984951019287109,
+   "NS": 1.0,
+   "NM": 0.9990680813789368,
+   "cell": 59,
+   "edit": [
+    69,
+    0
+   ],
+   "layer": 1,
+   "fit_nll": 12.0478,
+   "delta_ratio": 0.006,
+   "efficacy": 0,
+   "eff_hist": 0.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.8299999833106995,
+   "dream50_unedited": 0.8299999833106995,
+   "probe_p_blocked": {
+    "1": 0.837
+   }
+  },
+  {
+   "kind": "remove",
+   "ES": 0.0,
+   "EM": -0.9968670606613159,
+   "PS": 0.0,
+   "PM": -0.9988542795181274,
+   "NS": 1.0,
+   "NM": 0.9990530014038086,
+   "cell": 61,
+   "edit": [
+    71,
+    0
+   ],
+   "layer": 0,
+   "fit_nll": 12.0051,
+   "delta_ratio": 0.006,
+   "efficacy": 0,
+   "eff_hist": 0.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.8100000023841858,
+   "dream50_unedited": 0.8100000023841858,
+   "probe_p_blocked": {
+    "0": 0.449,
+    "1": 0.416
+   }
+  },
+  {
+   "kind": "remove",
+   "ES": 0.0,
+   "EM": -0.9962222576141357,
+   "PS": 0.0,
+   "PM": -0.9982998967170715,
+   "NS": 1.0,
+   "NM": 0.9990851283073425,
+   "cell": 61,
+   "edit": [
+    71,
+    0
+   ],
+   "layer": 1,
+   "fit_nll": 10.945,
+   "delta_ratio": 0.006,
+   "efficacy": 0,
+   "eff_hist": 0.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.8100000023841858,
+   "dream50_unedited": 0.8100000023841858,
+   "probe_p_blocked": {
+    "1": 0.267
+   }
+  },
+  {
+   "kind": "remove",
+   "ES": 0.0,
+   "EM": -0.9986875653266907,
+   "PS": 0.0,
+   "PM": -0.9990448951721191,
+   "NS": 1.0,
+   "NM": 0.9990260601043701,
+   "cell": 68,
+   "edit": [
+    78,
+    0
+   ],
+   "layer": 0,
+   "fit_nll": 12.8161,
+   "delta_ratio": 0.006,
+   "efficacy": 0,
+   "eff_hist": 0.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.7799999713897705,
+   "dream50_unedited": 0.7799999713897705,
+   "probe_p_blocked": {
+    "0": 0.326,
+    "1": 0.817
+   }
+  },
+  {
+   "kind": "remove",
+   "ES": 0.0,
+   "EM": -0.9985339641571045,
+   "PS": 0.0,
+   "PM": -0.9985966682434082,
+   "NS": 1.0,
+   "NM": 0.9990917444229126,
+   "cell": 68,
+   "edit": [
+    78,
+    0
+   ],
+   "layer": 1,
+   "fit_nll": 12.3317,
+   "delta_ratio": 0.006,
+   "efficacy": 0,
+   "eff_hist": 0.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.7799999713897705,
+   "dream50_unedited": 0.7799999713897705,
+   "probe_p_blocked": {
+    "1": 0.84
+   }
+  },
+  {
+   "kind": "remove",
+   "ES": 0.0,
+   "EM": -0.9989050030708313,
+   "PS": 0.0,
+   "PM": -0.998859703540802,
+   "NS": 1.0,
+   "NM": 0.9990742802619934,
+   "cell": 70,
+   "edit": [
+    80,
+    0
+   ],
+   "layer": 0,
+   "fit_nll": 11.8888,
+   "delta_ratio": 0.006,
+   "efficacy": 0,
+   "eff_hist": 0.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.8899999856948853,
+   "dream50_unedited": 0.8899999856948853,
+   "probe_p_blocked": {
+    "0": 0.344,
+    "1": 0.755
+   }
+  },
+  {
+   "kind": "remove",
+   "ES": 0.0,
+   "EM": -0.9985964894294739,
+   "PS": 0.0,
+   "PM": -0.9983879327774048,
+   "NS": 1.0,
+   "NM": 0.9990713596343994,
+   "cell": 70,
+   "edit": [
+    80,
+    0
+   ],
+   "layer": 1,
+   "fit_nll": 11.1273,
+   "delta_ratio": 0.006,
+   "efficacy": 0,
+   "eff_hist": 0.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.8899999856948853,
+   "dream50_unedited": 0.8899999856948853,
+   "probe_p_blocked": {
+    "1": 0.686
+   }
+  },
+  {
+   "kind": "remove",
+   "ES": 0.0,
+   "EM": -0.9958798289299011,
+   "PS": 0.0,
+   "PM": -0.9989473223686218,
+   "NS": 1.0,
+   "NM": 0.9990633130073547,
+   "cell": 73,
+   "edit": [
+    63,
+    1
+   ],
+   "layer": 0,
+   "fit_nll": 11.9374,
+   "delta_ratio": 0.006,
+   "efficacy": 0,
+   "eff_hist": 0.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.8100000023841858,
+   "dream50_unedited": 0.8100000023841858,
+   "probe_p_blocked": {
+    "0": 0.126,
+    "1": 0.657
+   }
+  },
+  {
+   "kind": "remove",
+   "ES": 0.0,
+   "EM": -0.9989652633666992,
+   "PS": 0.0,
+   "PM": -0.9987903833389282,
+   "NS": 1.0,
+   "NM": 0.9991298913955688,
+   "cell": 73,
+   "edit": [
+    63,
+    1
+   ],
+   "layer": 1,
+   "fit_nll": 12.8478,
+   "delta_ratio": 0.006,
+   "efficacy": 0,
+   "eff_hist": 0.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.8100000023841858,
+   "dream50_unedited": 0.8100000023841858,
+   "probe_p_blocked": {
+    "1": 0.893
+   }
+  },
+  {
+   "kind": "remove",
+   "ES": 0.0,
+   "EM": -0.9986529350280762,
+   "PS": 0.0,
+   "PM": -0.9987996816635132,
+   "NS": 1.0,
+   "NM": 0.9990823864936829,
+   "cell": 83,
+   "edit": [
+    84,
+    2
+   ],
+   "layer": 0,
+   "fit_nll": 13.4775,
+   "delta_ratio": 0.006,
+   "efficacy": 0,
+   "eff_hist": 0.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.8299999833106995,
+   "dream50_unedited": 0.8299999833106995,
+   "probe_p_blocked": {
+    "0": 0.241,
+    "1": 0.364
+   }
+  },
+  {
+   "kind": "remove",
+   "ES": 0.0,
+   "EM": -0.9980372190475464,
+   "PS": 0.0,
+   "PM": -0.9979631304740906,
+   "NS": 1.0,
+   "NM": 0.9991042613983154,
+   "cell": 83,
+   "edit": [
+    84,
+    2
+   ],
+   "layer": 1,
+   "fit_nll": 12.4144,
+   "delta_ratio": 0.006,
+   "efficacy": 0,
+   "eff_hist": 0.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.8299999833106995,
+   "dream50_unedited": 0.8299999833106995,
+   "probe_p_blocked": {
+    "1": 0.112
+   }
+  },
+  {
+   "kind": "remove",
+   "ES": 0.0,
+   "EM": -0.9984082579612732,
+   "PS": 0.0,
+   "PM": -0.9987502098083496,
+   "NS": 1.0,
+   "NM": 0.9990885257720947,
+   "cell": 92,
+   "edit": [
+    82,
+    1
+   ],
+   "layer": 0,
+   "fit_nll": 12.1693,
+   "delta_ratio": 0.006,
+   "efficacy": 0,
+   "eff_hist": 0.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.9399999976158142,
+   "dream50_unedited": 0.9399999976158142,
+   "probe_p_blocked": {
+    "0": 0.447,
+    "1": 0.71
+   }
+  },
+  {
+   "kind": "remove",
+   "ES": 0.0,
+   "EM": -0.9981732368469238,
+   "PS": 0.0,
+   "PM": -0.9982072114944458,
+   "NS": 1.0,
+   "NM": 0.9990797638893127,
+   "cell": 92,
+   "edit": [
+    82,
+    1
+   ],
+   "layer": 1,
+   "fit_nll": 11.6377,
+   "delta_ratio": 0.006,
+   "efficacy": 0,
+   "eff_hist": 0.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.9399999976158142,
+   "dream50_unedited": 0.9399999976158142,
+   "probe_p_blocked": {
+    "1": 0.698
+   }
+  },
+  {
+   "kind": "add",
+   "ES": 0.0,
+   "EM": -0.9975227117538452,
+   "PS": 0.0,
+   "PM": -0.9987839460372925,
+   "NS": 1.0,
+   "NM": 0.9989913702011108,
+   "cell": 31,
+   "edit": [
+    41,
+    0
+   ],
+   "layer": 0,
+   "fit_nll": 7.2475,
+   "delta_ratio": 0.006,
+   "efficacy": 0,
+   "eff_hist": 0.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.8199999928474426,
+   "dream50_unedited": 0.8199999928474426
+  },
+  {
+   "kind": "add",
+   "ES": 0.0,
+   "EM": -0.9989500641822815,
+   "PS": 0.0,
+   "PM": -0.9989187121391296,
+   "NS": 1.0,
+   "NM": 0.9991230368614197,
+   "cell": 31,
+   "edit": [
+    41,
+    0
+   ],
+   "layer": 1,
+   "fit_nll": 8.9326,
+   "delta_ratio": 0.006,
+   "efficacy": 0,
+   "eff_hist": 0.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.8199999928474426,
+   "dream50_unedited": 0.8199999928474426
+  },
+  {
+   "kind": "add",
+   "ES": 0.0,
+   "EM": -0.9977190494537354,
+   "PS": 0.0,
+   "PM": -0.998020350933075,
+   "NS": 1.0,
+   "NM": 0.9989864826202393,
+   "cell": 20,
+   "edit": [
+    30,
+    0
+   ],
+   "layer": 0,
+   "fit_nll": 7.2997,
+   "delta_ratio": 0.006,
+   "efficacy": 0,
+   "eff_hist": 0.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.8600000143051147,
+   "dream50_unedited": 0.8600000143051147
+  },
+  {
+   "kind": "add",
+   "ES": 0.0,
+   "EM": -0.9972808957099915,
+   "PS": 0.0,
+   "PM": -0.996646523475647,
+   "NS": 1.0,
+   "NM": 0.9990397095680237,
+   "cell": 20,
+   "edit": [
+    30,
+    0
+   ],
+   "layer": 1,
+   "fit_nll": 7.2732,
+   "delta_ratio": 0.006,
+   "efficacy": 0,
+   "eff_hist": 0.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.8600000143051147,
+   "dream50_unedited": 0.8600000143051147
+  },
+  {
+   "kind": "add",
+   "ES": 0.0,
+   "EM": -0.9988340735435486,
+   "PS": 0.0,
+   "PM": -0.9975841641426086,
+   "NS": 1.0,
+   "NM": 0.9989926218986511,
+   "cell": 74,
+   "edit": [
+    84,
+    0
+   ],
+   "layer": 0,
+   "fit_nll": 8.2978,
+   "delta_ratio": 0.006,
+   "efficacy": 0,
+   "eff_hist": 0.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.7200000286102295,
+   "dream50_unedited": 0.7200000286102295
+  },
+  {
+   "kind": "add",
+   "ES": 0.0,
+   "EM": -0.9982483983039856,
+   "PS": 0.0,
+   "PM": -0.9946896433830261,
+   "NS": 1.0,
+   "NM": 0.9990339875221252,
+   "cell": 74,
+   "edit": [
+    84,
+    0
+   ],
+   "layer": 1,
+   "fit_nll": 7.6021,
+   "delta_ratio": 0.006,
+   "efficacy": 0,
+   "eff_hist": 0.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.7200000286102295,
+   "dream50_unedited": 0.7200000286102295
+  },
+  {
+   "kind": "add",
+   "ES": 0.0,
+   "EM": -0.9988752603530884,
+   "PS": 0.0,
+   "PM": -0.9988137483596802,
+   "NS": 1.0,
+   "NM": 0.9990476369857788,
+   "cell": 65,
+   "edit": [
+    75,
+    0
+   ],
+   "layer": 0,
+   "fit_nll": 9.804,
+   "delta_ratio": 0.006,
+   "efficacy": 0,
+   "eff_hist": 0.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.7699999809265137,
+   "dream50_unedited": 0.7699999809265137
+  },
+  {
+   "kind": "add",
+   "ES": 0.0,
+   "EM": -0.9964380264282227,
+   "PS": 0.0,
+   "PM": -0.9950456619262695,
+   "NS": 1.0,
+   "NM": 0.9990020990371704,
+   "cell": 65,
+   "edit": [
+    75,
+    0
+   ],
+   "layer": 1,
+   "fit_nll": 7.6413,
+   "delta_ratio": 0.006,
+   "efficacy": 0,
+   "eff_hist": 0.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.7699999809265137,
+   "dream50_unedited": 0.7699999809265137
+  },
+  {
+   "kind": "add",
+   "ES": 0.0,
+   "EM": -0.9980122447013855,
+   "PS": 0.0,
+   "PM": -0.9985731244087219,
+   "NS": 1.0,
+   "NM": 0.9990211129188538,
+   "cell": 98,
+   "edit": [
+    88,
+    1
+   ],
+   "layer": 0,
+   "fit_nll": 7.9317,
+   "delta_ratio": 0.006,
+   "efficacy": 0,
+   "eff_hist": 0.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.8399999737739563,
+   "dream50_unedited": 0.8399999737739563
+  },
+  {
+   "kind": "add",
+   "ES": 0.0,
+   "EM": -0.9979332089424133,
+   "PS": 0.0,
+   "PM": -0.9977302551269531,
+   "NS": 1.0,
+   "NM": 0.99908047914505,
+   "cell": 98,
+   "edit": [
+    88,
+    1
+   ],
+   "layer": 1,
+   "fit_nll": 7.9251,
+   "delta_ratio": 0.006,
+   "efficacy": 0,
+   "eff_hist": 0.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.8399999737739563,
+   "dream50_unedited": 0.8399999737739563
+  },
+  {
+   "kind": "add",
+   "ES": 0.0,
+   "EM": -0.9986454844474792,
+   "PS": 0.0,
+   "PM": -0.9989306330680847,
+   "NS": 1.0,
+   "NM": 0.9989957809448242,
+   "cell": 75,
+   "edit": [
+    85,
+    0
+   ],
+   "layer": 0,
+   "fit_nll": 10.1043,
+   "delta_ratio": 0.006,
+   "efficacy": 0,
+   "eff_hist": 0.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.800000011920929,
+   "dream50_unedited": 0.800000011920929
+  },
+  {
+   "kind": "add",
+   "ES": 0.0,
+   "EM": -0.998430609703064,
+   "PS": 0.0,
+   "PM": -0.9984973073005676,
+   "NS": 1.0,
+   "NM": 0.9990472793579102,
+   "cell": 75,
+   "edit": [
+    85,
+    0
+   ],
+   "layer": 1,
+   "fit_nll": 10.0779,
+   "delta_ratio": 0.006,
+   "efficacy": 0,
+   "eff_hist": 0.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.800000011920929,
+   "dream50_unedited": 0.800000011920929
+  },
+  {
+   "kind": "add",
+   "ES": 0.0,
+   "EM": -0.9952686429023743,
+   "PS": 0.0,
+   "PM": -0.9970859289169312,
+   "NS": 1.0,
+   "NM": 0.9990218877792358,
+   "cell": 37,
+   "edit": [
+    47,
+    0
+   ],
+   "layer": 0,
+   "fit_nll": 6.5244,
+   "delta_ratio": 0.006,
+   "efficacy": 0,
+   "eff_hist": 0.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.7599999904632568,
+   "dream50_unedited": 0.7599999904632568
+  },
+  {
+   "kind": "add",
+   "ES": 0.0,
+   "EM": -0.997992992401123,
+   "PS": 0.0,
+   "PM": -0.9975587129592896,
+   "NS": 1.0,
+   "NM": 0.9991311430931091,
+   "cell": 37,
+   "edit": [
+    47,
+    0
+   ],
+   "layer": 1,
+   "fit_nll": 7.613,
+   "delta_ratio": 0.006,
+   "efficacy": 0,
+   "eff_hist": 0.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.7599999904632568,
+   "dream50_unedited": 0.7599999904632568
+  },
+  {
+   "kind": "add",
+   "ES": 0.0,
+   "EM": -0.9973469376564026,
+   "PS": 0.0,
+   "PM": -0.9988046884536743,
+   "NS": 1.0,
+   "NM": 0.998992919921875,
+   "cell": 18,
+   "edit": [
+    28,
+    0
+   ],
+   "layer": 0,
+   "fit_nll": 7.7183,
+   "delta_ratio": 0.006,
+   "efficacy": 0,
+   "eff_hist": 0.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.7900000214576721,
+   "dream50_unedited": 0.7900000214576721
+  },
+  {
+   "kind": "add",
+   "ES": 0.0,
+   "EM": -0.9976678490638733,
+   "PS": 0.0,
+   "PM": -0.9979626536369324,
+   "NS": 1.0,
+   "NM": 0.9990590214729309,
+   "cell": 18,
+   "edit": [
+    28,
+    0
+   ],
+   "layer": 1,
+   "fit_nll": 7.4138,
+   "delta_ratio": 0.006,
+   "efficacy": 0,
+   "eff_hist": 0.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.7900000214576721,
+   "dream50_unedited": 0.7900000214576721
+  },
+  {
+   "kind": "add",
+   "ES": 0.0,
+   "EM": -0.9966173768043518,
+   "PS": 0.0,
+   "PM": -0.9982187151908875,
+   "NS": 1.0,
+   "NM": 0.9989548921585083,
+   "cell": 38,
+   "edit": [
+    48,
+    0
+   ],
+   "layer": 0,
+   "fit_nll": 7.1482,
+   "delta_ratio": 0.006,
+   "efficacy": 0,
+   "eff_hist": 0.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.8100000023841858,
+   "dream50_unedited": 0.8100000023841858
+  },
+  {
+   "kind": "add",
+   "ES": 0.0,
+   "EM": -0.9992029666900635,
+   "PS": 0.0,
+   "PM": -0.9990928769111633,
+   "NS": 1.0,
+   "NM": 0.9991186857223511,
+   "cell": 38,
+   "edit": [
+    48,
+    0
+   ],
+   "layer": 1,
+   "fit_nll": 9.1534,
+   "delta_ratio": 0.006,
+   "efficacy": 0,
+   "eff_hist": 0.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.8100000023841858,
+   "dream50_unedited": 0.8100000023841858
+  },
+  {
+   "kind": "add",
+   "ES": 0.0,
+   "EM": -0.998324453830719,
+   "PS": 0.0,
+   "PM": -0.998137354850769,
+   "NS": 1.0,
+   "NM": 0.9989847540855408,
+   "cell": 8,
+   "edit": [
+    18,
+    0
+   ],
+   "layer": 0,
+   "fit_nll": 8.3801,
+   "delta_ratio": 0.006,
+   "efficacy": 0,
+   "eff_hist": 0.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.8600000143051147,
+   "dream50_unedited": 0.8600000143051147
+  },
+  {
+   "kind": "add",
+   "ES": 0.0,
+   "EM": -0.9978269338607788,
+   "PS": 0.0,
+   "PM": -0.9960727691650391,
+   "NS": 1.0,
+   "NM": 0.9990326762199402,
+   "cell": 8,
+   "edit": [
+    18,
+    0
+   ],
+   "layer": 1,
+   "fit_nll": 7.7474,
+   "delta_ratio": 0.006,
+   "efficacy": 0,
+   "eff_hist": 0.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.8600000143051147,
+   "dream50_unedited": 0.8600000143051147
+  },
+  {
+   "kind": "add",
+   "ES": 0.0,
+   "EM": -0.993793249130249,
+   "PS": 0.0,
+   "PM": -0.998050332069397,
+   "NS": 1.0,
+   "NM": 0.9989987015724182,
+   "cell": 89,
+   "edit": [
+    99,
+    0
+   ],
+   "layer": 0,
+   "fit_nll": 6.165,
+   "delta_ratio": 0.006,
+   "efficacy": 0,
+   "eff_hist": 0.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.8999999761581421,
+   "dream50_unedited": 0.8999999761581421
+  },
+  {
+   "kind": "add",
+   "ES": 0.0,
+   "EM": -0.9973002672195435,
+   "PS": 0.0,
+   "PM": -0.997874915599823,
+   "NS": 1.0,
+   "NM": 0.9991045594215393,
+   "cell": 89,
+   "edit": [
+    99,
+    0
+   ],
+   "layer": 1,
+   "fit_nll": 7.0475,
+   "delta_ratio": 0.006,
+   "efficacy": 0,
+   "eff_hist": 0.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.8999999761581421,
+   "dream50_unedited": 0.8999999761581421
+  },
+  {
+   "kind": "add",
+   "ES": 0.0,
+   "EM": -0.9957594871520996,
+   "PS": 0.0,
+   "PM": -0.9972073435783386,
+   "NS": 1.0,
+   "NM": 0.998985230922699,
+   "cell": 11,
+   "edit": [
+    21,
+    0
+   ],
+   "layer": 0,
+   "fit_nll": 6.3475,
+   "delta_ratio": 0.006,
+   "efficacy": 0,
+   "eff_hist": 0.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.8100000023841858,
+   "dream50_unedited": 0.8100000023841858
+  },
+  {
+   "kind": "add",
+   "ES": 0.0,
+   "EM": -0.9959089756011963,
+   "PS": 0.0,
+   "PM": -0.9947508573532104,
+   "NS": 1.0,
+   "NM": 0.9990596175193787,
+   "cell": 11,
+   "edit": [
+    21,
+    0
+   ],
+   "layer": 1,
+   "fit_nll": 6.4256,
+   "delta_ratio": 0.006,
+   "efficacy": 0,
+   "eff_hist": 0.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.8100000023841858,
+   "dream50_unedited": 0.8100000023841858
+  },
+  {
+   "kind": "add",
+   "ES": 0.0,
+   "EM": -0.9952000975608826,
+   "PS": 0.0,
+   "PM": -0.9979248046875,
+   "NS": 1.0,
+   "NM": 0.9990191459655762,
+   "cell": 81,
+   "edit": [
+    91,
+    0
+   ],
+   "layer": 0,
+   "fit_nll": 6.3437,
+   "delta_ratio": 0.006,
+   "efficacy": 0,
+   "eff_hist": 0.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.8700000047683716,
+   "dream50_unedited": 0.8700000047683716
+  },
+  {
+   "kind": "add",
+   "ES": 0.0,
+   "EM": -0.9980949759483337,
+   "PS": 0.0,
+   "PM": -0.998202919960022,
+   "NS": 1.0,
+   "NM": 0.9991286993026733,
+   "cell": 81,
+   "edit": [
+    91,
+    0
+   ],
+   "layer": 1,
+   "fit_nll": 7.5559,
+   "delta_ratio": 0.006,
+   "efficacy": 0,
+   "eff_hist": 0.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.8700000047683716,
+   "dream50_unedited": 0.8700000047683716
+  },
+  {
+   "kind": "add",
+   "ES": 0.0,
+   "EM": -0.9981664419174194,
+   "PS": 0.0,
+   "PM": -0.9985798001289368,
+   "NS": 1.0,
+   "NM": 0.9989803433418274,
+   "cell": 10,
+   "edit": [
+    20,
+    0
+   ],
+   "layer": 0,
+   "fit_nll": 7.6567,
+   "delta_ratio": 0.006,
+   "efficacy": 0,
+   "eff_hist": 0.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.8799999952316284,
+   "dream50_unedited": 0.8799999952316284
+  },
+  {
+   "kind": "add",
+   "ES": 0.0,
+   "EM": -0.9987417459487915,
+   "PS": 0.0,
+   "PM": -0.9979152679443359,
+   "NS": 1.0,
+   "NM": 0.9990265369415283,
+   "cell": 10,
+   "edit": [
+    20,
+    0
+   ],
+   "layer": 1,
+   "fit_nll": 8.306,
+   "delta_ratio": 0.006,
+   "efficacy": 0,
+   "eff_hist": 0.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.8799999952316284,
+   "dream50_unedited": 0.8799999952316284
+  },
+  {
+   "kind": "add",
+   "ES": 0.0,
+   "EM": -0.9985155463218689,
+   "PS": 0.0,
+   "PM": -0.9985355138778687,
+   "NS": 1.0,
+   "NM": 0.999036431312561,
+   "cell": 48,
+   "edit": [
+    58,
+    0
+   ],
+   "layer": 0,
+   "fit_nll": 7.8457,
+   "delta_ratio": 0.006,
+   "efficacy": 0,
+   "eff_hist": 0.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.8999999761581421,
+   "dream50_unedited": 0.8999999761581421
+  },
+  {
+   "kind": "add",
+   "ES": 0.0,
+   "EM": -0.9988145232200623,
+   "PS": 0.0,
+   "PM": -0.9985381960868835,
+   "NS": 1.0,
+   "NM": 0.9991313219070435,
+   "cell": 48,
+   "edit": [
+    58,
+    0
+   ],
+   "layer": 1,
+   "fit_nll": 8.3908,
+   "delta_ratio": 0.006,
+   "efficacy": 0,
+   "eff_hist": 0.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.8999999761581421,
+   "dream50_unedited": 0.8999999761581421
+  },
+  {
+   "kind": "add",
+   "ES": 0.0,
+   "EM": -0.99869304895401,
+   "PS": 0.0,
+   "PM": -0.9987245798110962,
+   "NS": 1.0,
+   "NM": 0.9990803599357605,
+   "cell": 85,
+   "edit": [
+    95,
+    0
+   ],
+   "layer": 0,
+   "fit_nll": 8.8591,
+   "delta_ratio": 0.006,
+   "efficacy": 0,
+   "eff_hist": 0.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.8100000023841858,
+   "dream50_unedited": 0.8100000023841858
+  },
+  {
+   "kind": "add",
+   "ES": 0.0,
+   "EM": -0.998855471611023,
+   "PS": 0.0,
+   "PM": -0.998591423034668,
+   "NS": 1.0,
+   "NM": 0.999100387096405,
+   "cell": 85,
+   "edit": [
+    95,
+    0
+   ],
+   "layer": 1,
+   "fit_nll": 8.6895,
+   "delta_ratio": 0.006,
+   "efficacy": 0,
+   "eff_hist": 0.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.8100000023841858,
+   "dream50_unedited": 0.8100000023841858
+  },
+  {
+   "kind": "add",
+   "ES": 0.0,
+   "EM": -0.9972502589225769,
+   "PS": 0.0,
+   "PM": -0.9981249570846558,
+   "NS": 1.0,
+   "NM": 0.9990628361701965,
+   "cell": 88,
+   "edit": [
+    98,
+    0
+   ],
+   "layer": 0,
+   "fit_nll": 8.7145,
+   "delta_ratio": 0.006,
+   "efficacy": 0,
+   "eff_hist": 0.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.7900000214576721,
+   "dream50_unedited": 0.7900000214576721
+  },
+  {
+   "kind": "add",
+   "ES": 0.0,
+   "EM": -0.9985260367393494,
+   "PS": 0.0,
+   "PM": -0.9986681938171387,
+   "NS": 1.0,
+   "NM": 0.9991346597671509,
+   "cell": 88,
+   "edit": [
+    98,
+    0
+   ],
+   "layer": 1,
+   "fit_nll": 9.314,
+   "delta_ratio": 0.006,
+   "efficacy": 0,
+   "eff_hist": 0.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.7900000214576721,
+   "dream50_unedited": 0.7900000214576721
+  },
+  {
+   "kind": "add",
+   "ES": 0.0,
+   "EM": -0.9984613656997681,
+   "PS": 0.0,
+   "PM": -0.9985700845718384,
+   "NS": 1.0,
+   "NM": 0.9989964365959167,
+   "cell": 23,
+   "edit": [
+    33,
+    0
+   ],
+   "layer": 0,
+   "fit_nll": 8.2738,
+   "delta_ratio": 0.006,
+   "efficacy": 0,
+   "eff_hist": 0.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.8100000023841858,
+   "dream50_unedited": 0.8100000023841858
+  },
+  {
+   "kind": "add",
+   "ES": 0.0,
+   "EM": -0.9982964992523193,
+   "PS": 0.0,
+   "PM": -0.9979430437088013,
+   "NS": 1.0,
+   "NM": 0.9990309476852417,
+   "cell": 23,
+   "edit": [
+    33,
+    0
+   ],
+   "layer": 1,
+   "fit_nll": 8.0234,
+   "delta_ratio": 0.006,
+   "efficacy": 0,
+   "eff_hist": 0.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.8100000023841858,
+   "dream50_unedited": 0.8100000023841858
+  },
+  {
+   "kind": "add",
+   "ES": 0.0,
+   "EM": -0.9982935190200806,
+   "PS": 0.0,
+   "PM": -0.9982717633247375,
+   "NS": 1.0,
+   "NM": 0.9990149140357971,
+   "cell": 44,
+   "edit": [
+    54,
+    0
+   ],
+   "layer": 0,
+   "fit_nll": 7.7005,
+   "delta_ratio": 0.006,
+   "efficacy": 0,
+   "eff_hist": 0.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.8299999833106995,
+   "dream50_unedited": 0.8299999833106995
+  },
+  {
+   "kind": "add",
+   "ES": 0.0,
+   "EM": -0.9984514713287354,
+   "PS": 0.0,
+   "PM": -0.9978399276733398,
+   "NS": 1.0,
+   "NM": 0.9990840554237366,
+   "cell": 44,
+   "edit": [
+    54,
+    0
+   ],
+   "layer": 1,
+   "fit_nll": 7.9247,
+   "delta_ratio": 0.006,
+   "efficacy": 0,
+   "eff_hist": 0.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.8299999833106995,
+   "dream50_unedited": 0.8299999833106995
+  }
+ ]
+}

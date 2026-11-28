@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+data/
+papers/
+results/ckpt/
+results/cache/
+*.pt
+.DS_Store
+results/rome_paper.txt
+
+records/

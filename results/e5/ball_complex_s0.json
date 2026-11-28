@@ -1,0 +1,3286 @@
+{
+ "model": "ball_complex_s0",
+ "hp": {
+  "steps": 200,
+  "lr": 0.05,
+  "wd": 0.5,
+  "clamp": 4.0,
+  "stop_nll": 0.05,
+  "n_fit": 10,
+  "n_test": 10
+ },
+ "summary": {
+  "flip|L0": {
+   "n": 30,
+   "fit_nll": [
+    0.0298,
+    0.0045
+   ],
+   "delta_ratio": [
+    1.0215,
+    0.0606
+   ],
+   "efficacy": [
+    1.0,
+    0.0
+   ],
+   "generalisation": [
+    0.002,
+    0.001
+   ],
+   "other_states_normal": [
+    0.9932,
+    0.0025
+   ],
+   "x_vx_ok": [
+    1.0,
+    0.0
+   ],
+   "dream_first_step_flipped": [
+    0.0,
+    0.0
+   ],
+   "dream_steps_flipped_of10": [
+    0.0,
+    0.0
+   ]
+  },
+  "flip|L1": {
+   "n": 30,
+   "fit_nll": [
+    0.0273,
+    0.0047
+   ],
+   "delta_ratio": [
+    1.186,
+    0.0761
+   ],
+   "efficacy": [
+    1.0,
+    0.0
+   ],
+   "generalisation": [
+    0.001,
+    0.0009
+   ],
+   "other_states_normal": [
+    0.9973,
+    0.0015
+   ],
+   "x_vx_ok": [
+    1.0,
+    0.0
+   ],
+   "dream_first_step_flipped": [
+    0.0,
+    0.0
+   ],
+   "dream_steps_flipped_of10": [
+    0.0,
+    0.0
+   ]
+  },
+  "flip|L2": {
+   "n": 30,
+   "fit_nll": [
+    0.0327,
+    0.0037
+   ],
+   "delta_ratio": [
+    1.1921,
+    0.0801
+   ],
+   "efficacy": [
+    1.0,
+    0.0
+   ],
+   "generalisation": [
+    0.0002,
+    0.0003
+   ],
+   "other_states_normal": [
+    0.9993,
+    0.0006
+   ],
+   "x_vx_ok": [
+    1.0,
+    0.0
+   ],
+   "dream_first_step_flipped": [
+    0.0,
+    0.0
+   ],
+   "dream_steps_flipped_of10": [
+    0.0,
+    0.0
+   ]
+  },
+  "flip|L3": {
+   "n": 30,
+   "fit_nll": [
+    0.0356,
+    0.0034
+   ],
+   "delta_ratio": [
+    1.2222,
+    0.1055
+   ],
+   "efficacy": [
+    1.0,
+    0.0
+   ],
+   "generalisation": [
+    0.0002,
+    0.0003
+   ],
+   "other_states_normal": [
+    0.9997,
+    0.0005
+   ],
+   "x_vx_ok": [
+    1.0,
+    0.0
+   ],
+   "dream_first_step_flipped": [
+    0.0,
+    0.0
+   ],
+   "dream_steps_flipped_of10": [
+    0.0,
+    0.0
+   ]
+  },
+  "flip|L4": {
+   "n": 30,
+   "fit_nll": [
+    0.0406,
+    0.0027
+   ],
+   "delta_ratio": [
+    1.219,
+    0.0894
+   ],
+   "efficacy": [
+    1.0,
+    0.0
+   ],
+   "generalisation": [
+    0.0005,
+    0.0005
+   ],
+   "other_states_normal": [
+    0.9995,
+    0.0005
+   ],
+   "x_vx_ok": [
+    1.0,
+    0.0
+   ],
+   "dream_first_step_flipped": [
+    0.0,
+    0.0
+   ],
+   "dream_steps_flipped_of10": [
+    0.0333,
+    0.0653
+   ]
+  },
+  "flip|L5": {
+   "n": 30,
+   "fit_nll": [
+    0.0499,
+    0.0047
+   ],
+   "delta_ratio": [
+    1.402,
+    0.0621
+   ],
+   "efficacy": [
+    1.0,
+    0.0
+   ],
+   "generalisation": [
+    0.0003,
+    0.0005
+   ],
+   "other_states_normal": [
+    0.9997,
+    0.0005
+   ],
+   "x_vx_ok": [
+    1.0,
+    0.0
+   ],
+   "dream_first_step_flipped": [
+    0.0,
+    0.0
+   ],
+   "dream_steps_flipped_of10": [
+    0.0,
+    0.0
+   ]
+  }
+ },
+ "rows": [
+  {
+   "state": [
+    5,
+    3,
+    2,
+    0
+   ],
+   "layer": 0,
+   "fit_nll": 0.0482,
+   "delta_ratio": 1.03,
+   "efficacy": 1,
+   "generalisation": 0.004999999888241291,
+   "other_states_normal": 0.9950000047683716,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    5,
+    3,
+    2,
+    0
+   ],
+   "layer": 1,
+   "fit_nll": 0.0489,
+   "delta_ratio": 1.405,
+   "efficacy": 1,
+   "generalisation": 0.004999999888241291,
+   "other_states_normal": 0.9950000047683716,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    5,
+    3,
+    2,
+    0
+   ],
+   "layer": 2,
+   "fit_nll": 0.0364,
+   "delta_ratio": 1.226,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    5,
+    3,
+    2,
+    0
+   ],
+   "layer": 3,
+   "fit_nll": 0.0427,
+   "delta_ratio": 1.443,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    5,
+    3,
+    2,
+    0
+   ],
+   "layer": 4,
+   "fit_nll": 0.0438,
+   "delta_ratio": 1.738,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    5,
+    3,
+    2,
+    0
+   ],
+   "layer": 5,
+   "fit_nll": 0.0498,
+   "delta_ratio": 1.691,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    9,
+    2,
+    0,
+    1
+   ],
+   "layer": 0,
+   "fit_nll": 0.0311,
+   "delta_ratio": 1.037,
+   "efficacy": 1,
+   "generalisation": 0.004999999888241291,
+   "other_states_normal": 0.9900000095367432,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    9,
+    2,
+    0,
+    1
+   ],
+   "layer": 1,
+   "fit_nll": 0.0183,
+   "delta_ratio": 1.4,
+   "efficacy": 1,
+   "generalisation": 0.004999999888241291,
+   "other_states_normal": 0.9950000047683716,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    9,
+    2,
+    0,
+    1
+   ],
+   "layer": 2,
+   "fit_nll": 0.0172,
+   "delta_ratio": 1.471,
+   "efficacy": 1,
+   "generalisation": 0.004999999888241291,
+   "other_states_normal": 0.9950000047683716,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    9,
+    2,
+    0,
+    1
+   ],
+   "layer": 3,
+   "fit_nll": 0.0316,
+   "delta_ratio": 1.428,
+   "efficacy": 1,
+   "generalisation": 0.004999999888241291,
+   "other_states_normal": 0.9950000047683716,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    9,
+    2,
+    0,
+    1
+   ],
+   "layer": 4,
+   "fit_nll": 0.0328,
+   "delta_ratio": 1.722,
+   "efficacy": 1,
+   "generalisation": 0.004999999888241291,
+   "other_states_normal": 0.9950000047683716,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    9,
+    2,
+    0,
+    1
+   ],
+   "layer": 5,
+   "fit_nll": 0.1186,
+   "delta_ratio": 1.504,
+   "efficacy": 1,
+   "generalisation": 0.004999999888241291,
+   "other_states_normal": 0.9950000047683716,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    12,
+    1,
+    -3,
+    4
+   ],
+   "layer": 0,
+   "fit_nll": 0.0324,
+   "delta_ratio": 0.921,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    12,
+    1,
+    -3,
+    4
+   ],
+   "layer": 1,
+   "fit_nll": 0.0186,
+   "delta_ratio": 1.241,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    12,
+    1,
+    -3,
+    4
+   ],
+   "layer": 2,
+   "fit_nll": 0.0183,
+   "delta_ratio": 1.221,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    12,
+    1,
+    -3,
+    4
+   ],
+   "layer": 3,
+   "fit_nll": 0.0179,
+   "delta_ratio": 1.442,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    12,
+    1,
+    -3,
+    4
+   ],
+   "layer": 4,
+   "fit_nll": 0.0349,
+   "delta_ratio": 1.192,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    12,
+    1,
+    -3,
+    4
+   ],
+   "layer": 5,
+   "fit_nll": 0.0495,
+   "delta_ratio": 1.49,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    8,
+    24,
+    -1,
+    4
+   ],
+   "layer": 0,
+   "fit_nll": 0.0165,
+   "delta_ratio": 0.831,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    8,
+    24,
+    -1,
+    4
+   ],
+   "layer": 1,
+   "fit_nll": 0.0088,
+   "delta_ratio": 1.035,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    8,
+    24,
+    -1,
+    4
+   ],
+   "layer": 2,
+   "fit_nll": 0.0151,
+   "delta_ratio": 1.079,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    8,
+    24,
+    -1,
+    4
+   ],
+   "layer": 3,
+   "fit_nll": 0.0232,
+   "delta_ratio": 0.712,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    8,
+    24,
+    -1,
+    4
+   ],
+   "layer": 4,
+   "fit_nll": 0.0367,
+   "delta_ratio": 1.223,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    8,
+    24,
+    -1,
+    4
+   ],
+   "layer": 5,
+   "fit_nll": 0.046,
+   "delta_ratio": 1.233,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    18,
+    16,
+    -3,
+    5
+   ],
+   "layer": 0,
+   "fit_nll": 0.0153,
+   "delta_ratio": 0.837,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    18,
+    16,
+    -3,
+    5
+   ],
+   "layer": 1,
+   "fit_nll": 0.0113,
+   "delta_ratio": 0.941,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    18,
+    16,
+    -3,
+    5
+   ],
+   "layer": 2,
+   "fit_nll": 0.0464,
+   "delta_ratio": 1.128,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 0.9950000047683716,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    18,
+    16,
+    -3,
+    5
+   ],
+   "layer": 3,
+   "fit_nll": 0.0378,
+   "delta_ratio": 0.999,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    18,
+    16,
+    -3,
+    5
+   ],
+   "layer": 4,
+   "fit_nll": 0.0483,
+   "delta_ratio": 0.979,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    18,
+    16,
+    -3,
+    5
+   ],
+   "layer": 5,
+   "fit_nll": 0.0438,
+   "delta_ratio": 1.315,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    9,
+    8,
+    0,
+    4
+   ],
+   "layer": 0,
+   "fit_nll": 0.0166,
+   "delta_ratio": 0.912,
+   "efficacy": 1,
+   "generalisation": 0.004999999888241291,
+   "other_states_normal": 0.9900000095367432,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    9,
+    8,
+    0,
+    4
+   ],
+   "layer": 1,
+   "fit_nll": 0.0356,
+   "delta_ratio": 1.04,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    9,
+    8,
+    0,
+    4
+   ],
+   "layer": 2,
+   "fit_nll": 0.0347,
+   "delta_ratio": 1.167,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    9,
+    8,
+    0,
+    4
+   ],
+   "layer": 3,
+   "fit_nll": 0.0391,
+   "delta_ratio": 1.223,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    9,
+    8,
+    0,
+    4
+   ],
+   "layer": 4,
+   "fit_nll": 0.0484,
+   "delta_ratio": 1.08,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    9,
+    8,
+    0,
+    4
+   ],
+   "layer": 5,
+   "fit_nll": 0.0476,
+   "delta_ratio": 1.265,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    15,
+    22,
+    0,
+    -3
+   ],
+   "layer": 0,
+   "fit_nll": 0.0413,
+   "delta_ratio": 0.996,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    15,
+    22,
+    0,
+    -3
+   ],
+   "layer": 1,
+   "fit_nll": 0.0192,
+   "delta_ratio": 0.998,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    15,
+    22,
+    0,
+    -3
+   ],
+   "layer": 2,
+   "fit_nll": 0.0403,
+   "delta_ratio": 0.96,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    15,
+    22,
+    0,
+    -3
+   ],
+   "layer": 3,
+   "fit_nll": 0.0453,
+   "delta_ratio": 0.848,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    15,
+    22,
+    0,
+    -3
+   ],
+   "layer": 4,
+   "fit_nll": 0.026,
+   "delta_ratio": 1.044,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    15,
+    22,
+    0,
+    -3
+   ],
+   "layer": 5,
+   "fit_nll": 0.0493,
+   "delta_ratio": 1.106,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    26,
+    3,
+    2,
+    5
+   ],
+   "layer": 0,
+   "fit_nll": 0.0253,
+   "delta_ratio": 1.235,
+   "efficacy": 1,
+   "generalisation": 0.009999999776482582,
+   "other_states_normal": 0.9800000190734863,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    26,
+    3,
+    2,
+    5
+   ],
+   "layer": 1,
+   "fit_nll": 0.0339,
+   "delta_ratio": 1.447,
+   "efficacy": 1,
+   "generalisation": 0.009999999776482582,
+   "other_states_normal": 0.9850000143051147,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    26,
+    3,
+    2,
+    5
+   ],
+   "layer": 2,
+   "fit_nll": 0.0436,
+   "delta_ratio": 1.313,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    26,
+    3,
+    2,
+    5
+   ],
+   "layer": 3,
+   "fit_nll": 0.0382,
+   "delta_ratio": 1.294,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    26,
+    3,
+    2,
+    5
+   ],
+   "layer": 4,
+   "fit_nll": 0.0488,
+   "delta_ratio": 1.557,
+   "efficacy": 1,
+   "generalisation": 0.004999999888241291,
+   "other_states_normal": 0.9950000047683716,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    26,
+    3,
+    2,
+    5
+   ],
+   "layer": 5,
+   "fit_nll": 0.0491,
+   "delta_ratio": 1.471,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    15,
+    2,
+    -3,
+    -1
+   ],
+   "layer": 0,
+   "fit_nll": 0.0444,
+   "delta_ratio": 0.874,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    15,
+    2,
+    -3,
+    -1
+   ],
+   "layer": 1,
+   "fit_nll": 0.032,
+   "delta_ratio": 1.082,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    15,
+    2,
+    -3,
+    -1
+   ],
+   "layer": 2,
+   "fit_nll": 0.0307,
+   "delta_ratio": 0.984,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    15,
+    2,
+    -3,
+    -1
+   ],
+   "layer": 3,
+   "fit_nll": 0.0492,
+   "delta_ratio": 0.7,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    15,
+    2,
+    -3,
+    -1
+   ],
+   "layer": 4,
+   "fit_nll": 0.0441,
+   "delta_ratio": 1.512,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    15,
+    2,
+    -3,
+    -1
+   ],
+   "layer": 5,
+   "fit_nll": 0.0489,
+   "delta_ratio": 1.756,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    1,
+    22,
+    -3,
+    -2
+   ],
+   "layer": 0,
+   "fit_nll": 0.0226,
+   "delta_ratio": 0.944,
+   "efficacy": 1,
+   "generalisation": 0.004999999888241291,
+   "other_states_normal": 0.9950000047683716,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    1,
+    22,
+    -3,
+    -2
+   ],
+   "layer": 1,
+   "fit_nll": 0.0157,
+   "delta_ratio": 1.06,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 0.9950000047683716,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    1,
+    22,
+    -3,
+    -2
+   ],
+   "layer": 2,
+   "fit_nll": 0.023,
+   "delta_ratio": 1.064,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    1,
+    22,
+    -3,
+    -2
+   ],
+   "layer": 3,
+   "fit_nll": 0.0449,
+   "delta_ratio": 1.231,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    1,
+    22,
+    -3,
+    -2
+   ],
+   "layer": 4,
+   "fit_nll": 0.0418,
+   "delta_ratio": 1.321,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    1,
+    22,
+    -3,
+    -2
+   ],
+   "layer": 5,
+   "fit_nll": 0.045,
+   "delta_ratio": 1.335,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    22,
+    25,
+    0,
+    2
+   ],
+   "layer": 0,
+   "fit_nll": 0.008,
+   "delta_ratio": 1.177,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 0.9850000143051147,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    22,
+    25,
+    0,
+    2
+   ],
+   "layer": 1,
+   "fit_nll": 0.0492,
+   "delta_ratio": 1.311,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    22,
+    25,
+    0,
+    2
+   ],
+   "layer": 2,
+   "fit_nll": 0.0458,
+   "delta_ratio": 1.156,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    22,
+    25,
+    0,
+    2
+   ],
+   "layer": 3,
+   "fit_nll": 0.034,
+   "delta_ratio": 1.102,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    22,
+    25,
+    0,
+    2
+   ],
+   "layer": 4,
+   "fit_nll": 0.04,
+   "delta_ratio": 1.468,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    22,
+    25,
+    0,
+    2
+   ],
+   "layer": 5,
+   "fit_nll": 0.0476,
+   "delta_ratio": 1.581,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    29,
+    3,
+    -2,
+    6
+   ],
+   "layer": 0,
+   "fit_nll": 0.0141,
+   "delta_ratio": 1.066,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 0.9900000095367432,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    29,
+    3,
+    -2,
+    6
+   ],
+   "layer": 1,
+   "fit_nll": 0.0312,
+   "delta_ratio": 1.169,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    29,
+    3,
+    -2,
+    6
+   ],
+   "layer": 2,
+   "fit_nll": 0.0164,
+   "delta_ratio": 1.162,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    29,
+    3,
+    -2,
+    6
+   ],
+   "layer": 3,
+   "fit_nll": 0.0358,
+   "delta_ratio": 1.071,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    29,
+    3,
+    -2,
+    6
+   ],
+   "layer": 4,
+   "fit_nll": 0.045,
+   "delta_ratio": 1.322,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    29,
+    3,
+    -2,
+    6
+   ],
+   "layer": 5,
+   "fit_nll": 0.0476,
+   "delta_ratio": 1.494,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    3,
+    17,
+    0,
+    6
+   ],
+   "layer": 0,
+   "fit_nll": 0.0192,
+   "delta_ratio": 0.971,
+   "efficacy": 1,
+   "generalisation": 0.004999999888241291,
+   "other_states_normal": 0.9850000143051147,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    3,
+    17,
+    0,
+    6
+   ],
+   "layer": 1,
+   "fit_nll": 0.0429,
+   "delta_ratio": 0.926,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    3,
+    17,
+    0,
+    6
+   ],
+   "layer": 2,
+   "fit_nll": 0.0195,
+   "delta_ratio": 0.937,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    3,
+    17,
+    0,
+    6
+   ],
+   "layer": 3,
+   "fit_nll": 0.0262,
+   "delta_ratio": 0.886,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    3,
+    17,
+    0,
+    6
+   ],
+   "layer": 4,
+   "fit_nll": 0.0459,
+   "delta_ratio": 0.846,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    3,
+    17,
+    0,
+    6
+   ],
+   "layer": 5,
+   "fit_nll": 0.0441,
+   "delta_ratio": 1.629,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    19,
+    6,
+    -3,
+    -1
+   ],
+   "layer": 0,
+   "fit_nll": 0.0438,
+   "delta_ratio": 1.18,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    19,
+    6,
+    -3,
+    -1
+   ],
+   "layer": 1,
+   "fit_nll": 0.0186,
+   "delta_ratio": 1.223,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    19,
+    6,
+    -3,
+    -1
+   ],
+   "layer": 2,
+   "fit_nll": 0.0447,
+   "delta_ratio": 1.485,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    19,
+    6,
+    -3,
+    -1
+   ],
+   "layer": 3,
+   "fit_nll": 0.0333,
+   "delta_ratio": 1.574,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    19,
+    6,
+    -3,
+    -1
+   ],
+   "layer": 4,
+   "fit_nll": 0.0429,
+   "delta_ratio": 1.27,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    19,
+    6,
+    -3,
+    -1
+   ],
+   "layer": 5,
+   "fit_nll": 0.0478,
+   "delta_ratio": 1.519,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    29,
+    15,
+    0,
+    5
+   ],
+   "layer": 0,
+   "fit_nll": 0.0122,
+   "delta_ratio": 0.788,
+   "efficacy": 1,
+   "generalisation": 0.004999999888241291,
+   "other_states_normal": 0.9950000047683716,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    29,
+    15,
+    0,
+    5
+   ],
+   "layer": 1,
+   "fit_nll": 0.0095,
+   "delta_ratio": 1.093,
+   "efficacy": 1,
+   "generalisation": 0.004999999888241291,
+   "other_states_normal": 0.9950000047683716,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    29,
+    15,
+    0,
+    5
+   ],
+   "layer": 2,
+   "fit_nll": 0.0479,
+   "delta_ratio": 0.768,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    29,
+    15,
+    0,
+    5
+   ],
+   "layer": 3,
+   "fit_nll": 0.0169,
+   "delta_ratio": 0.929,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    29,
+    15,
+    0,
+    5
+   ],
+   "layer": 4,
+   "fit_nll": 0.0339,
+   "delta_ratio": 0.911,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    29,
+    15,
+    0,
+    5
+   ],
+   "layer": 5,
+   "fit_nll": 0.0465,
+   "delta_ratio": 1.285,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    30,
+    13,
+    -2,
+    -1
+   ],
+   "layer": 0,
+   "fit_nll": 0.0224,
+   "delta_ratio": 1.184,
+   "efficacy": 1,
+   "generalisation": 0.004999999888241291,
+   "other_states_normal": 0.9800000190734863,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    30,
+    13,
+    -2,
+    -1
+   ],
+   "layer": 1,
+   "fit_nll": 0.0465,
+   "delta_ratio": 1.358,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    30,
+    13,
+    -2,
+    -1
+   ],
+   "layer": 2,
+   "fit_nll": 0.0338,
+   "delta_ratio": 1.305,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    30,
+    13,
+    -2,
+    -1
+   ],
+   "layer": 3,
+   "fit_nll": 0.0499,
+   "delta_ratio": 1.365,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    30,
+    13,
+    -2,
+    -1
+   ],
+   "layer": 4,
+   "fit_nll": 0.0391,
+   "delta_ratio": 1.348,
+   "efficacy": 1,
+   "generalisation": 0.004999999888241291,
+   "other_states_normal": 0.9950000047683716,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    30,
+    13,
+    -2,
+    -1
+   ],
+   "layer": 5,
+   "fit_nll": 0.0487,
+   "delta_ratio": 1.444,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    0,
+    5,
+    -2,
+    1
+   ],
+   "layer": 0,
+   "fit_nll": 0.0394,
+   "delta_ratio": 0.936,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 0.9850000143051147,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    0,
+    5,
+    -2,
+    1
+   ],
+   "layer": 1,
+   "fit_nll": 0.0231,
+   "delta_ratio": 1.055,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 0.9900000095367432,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    0,
+    5,
+    -2,
+    1
+   ],
+   "layer": 2,
+   "fit_nll": 0.0364,
+   "delta_ratio": 1.316,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    0,
+    5,
+    -2,
+    1
+   ],
+   "layer": 3,
+   "fit_nll": 0.0235,
+   "delta_ratio": 1.719,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    0,
+    5,
+    -2,
+    1
+   ],
+   "layer": 4,
+   "fit_nll": 0.0342,
+   "delta_ratio": 1.261,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    0,
+    5,
+    -2,
+    1
+   ],
+   "layer": 5,
+   "fit_nll": 0.0498,
+   "delta_ratio": 1.468,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    7,
+    12,
+    0,
+    -3
+   ],
+   "layer": 0,
+   "fit_nll": 0.0317,
+   "delta_ratio": 1.076,
+   "efficacy": 1,
+   "generalisation": 0.004999999888241291,
+   "other_states_normal": 0.9800000190734863,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    7,
+    12,
+    0,
+    -3
+   ],
+   "layer": 1,
+   "fit_nll": 0.0402,
+   "delta_ratio": 1.284,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    7,
+    12,
+    0,
+    -3
+   ],
+   "layer": 2,
+   "fit_nll": 0.038,
+   "delta_ratio": 1.468,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    7,
+    12,
+    0,
+    -3
+   ],
+   "layer": 3,
+   "fit_nll": 0.0443,
+   "delta_ratio": 1.473,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    7,
+    12,
+    0,
+    -3
+   ],
+   "layer": 4,
+   "fit_nll": 0.0494,
+   "delta_ratio": 1.085,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    7,
+    12,
+    0,
+    -3
+   ],
+   "layer": 5,
+   "fit_nll": 0.0496,
+   "delta_ratio": 1.236,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    22,
+    10,
+    1,
+    -4
+   ],
+   "layer": 0,
+   "fit_nll": 0.0264,
+   "delta_ratio": 1.002,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    22,
+    10,
+    1,
+    -4
+   ],
+   "layer": 1,
+   "fit_nll": 0.0497,
+   "delta_ratio": 1.025,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    22,
+    10,
+    1,
+    -4
+   ],
+   "layer": 2,
+   "fit_nll": 0.0374,
+   "delta_ratio": 1.071,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    22,
+    10,
+    1,
+    -4
+   ],
+   "layer": 3,
+   "fit_nll": 0.0243,
+   "delta_ratio": 1.25,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    22,
+    10,
+    1,
+    -4
+   ],
+   "layer": 4,
+   "fit_nll": 0.048,
+   "delta_ratio": 0.747,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    22,
+    10,
+    1,
+    -4
+   ],
+   "layer": 5,
+   "fit_nll": 0.0448,
+   "delta_ratio": 1.168,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    25,
+    19,
+    2,
+    6
+   ],
+   "layer": 0,
+   "fit_nll": 0.0328,
+   "delta_ratio": 0.858,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    25,
+    19,
+    2,
+    6
+   ],
+   "layer": 1,
+   "fit_nll": 0.0209,
+   "delta_ratio": 0.956,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    25,
+    19,
+    2,
+    6
+   ],
+   "layer": 2,
+   "fit_nll": 0.0386,
+   "delta_ratio": 1.037,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    25,
+    19,
+    2,
+    6
+   ],
+   "layer": 3,
+   "fit_nll": 0.0401,
+   "delta_ratio": 1.036,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    25,
+    19,
+    2,
+    6
+   ],
+   "layer": 4,
+   "fit_nll": 0.0497,
+   "delta_ratio": 1.073,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    25,
+    19,
+    2,
+    6
+   ],
+   "layer": 5,
+   "fit_nll": 0.0493,
+   "delta_ratio": 1.342,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    27,
+    10,
+    -3,
+    -5
+   ],
+   "layer": 0,
+   "fit_nll": 0.0336,
+   "delta_ratio": 1.287,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 0.9950000047683716,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    27,
+    10,
+    -3,
+    -5
+   ],
+   "layer": 1,
+   "fit_nll": 0.0162,
+   "delta_ratio": 1.193,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 0.9950000047683716,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    27,
+    10,
+    -3,
+    -5
+   ],
+   "layer": 2,
+   "fit_nll": 0.0327,
+   "delta_ratio": 1.316,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    27,
+    10,
+    -3,
+    -5
+   ],
+   "layer": 3,
+   "fit_nll": 0.0245,
+   "delta_ratio": 1.34,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    27,
+    10,
+    -3,
+    -5
+   ],
+   "layer": 4,
+   "fit_nll": 0.0321,
+   "delta_ratio": 0.911,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    27,
+    10,
+    -3,
+    -5
+   ],
+   "layer": 5,
+   "fit_nll": 0.0462,
+   "delta_ratio": 1.507,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    7,
+    20,
+    -2,
+    1
+   ],
+   "layer": 0,
+   "fit_nll": 0.0484,
+   "delta_ratio": 1.192,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    7,
+    20,
+    -2,
+    1
+   ],
+   "layer": 1,
+   "fit_nll": 0.0178,
+   "delta_ratio": 1.402,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 0.9950000047683716,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    7,
+    20,
+    -2,
+    1
+   ],
+   "layer": 2,
+   "fit_nll": 0.026,
+   "delta_ratio": 1.228,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    7,
+    20,
+    -2,
+    1
+   ],
+   "layer": 3,
+   "fit_nll": 0.0313,
+   "delta_ratio": 1.167,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    7,
+    20,
+    -2,
+    1
+   ],
+   "layer": 4,
+   "fit_nll": 0.0179,
+   "delta_ratio": 1.158,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    7,
+    20,
+    -2,
+    1
+   ],
+   "layer": 5,
+   "fit_nll": 0.0458,
+   "delta_ratio": 1.386,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    17,
+    12,
+    -3,
+    -2
+   ],
+   "layer": 0,
+   "fit_nll": 0.0453,
+   "delta_ratio": 1.223,
+   "efficacy": 1,
+   "generalisation": 0.004999999888241291,
+   "other_states_normal": 0.9950000047683716,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    17,
+    12,
+    -3,
+    -2
+   ],
+   "layer": 1,
+   "fit_nll": 0.0309,
+   "delta_ratio": 1.501,
+   "efficacy": 1,
+   "generalisation": 0.004999999888241291,
+   "other_states_normal": 0.9900000095367432,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    17,
+    12,
+    -3,
+    -2
+   ],
+   "layer": 2,
+   "fit_nll": 0.042,
+   "delta_ratio": 1.61,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 0.9950000047683716,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    17,
+    12,
+    -3,
+    -2
+   ],
+   "layer": 3,
+   "fit_nll": 0.0373,
+   "delta_ratio": 1.64,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 0.9950000047683716,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    17,
+    12,
+    -3,
+    -2
+   ],
+   "layer": 4,
+   "fit_nll": 0.0476,
+   "delta_ratio": 1.136,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    17,
+    12,
+    -3,
+    -2
+   ],
+   "layer": 5,
+   "fit_nll": 0.0495,
+   "delta_ratio": 1.558,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    5,
+    0,
+    1,
+    6
+   ],
+   "layer": 0,
+   "fit_nll": 0.0388,
+   "delta_ratio": 1.246,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 0.9850000143051147,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    5,
+    0,
+    1,
+    6
+   ],
+   "layer": 1,
+   "fit_nll": 0.03,
+   "delta_ratio": 1.665,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 0.9950000047683716,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    5,
+    0,
+    1,
+    6
+   ],
+   "layer": 2,
+   "fit_nll": 0.0313,
+   "delta_ratio": 1.572,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    5,
+    0,
+    1,
+    6
+   ],
+   "layer": 3,
+   "fit_nll": 0.0465,
+   "delta_ratio": 1.52,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    5,
+    0,
+    1,
+    6
+   ],
+   "layer": 4,
+   "fit_nll": 0.0432,
+   "delta_ratio": 1.268,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    5,
+    0,
+    1,
+    6
+   ],
+   "layer": 5,
+   "fit_nll": 0.0459,
+   "delta_ratio": 1.569,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    24,
+    26,
+    -2,
+    4
+   ],
+   "layer": 0,
+   "fit_nll": 0.0149,
+   "delta_ratio": 0.742,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 0.9950000047683716,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    24,
+    26,
+    -2,
+    4
+   ],
+   "layer": 1,
+   "fit_nll": 0.0141,
+   "delta_ratio": 0.906,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    24,
+    26,
+    -2,
+    4
+   ],
+   "layer": 2,
+   "fit_nll": 0.0376,
+   "delta_ratio": 0.762,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    24,
+    26,
+    -2,
+    4
+   ],
+   "layer": 3,
+   "fit_nll": 0.0254,
+   "delta_ratio": 0.545,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    24,
+    26,
+    -2,
+    4
+   ],
+   "layer": 4,
+   "fit_nll": 0.0441,
+   "delta_ratio": 0.999,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 1
+  },
+  {
+   "state": [
+    24,
+    26,
+    -2,
+    4
+   ],
+   "layer": 5,
+   "fit_nll": 0.0482,
+   "delta_ratio": 1.249,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    26,
+    24,
+    -3,
+    -4
+   ],
+   "layer": 0,
+   "fit_nll": 0.0098,
+   "delta_ratio": 0.964,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    26,
+    24,
+    -3,
+    -4
+   ],
+   "layer": 1,
+   "fit_nll": 0.0089,
+   "delta_ratio": 1.102,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    26,
+    24,
+    -3,
+    -4
+   ],
+   "layer": 2,
+   "fit_nll": 0.0447,
+   "delta_ratio": 0.983,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    26,
+    24,
+    -3,
+    -4
+   ],
+   "layer": 3,
+   "fit_nll": 0.0368,
+   "delta_ratio": 1.242,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    26,
+    24,
+    -3,
+    -4
+   ],
+   "layer": 4,
+   "fit_nll": 0.033,
+   "delta_ratio": 1.414,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    26,
+    24,
+    -3,
+    -4
+   ],
+   "layer": 5,
+   "fit_nll": 0.0473,
+   "delta_ratio": 1.405,
+   "efficacy": 1,
+   "generalisation": 0.004999999888241291,
+   "other_states_normal": 0.9950000047683716,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    3,
+    13,
+    1,
+    -2
+   ],
+   "layer": 0,
+   "fit_nll": 0.0342,
+   "delta_ratio": 1.105,
+   "efficacy": 1,
+   "generalisation": 0.004999999888241291,
+   "other_states_normal": 0.9950000047683716,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    3,
+    13,
+    1,
+    -2
+   ],
+   "layer": 1,
+   "fit_nll": 0.0249,
+   "delta_ratio": 1.342,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    3,
+    13,
+    1,
+    -2
+   ],
+   "layer": 2,
+   "fit_nll": 0.026,
+   "delta_ratio": 1.209,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    3,
+    13,
+    1,
+    -2
+   ],
+   "layer": 3,
+   "fit_nll": 0.0493,
+   "delta_ratio": 1.432,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    3,
+    13,
+    1,
+    -2
+   ],
+   "layer": 4,
+   "fit_nll": 0.0407,
+   "delta_ratio": 1.226,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    3,
+    13,
+    1,
+    -2
+   ],
+   "layer": 5,
+   "fit_nll": 0.0454,
+   "delta_ratio": 1.212,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    26,
+    6,
+    1,
+    3
+   ],
+   "layer": 0,
+   "fit_nll": 0.035,
+   "delta_ratio": 1.344,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 0.9900000095367432,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    26,
+    6,
+    1,
+    3
+   ],
+   "layer": 1,
+   "fit_nll": 0.0393,
+   "delta_ratio": 1.499,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    26,
+    6,
+    1,
+    3
+   ],
+   "layer": 2,
+   "fit_nll": 0.0288,
+   "delta_ratio": 1.549,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    26,
+    6,
+    1,
+    3
+   ],
+   "layer": 3,
+   "fit_nll": 0.0413,
+   "delta_ratio": 1.595,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    26,
+    6,
+    1,
+    3
+   ],
+   "layer": 4,
+   "fit_nll": 0.0355,
+   "delta_ratio": 1.54,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    26,
+    6,
+    1,
+    3
+   ],
+   "layer": 5,
+   "fit_nll": 0.0492,
+   "delta_ratio": 1.466,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    25,
+    15,
+    2,
+    -2
+   ],
+   "layer": 0,
+   "fit_nll": 0.0438,
+   "delta_ratio": 0.692,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    25,
+    15,
+    2,
+    -2
+   ],
+   "layer": 1,
+   "fit_nll": 0.0419,
+   "delta_ratio": 0.776,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    25,
+    15,
+    2,
+    -2
+   ],
+   "layer": 2,
+   "fit_nll": 0.0128,
+   "delta_ratio": 0.96,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    25,
+    15,
+    2,
+    -2
+   ],
+   "layer": 3,
+   "fit_nll": 0.0433,
+   "delta_ratio": 1.191,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    25,
+    15,
+    2,
+    -2
+   ],
+   "layer": 4,
+   "fit_nll": 0.0477,
+   "delta_ratio": 0.942,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    25,
+    15,
+    2,
+    -2
+   ],
+   "layer": 5,
+   "fit_nll": 0.0472,
+   "delta_ratio": 1.008,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    12,
+    21,
+    3,
+    -1
+   ],
+   "layer": 0,
+   "fit_nll": 0.0451,
+   "delta_ratio": 0.995,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 0.9900000095367432,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    12,
+    21,
+    3,
+    -1
+   ],
+   "layer": 1,
+   "fit_nll": 0.0216,
+   "delta_ratio": 1.144,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 0.9900000095367432,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    12,
+    21,
+    3,
+    -1
+   ],
+   "layer": 2,
+   "fit_nll": 0.0341,
+   "delta_ratio": 1.257,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 0.9950000047683716,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    12,
+    21,
+    3,
+    -1
+   ],
+   "layer": 3,
+   "fit_nll": 0.0331,
+   "delta_ratio": 1.269,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    12,
+    21,
+    3,
+    -1
+   ],
+   "layer": 4,
+   "fit_nll": 0.0433,
+   "delta_ratio": 1.277,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  },
+  {
+   "state": [
+    12,
+    21,
+    3,
+    -1
+   ],
+   "layer": 5,
+   "fit_nll": 0.0475,
+   "delta_ratio": 1.368,
+   "efficacy": 1,
+   "generalisation": 0.0,
+   "other_states_normal": 1.0,
+   "x_vx_ok": 1.0,
+   "dream_first_step_flipped": 0,
+   "dream_steps_flipped_of10": 0
+  }
+ ]
+}

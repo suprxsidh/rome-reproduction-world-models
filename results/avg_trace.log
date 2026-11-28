@@ -1,0 +1,61 @@
+W1124 11:34:16.532000 89630 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 9347.06it/s]
+KEEP P=0.38 The Louvre is located in the city of -> Paris
+KEEP P=0.52 The iPhone is a product created by -> Apple
+skip P=0.06 The Eiffel Tower is located in the city of -> Paris
+skip P=0.08 Windows Media Player, a product created by -> Microsoft
+skip P=0.06 Danielle Darrieux's mother tongue is -> French
+skip P=0.02 The Colosseum is located in the city of -> Rome
+skip P=0.03 The Kremlin is located in the city of -> Moscow
+skip P=0.00 The Taj Mahal is located in the city of -> Agra
+skip P=0.09 Buckingham Palace is located in the city of -> London
+KEEP P=0.20 The Brandenburg Gate is located in the city of -> Berlin
+skip P=0.00 The Sagrada Familia is located in the city of -> Barcelona
+KEEP P=0.62 The Xbox is a product created by -> Microsoft
+skip P=0.00 The Walkman is a product created by -> Sony
+KEEP P=0.50 The PlayStation is a product created by -> Sony
+skip P=0.08 The Mustang is a product created by -> Ford
+skip P=0.07 The Kindle is a product created by -> Amazon
+skip P=0.01 Gmail is a product created by -> Google
+skip P=0.04 YouTube is a product created by -> Google
+skip P=0.09 Photoshop is a product created by -> Adobe
+skip P=0.10 Mount Fuji is located in the country of -> Japan
+skip P=0.03 The Great Wall is located in the country of -> China
+skip P=0.07 Machu Picchu is located in the country of -> Peru
+skip P=0.00 Angkor Wat is located in the country of -> Cambodia
+skip P=0.01 Victor Hugo's mother tongue is -> French
+skip P=0.03 Goethe's mother tongue is -> German
+skip P=0.02 Tolstoy's mother tongue is -> Russian
+skip P=0.07 Cervantes's mother tongue is -> Spanish
+skip P=0.04 Dante's mother tongue is -> Italian
+skip P=0.01 Akira Kurosawa's mother tongue is -> Japanese
+KEEP P=0.37 Jean-Paul Sartre's mother tongue is -> French
+KEEP P=0.11 Pablo Picasso's mother tongue is -> Spanish
+skip P=0.07 Albert Einstein's mother tongue is -> German
+skip P=0.01 The Acropolis is located in the city of -> Athens
+skip P=0.01 The Parthenon is located in the city of -> Athens
+skip P=0.00 The Alhambra is located in the city of -> Granada
+KEEP P=0.22 Times Square is located in the city of -> New
+KEEP P=0.54 The Golden Gate Bridge is located in the city of -> San
+KEEP P=0.24 Harvard University is located in the city of -> Cambridge
+skip P=0.00 The Rialto Bridge is located in the city of -> Venice
+skip P=0.00 Red Square is located in the city of -> Moscow
+skip P=0.00 Notre Dame is located in the city of -> Paris
+skip P=0.04 The Reichstag is located in the city of -> Berlin
+skip P=0.00 The Prado is located in the city of -> Madrid
+skip P=0.00 The Uffizi is located in the city of -> Florence
+skip P=0.00 The Bolshoi Theatre is located in the city of -> Moscow
+[1/10] done 'The Louvre is located in the city of'
+[2/10] done 'The iPhone is a product created by'
+[3/10] done 'The Brandenburg Gate is located in the city of'
+[4/10] done 'The Xbox is a product created by'
+[5/10] done 'The PlayStation is a product created by'
+[6/10] done "Jean-Paul Sartre's mother tongue is"
+[7/10] done "Pablo Picasso's mother tongue is"
+[8/10] done 'Times Square is located in the city of'
+[9/10] done 'The Golden Gate Bridge is located in the city of'
+[10/10] done 'Harvard University is located in the city of'
+
+Best layer per fact, MLP at last subject token:
+{0: 2, 1: 1, 2: 6, 4: 1}
+mean MLP score by layer: [0.21, 0.21, 0.23, 0.0, 0.01, 0.0, 0.01, 0.01, 0.01, 0.0, 0.0, 0.0]

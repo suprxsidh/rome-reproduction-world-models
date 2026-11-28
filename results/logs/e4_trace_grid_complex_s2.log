@@ -1,0 +1,17 @@
+grid_complex_s2 [border block] n=33 clean 1.000 corrupt 0.275
+    resid L5@pos2=1.000  L-1@pos1=1.000  L4@pos2=1.000
+    mlp L5@pos2=0.898  L4@pos2=0.784  L3@pos2=0.431
+    attn L2@pos2=0.607  L3@pos2=0.509  L1@pos2=0.406
+grid_complex_s2 [free move] n=224 clean 1.000 corrupt 0.199
+    resid L5@pos2=1.000  L-1@pos1=1.000  L4@pos2=1.000
+    mlp L5@pos2=0.936  L4@pos2=0.702  L3@pos2=0.319
+    attn L2@pos2=0.500  L3@pos2=0.414  L1@pos2=0.327
+grid_complex_s2 [wall block] n=63 clean 1.000 corrupt 0.344
+    resid L5@pos2=1.000  L-1@pos1=1.000  L4@pos2=1.000
+    mlp L5@pos2=0.943  L4@pos2=0.791  L3@pos2=0.487
+    attn L2@pos2=0.673  L3@pos2=0.631  L4@pos2=0.489
+grid_complex_s2 [all] n=320 clean 1.000 corrupt 0.236
+    resid L5@pos2=1.000  L-1@pos1=1.000  L4@pos2=1.000
+    mlp L5@pos2=0.934  L4@pos2=0.728  L3@pos2=0.363
+    attn L2@pos2=0.545  L3@pos2=0.466  L1@pos2=0.366
+clean correct: 1.000

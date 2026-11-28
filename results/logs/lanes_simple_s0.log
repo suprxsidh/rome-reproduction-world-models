@@ -1,0 +1,11 @@
+lanes_simple_s0: 0.113M params, device mps, resuming at step 0
+step 500 loss 0.4629 val_state_acc 0.1085 lr 9.76e-04 elapsed 9s
+step 1000 loss 0.1810 val_state_acc 0.3918 lr 9.05e-04 elapsed 18s
+step 1500 loss 0.1270 val_state_acc 0.5089 lr 7.94e-04 elapsed 26s
+step 2000 loss 0.1087 val_state_acc 0.5748 lr 6.55e-04 elapsed 34s
+step 2500 loss 0.0917 val_state_acc 0.6204 lr 5.00e-04 elapsed 43s
+step 3000 loss 0.0939 val_state_acc 0.6614 lr 3.46e-04 elapsed 51s
+step 3500 loss 0.0701 val_state_acc 0.6947 lr 2.06e-04 elapsed 59s
+step 4000 loss 0.0557 val_state_acc 0.7007 lr 9.57e-05 elapsed 67s
+step 4500 loss 0.0819 val_state_acc 0.7117 lr 2.46e-05 elapsed 76s
+step 5000 loss 0.0690 val_state_acc 0.7145 lr 9.87e-11 elapsed 84s

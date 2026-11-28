@@ -1,0 +1,50 @@
+remove 1 layers: L0 eff1 gen0.00 spec1.000 L1 eff1 gen0.00 spec1.000 L2 eff1 gen0.00 spec1.000 L3 eff1 gen0.00 spec1.000 L4 eff1 gen0.00 spec1.000 L5 eff1 gen0.00 spec1.000
+remove 3 layers: L0 eff1 gen0.00 spec0.997 L1 eff1 gen0.00 spec1.000 L2 eff1 gen0.00 spec1.000 L3 eff1 gen0.00 spec1.000 L4 eff1 gen0.00 spec1.000 L5 eff1 gen0.00 spec1.000
+remove 6 layers: L0 eff1 gen0.00 spec0.981 L1 eff1 gen0.00 spec1.000 L2 eff1 gen0.00 spec1.000 L3 eff1 gen0.00 spec1.000 L4 eff1 gen0.00 spec1.000 L5 eff1 gen0.00 spec1.000
+remove 15 layers: L0 eff1 gen0.00 spec0.991 L1 eff1 gen0.00 spec1.000 L2 eff1 gen0.00 spec1.000 L3 eff1 gen0.00 spec1.000 L4 eff1 gen0.00 spec1.000 L5 eff1 gen0.00 spec1.000
+remove 22 layers: L0 eff1 gen0.00 spec1.000 L1 eff1 gen0.00 spec1.000 L2 eff1 gen0.00 spec1.000 L3 eff1 gen0.00 spec1.000 L4 eff1 gen0.00 spec1.000 L5 eff1 gen0.00 spec1.000
+remove 26 layers: L0 eff1 gen0.00 spec1.000 L1 eff1 gen0.00 spec1.000 L2 eff1 gen0.00 spec1.000 L3 eff1 gen0.00 spec1.000 L4 eff1 gen0.00 spec1.000 L5 eff1 gen0.00 spec1.000
+remove 42 layers: L0 eff1 gen0.00 spec1.000 L1 eff1 gen0.00 spec1.000 L2 eff1 gen0.00 spec1.000 L3 eff1 gen0.00 spec1.000 L4 eff1 gen0.00 spec1.000 L5 eff1 gen0.00 spec1.000
+remove 46 layers: L0 eff1 gen0.00 spec0.981 L1 eff1 gen0.00 spec0.997 L2 eff1 gen0.00 spec1.000 L3 eff1 gen0.00 spec1.000 L4 eff1 gen0.00 spec1.000 L5 eff1 gen0.00 spec1.000
+remove 52 layers: L0 eff1 gen0.00 spec0.997 L1 eff1 gen0.00 spec1.000 L2 eff1 gen0.00 spec1.000 L3 eff1 gen0.00 spec1.000 L4 eff1 gen0.00 spec1.000 L5 eff1 gen0.00 spec1.000
+remove 53 layers: L0 eff1 gen0.00 spec0.997 L1 eff1 gen0.00 spec1.000 L2 eff1 gen0.00 spec1.000 L3 eff1 gen0.00 spec1.000 L4 eff1 gen0.00 spec1.000 L5 eff1 gen0.00 spec1.000
+remove 55 layers: L0 eff1 gen0.00 spec0.997 L1 eff1 gen0.00 spec1.000 L2 eff1 gen0.00 spec1.000 L3 eff1 gen0.00 spec1.000 L4 eff1 gen0.00 spec1.000 L5 eff1 gen0.00 spec1.000
+remove 57 layers: L0 eff1 gen0.00 spec0.956 L1 eff1 gen0.00 spec1.000 L2 eff1 gen0.00 spec1.000 L3 eff1 gen0.00 spec1.000 L4 eff1 gen0.00 spec1.000 L5 eff1 gen0.00 spec1.000
+remove 59 layers: L0 eff1 gen0.00 spec0.946 L1 eff1 gen0.00 spec0.994 L2 eff1 gen0.00 spec1.000 L3 eff1 gen0.00 spec1.000 L4 eff1 gen0.00 spec1.000 L5 eff1 gen0.00 spec1.000
+remove 61 layers: L0 eff1 gen0.00 spec0.994 L1 eff1 gen0.00 spec1.000 L2 eff1 gen0.00 spec1.000 L3 eff1 gen0.00 spec1.000 L4 eff1 gen0.00 spec1.000 L5 eff1 gen0.00 spec1.000
+remove 68 layers: L0 eff1 gen0.00 spec0.997 L1 eff1 gen0.00 spec1.000 L2 eff1 gen0.00 spec1.000 L3 eff1 gen0.00 spec1.000 L4 eff1 gen0.00 spec1.000 L5 eff1 gen0.00 spec1.000
+remove 70 layers: L0 eff1 gen0.00 spec0.997 L1 eff1 gen0.00 spec1.000 L2 eff1 gen0.00 spec1.000 L3 eff1 gen0.00 spec1.000 L4 eff1 gen0.00 spec1.000 L5 eff1 gen0.00 spec1.000
+remove 73 layers: L0 eff1 gen0.00 spec1.000 L1 eff1 gen0.00 spec1.000 L2 eff1 gen0.00 spec1.000 L3 eff1 gen0.00 spec1.000 L4 eff1 gen0.00 spec1.000 L5 eff1 gen0.00 spec1.000
+remove 83 layers: L0 eff1 gen0.00 spec0.991 L1 eff1 gen0.00 spec1.000 L2 eff1 gen0.00 spec1.000 L3 eff1 gen0.00 spec1.000 L4 eff1 gen0.00 spec1.000 L5 eff1 gen0.00 spec1.000
+remove 92 layers: L0 eff1 gen0.00 spec0.991 L1 eff1 gen0.00 spec1.000 L2 eff1 gen0.00 spec1.000 L3 eff1 gen0.00 spec1.000 L4 eff1 gen0.00 spec1.000 L5 eff1 gen0.00 spec1.000
+add 31 layers: L0 eff1 gen0.00 spec1.000 L1 eff1 gen0.00 spec1.000 L2 eff1 gen0.00 spec1.000 L3 eff1 gen0.00 spec1.000 L4 eff1 gen0.00 spec1.000 L5 eff1 gen0.00 spec1.000
+add 20 layers: L0 eff1 gen0.00 spec1.000 L1 eff1 gen0.00 spec1.000 L2 eff1 gen0.00 spec1.000 L3 eff1 gen0.00 spec1.000 L4 eff1 gen0.00 spec1.000 L5 eff1 gen0.00 spec1.000
+add 74 layers: L0 eff1 gen0.00 spec0.997 L1 eff1 gen0.00 spec1.000 L2 eff1 gen0.00 spec1.000 L3 eff1 gen0.00 spec1.000 L4 eff1 gen0.00 spec1.000 L5 eff1 gen0.00 spec1.000
+add 65 layers: L0 eff1 gen0.00 spec0.994 L1 eff1 gen0.00 spec1.000 L2 eff1 gen0.00 spec1.000 L3 eff1 gen0.00 spec1.000 L4 eff1 gen0.00 spec1.000 L5 eff1 gen0.00 spec1.000
+add 98 layers: L0 eff1 gen0.00 spec0.997 L1 eff1 gen0.00 spec1.000 L2 eff1 gen0.00 spec1.000 L3 eff1 gen0.00 spec1.000 L4 eff1 gen0.00 spec1.000 L5 eff1 gen0.00 spec1.000
+add 75 layers: L0 eff1 gen0.00 spec0.997 L1 eff1 gen0.00 spec1.000 L2 eff1 gen0.00 spec1.000 L3 eff1 gen0.00 spec1.000 L4 eff1 gen0.00 spec1.000 L5 eff1 gen0.00 spec1.000
+add 37 layers: L0 eff1 gen0.00 spec0.987 L1 eff1 gen0.00 spec1.000 L2 eff1 gen0.00 spec1.000 L3 eff1 gen0.00 spec1.000 L4 eff1 gen0.00 spec1.000 L5 eff1 gen0.00 spec1.000
+add 18 layers: L0 eff1 gen0.00 spec0.997 L1 eff1 gen0.00 spec1.000 L2 eff1 gen0.00 spec1.000 L3 eff1 gen0.00 spec1.000 L4 eff1 gen0.00 spec1.000 L5 eff1 gen0.00 spec1.000
+add 38 layers: L0 eff1 gen0.00 spec1.000 L1 eff1 gen0.00 spec1.000 L2 eff1 gen0.00 spec1.000 L3 eff1 gen0.00 spec1.000 L4 eff1 gen0.00 spec1.000 L5 eff1 gen0.00 spec1.000
+add 8 layers: L0 eff1 gen0.00 spec0.994 L1 eff1 gen0.00 spec1.000 L2 eff1 gen0.00 spec1.000 L3 eff1 gen0.00 spec1.000 L4 eff1 gen0.00 spec1.000 L5 eff1 gen0.00 spec1.000
+add 89 layers: L0 eff1 gen0.00 spec1.000 L1 eff1 gen0.00 spec1.000 L2 eff1 gen0.00 spec1.000 L3 eff1 gen0.00 spec1.000 L4 eff1 gen0.00 spec1.000 L5 eff1 gen0.00 spec1.000
+add 11 layers: L0 eff1 gen0.00 spec1.000 L1 eff1 gen0.00 spec1.000 L2 eff1 gen0.00 spec1.000 L3 eff1 gen0.00 spec1.000 L4 eff1 gen0.00 spec1.000 L5 eff1 gen0.00 spec1.000
+add 81 layers: L0 eff1 gen0.00 spec0.997 L1 eff1 gen0.00 spec1.000 L2 eff1 gen0.00 spec1.000 L3 eff1 gen0.00 spec1.000 L4 eff1 gen0.00 spec1.000 L5 eff1 gen0.00 spec1.000
+add 10 layers: L0 eff1 gen0.00 spec0.991 L1 eff1 gen0.00 spec1.000 L2 eff1 gen0.00 spec1.000 L3 eff1 gen0.00 spec1.000 L4 eff1 gen0.00 spec1.000 L5 eff1 gen0.00 spec1.000
+add 48 layers: L0 eff1 gen0.00 spec1.000 L1 eff1 gen0.00 spec1.000 L2 eff1 gen0.00 spec1.000 L3 eff1 gen0.00 spec1.000 L4 eff1 gen0.00 spec1.000 L5 eff1 gen0.00 spec1.000
+add 85 layers: L0 eff1 gen0.00 spec1.000 L1 eff1 gen0.00 spec1.000 L2 eff1 gen0.00 spec1.000 L3 eff1 gen0.00 spec1.000 L4 eff1 gen0.00 spec1.000 L5 eff1 gen0.00 spec1.000
+add 88 layers: L0 eff1 gen0.00 spec1.000 L1 eff1 gen0.00 spec1.000 L2 eff1 gen0.00 spec1.000 L3 eff1 gen0.00 spec1.000 L4 eff1 gen0.00 spec1.000 L5 eff1 gen0.00 spec1.000
+add 23 layers: L0 eff1 gen0.00 spec1.000 L1 eff1 gen0.00 spec1.000 L2 eff1 gen0.00 spec1.000 L3 eff1 gen0.00 spec1.000 L4 eff1 gen0.00 spec1.000 L5 eff1 gen0.00 spec1.000
+add 44 layers: L0 eff1 gen0.00 spec1.000 L1 eff1 gen0.00 spec1.000 L2 eff1 gen0.00 spec1.000 L3 eff1 gen0.00 spec1.000 L4 eff1 gen0.00 spec1.000 L5 eff1 gen0.00 spec1.000
+remove|L0 {'fit_nll': np.float64(0.2829), 'delta_ratio': np.float64(0.9276), 'efficacy': np.float64(1.0), 'eff_hist': np.float64(0.1579), 'generalisation': np.float64(0.0), 'specificity': np.float64(0.99), 'dream50': np.float64(0.7326), 'dream50_unedited': np.float64(0.8005)}
+remove|L1 {'fit_nll': np.float64(0.3009), 'delta_ratio': np.float64(1.0097), 'efficacy': np.float64(1.0), 'eff_hist': np.float64(0.4211), 'generalisation': np.float64(0.0), 'specificity': np.float64(0.9995), 'dream50': np.float64(0.7995), 'dream50_unedited': np.float64(0.8005)}
+remove|L2 {'fit_nll': np.float64(0.3543), 'delta_ratio': np.float64(1.2175), 'efficacy': np.float64(1.0), 'eff_hist': np.float64(0.9105), 'generalisation': np.float64(0.0), 'specificity': np.float64(1.0), 'dream50': np.float64(0.8005), 'dream50_unedited': np.float64(0.8005)}
+remove|L3 {'fit_nll': np.float64(0.3163), 'delta_ratio': np.float64(1.2963), 'efficacy': np.float64(1.0), 'eff_hist': np.float64(0.8421), 'generalisation': np.float64(0.0), 'specificity': np.float64(1.0), 'dream50': np.float64(0.8005), 'dream50_unedited': np.float64(0.8005)}
+remove|L4 {'fit_nll': np.float64(0.2775), 'delta_ratio': np.float64(1.5556), 'efficacy': np.float64(1.0), 'eff_hist': np.float64(0.4474), 'generalisation': np.float64(0.0), 'specificity': np.float64(1.0), 'dream50': np.float64(0.8005), 'dream50_unedited': np.float64(0.8005)}
+remove|L5 {'fit_nll': np.float64(0.2247), 'delta_ratio': np.float64(1.8291), 'efficacy': np.float64(1.0), 'eff_hist': np.float64(0.4421), 'generalisation': np.float64(0.0), 'specificity': np.float64(1.0), 'dream50': np.float64(0.8005), 'dream50_unedited': np.float64(0.8005)}
+add|L0 {'fit_nll': np.float64(0.017), 'delta_ratio': np.float64(0.4436), 'efficacy': np.float64(1.0), 'eff_hist': np.float64(0.2684), 'generalisation': np.float64(0.0), 'specificity': np.float64(0.9973), 'dream50': np.float64(0.7616), 'dream50_unedited': np.float64(0.8226)}
+add|L1 {'fit_nll': np.float64(0.0208), 'delta_ratio': np.float64(0.4971), 'efficacy': np.float64(1.0), 'eff_hist': np.float64(0.8), 'generalisation': np.float64(0.0), 'specificity': np.float64(1.0), 'dream50': np.float64(0.8511), 'dream50_unedited': np.float64(0.8226)}
+add|L2 {'fit_nll': np.float64(0.0195), 'delta_ratio': np.float64(0.6787), 'efficacy': np.float64(1.0), 'eff_hist': np.float64(1.0), 'generalisation': np.float64(0.0), 'specificity': np.float64(1.0), 'dream50': np.float64(0.86), 'dream50_unedited': np.float64(0.8226)}
+add|L3 {'fit_nll': np.float64(0.0146), 'delta_ratio': np.float64(0.8422), 'efficacy': np.float64(1.0), 'eff_hist': np.float64(1.0), 'generalisation': np.float64(0.0), 'specificity': np.float64(1.0), 'dream50': np.float64(0.86), 'dream50_unedited': np.float64(0.8226)}
+add|L4 {'fit_nll': np.float64(0.0283), 'delta_ratio': np.float64(1.3358), 'efficacy': np.float64(1.0), 'eff_hist': np.float64(0.9053), 'generalisation': np.float64(0.0), 'specificity': np.float64(1.0), 'dream50': np.float64(0.8589), 'dream50_unedited': np.float64(0.8226)}
+add|L5 {'fit_nll': np.float64(0.0429), 'delta_ratio': np.float64(1.8031), 'efficacy': np.float64(1.0), 'eff_hist': np.float64(0.7947), 'generalisation': np.float64(0.0), 'specificity': np.float64(1.0), 'dream50': np.float64(0.8542), 'dream50_unedited': np.float64(0.8226)}

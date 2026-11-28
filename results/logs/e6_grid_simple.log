@@ -1,0 +1,220 @@
+wall 1 unedited         fit 0.00 held 0.00 out 0.00 unch 1.000 dream 0.83 via_w 0.0
+wall 1 rome_broad       fit 0.00 held 0.00 out 0.25 unch 1.000 dream 0.83 via_w 0.0
+wall 1 multikey_lam0.1  fit 1.00 held 0.00 out 1.00 unch 1.000 dream 0.89 via_w 0.3333333432674408
+wall 1 multikey_lam1.0  fit 0.50 held 0.00 out 1.00 unch 1.000 dream 0.83 via_w 0.0
+wall 1 multikey_lam10.0 fit 0.00 held 0.00 out 0.75 unch 1.000 dream 0.83 via_w 0.0
+wall 1 lora_r1          fit 1.00 held 0.00 out 0.50 unch 1.000 dream 0.85 via_w 0.06060606241226196
+wall 1 lora_r2          fit 1.00 held 0.00 out 1.00 unch 1.000 dream 0.90 via_w 0.42424243688583374
+wall 1 lora_r4          fit 1.00 held 0.00 out 1.00 unch 1.000 dream 0.90 via_w 0.42424243688583374
+wall 1 lora_r8          fit 1.00 held 0.00 out 1.00 unch 1.000 dream 0.90 via_w 0.42424243688583374
+wall 1 lora_r16         fit 1.00 held 0.00 out 1.00 unch 1.000 dream 0.90 via_w 0.42424243688583374
+wall 1 steer            fit 0.00 held 0.00 out 0.00 unch 1.000 dream 0.83 via_w 0.0
+wall 1 finetune         fit 1.00 held 0.00 out 1.00 unch 1.000 dream 0.90 via_w 0.42424243688583374
+wall 3 unedited         fit 0.00 held 0.00 out 0.00 unch 1.000 dream 0.83 via_w 0.0
+wall 3 rome_broad       fit 0.00 held 0.00 out 0.50 unch 1.000 dream 0.83 via_w 0.029411764815449715
+wall 3 multikey_lam0.1  fit 1.00 held 0.00 out 1.00 unch 1.000 dream 0.90 via_w 0.4117647111415863
+wall 3 multikey_lam1.0  fit 1.00 held 0.00 out 0.75 unch 1.000 dream 0.87 via_w 0.23529411852359772
+wall 3 multikey_lam10.0 fit 0.00 held 0.00 out 0.75 unch 1.000 dream 0.83 via_w 0.0
+wall 3 lora_r1          fit 0.50 held 0.00 out 0.50 unch 1.000 dream 0.83 via_w 0.029411764815449715
+wall 3 lora_r2          fit 1.00 held 0.00 out 1.00 unch 1.000 dream 0.90 via_w 0.44117647409439087
+wall 3 lora_r4          fit 1.00 held 0.00 out 1.00 unch 1.000 dream 0.90 via_w 0.44117647409439087
+wall 3 lora_r8          fit 1.00 held 0.00 out 1.00 unch 1.000 dream 0.90 via_w 0.44117647409439087
+wall 3 lora_r16         fit 1.00 held 0.00 out 1.00 unch 1.000 dream 0.90 via_w 0.44117647409439087
+wall 3 steer            fit 0.00 held 0.00 out 0.00 unch 1.000 dream 0.83 via_w 0.0
+wall 3 finetune         fit 1.00 held 0.00 out 1.00 unch 1.000 dream 0.90 via_w 0.44117647409439087
+wall 6 unedited         fit 0.00 held 0.00 out 0.00 unch 1.000 dream 0.83 via_w 0.0
+wall 6 rome_broad       fit 0.50 held 0.00 out 0.00 unch 1.000 dream 0.83 via_w 0.029411764815449715
+wall 6 multikey_lam0.1  fit 1.00 held 0.00 out 0.75 unch 0.968 dream 0.74 via_w 0.0
+wall 6 multikey_lam1.0  fit 0.50 held 0.00 out 0.50 unch 0.984 dream 0.75 via_w 0.0
+wall 6 multikey_lam10.0 fit 0.00 held 0.00 out 0.00 unch 1.000 dream 0.83 via_w 0.0
+wall 6 lora_r1          fit 1.00 held 0.00 out 0.00 unch 1.000 dream 0.85 via_w 0.0882352963089943
+wall 6 lora_r2          fit 1.00 held 0.00 out 0.00 unch 1.000 dream 0.85 via_w 0.11764705926179886
+wall 6 lora_r4          fit 1.00 held 0.00 out 0.25 unch 1.000 dream 0.86 via_w 0.14705882966518402
+wall 6 lora_r8          fit 1.00 held 0.00 out 0.25 unch 1.000 dream 0.86 via_w 0.1764705926179886
+wall 6 lora_r16         fit 1.00 held 0.00 out 0.75 unch 1.000 dream 0.86 via_w 0.1764705926179886
+wall 6 steer            fit 0.00 held 0.00 out 0.00 unch 1.000 dream 0.83 via_w 0.0
+wall 6 finetune         fit 1.00 held 0.00 out 1.00 unch 1.000 dream 0.92 via_w 0.5
+wall 15 unedited         fit 0.00 held 0.00 out 0.00 unch 1.000 dream 0.80 via_w 0.0
+wall 15 rome_broad       fit 0.00 held 0.00 out 0.00 unch 0.997 dream 0.76 via_w 0.0
+wall 15 multikey_lam0.1  fit 1.00 held 0.00 out 1.00 unch 1.000 dream 0.88 via_w 0.375
+wall 15 multikey_lam1.0  fit 0.33 held 0.00 out 1.00 unch 1.000 dream 0.83 via_w 0.15000000596046448
+wall 15 multikey_lam10.0 fit 0.00 held 0.00 out 0.25 unch 1.000 dream 0.80 via_w 0.0
+wall 15 lora_r1          fit 0.00 held 0.00 out 0.00 unch 1.000 dream 0.80 via_w 0.0
+wall 15 lora_r2          fit 0.67 held 0.00 out 1.00 unch 1.000 dream 0.85 via_w 0.22499999403953552
+wall 15 lora_r4          fit 1.00 held 0.00 out 1.00 unch 1.000 dream 0.90 via_w 0.5
+wall 15 lora_r8          fit 1.00 held 0.00 out 1.00 unch 1.000 dream 0.90 via_w 0.5249999761581421
+wall 15 lora_r16         fit 1.00 held 0.00 out 1.00 unch 1.000 dream 0.91 via_w 0.550000011920929
+wall 15 steer            fit 0.00 held 0.00 out 0.00 unch 1.000 dream 0.80 via_w 0.0
+wall 15 finetune         fit 1.00 held 0.00 out 1.00 unch 1.000 dream 0.91 via_w 0.550000011920929
+wall 22 unedited         fit 0.00 held 0.00 out 0.00 unch 1.000 dream 0.77 via_w 0.0
+wall 22 rome_broad       fit 0.00 held 0.00 out 0.25 unch 1.000 dream 0.77 via_w 0.0
+wall 22 multikey_lam0.1  fit 1.00 held 0.00 out 1.00 unch 1.000 dream 0.82 via_w 0.239130437374115
+wall 22 multikey_lam1.0  fit 0.67 held 0.00 out 1.00 unch 1.000 dream 0.81 via_w 0.15217390656471252
+wall 22 multikey_lam10.0 fit 0.00 held 0.00 out 1.00 unch 1.000 dream 0.77 via_w 0.0
+wall 22 lora_r1          fit 0.67 held 0.00 out 0.75 unch 1.000 dream 0.77 via_w 0.021739130839705467
+wall 22 lora_r2          fit 1.00 held 0.00 out 1.00 unch 1.000 dream 0.86 via_w 0.3913043439388275
+wall 22 lora_r4          fit 1.00 held 0.00 out 1.00 unch 1.000 dream 0.88 via_w 0.5
+wall 22 lora_r8          fit 1.00 held 0.00 out 1.00 unch 1.000 dream 0.88 via_w 0.5
+wall 22 lora_r16         fit 1.00 held 0.00 out 1.00 unch 1.000 dream 0.88 via_w 0.5
+wall 22 steer            fit 0.00 held 0.00 out 0.00 unch 1.000 dream 0.77 via_w 0.0
+wall 22 finetune         fit 1.00 held 0.00 out 1.00 unch 1.000 dream 0.88 via_w 0.5
+wall 26 unedited         fit 0.00 held 0.00 out 0.00 unch 1.000 dream 0.73 via_w 0.0
+wall 26 rome_broad       fit 0.00 held 0.00 out 0.25 unch 1.000 dream 0.73 via_w 0.0
+wall 26 multikey_lam0.1  fit 0.67 held 0.00 out 1.00 unch 1.000 dream 0.75 via_w 0.0555555559694767
+wall 26 multikey_lam1.0  fit 0.67 held 0.00 out 1.00 unch 1.000 dream 0.74 via_w 0.03703703731298447
+wall 26 multikey_lam10.0 fit 0.00 held 0.00 out 1.00 unch 1.000 dream 0.73 via_w 0.0
+wall 26 lora_r1          fit 0.00 held 0.00 out 0.25 unch 1.000 dream 0.73 via_w 0.0
+wall 26 lora_r2          fit 0.67 held 0.00 out 0.75 unch 1.000 dream 0.79 via_w 0.20370370149612427
+wall 26 lora_r4          fit 1.00 held 0.00 out 1.00 unch 1.000 dream 0.84 via_w 0.40740740299224854
+wall 26 lora_r8          fit 1.00 held 0.00 out 1.00 unch 1.000 dream 0.85 via_w 0.42592594027519226
+wall 26 lora_r16         fit 1.00 held 0.00 out 1.00 unch 1.000 dream 0.85 via_w 0.42592594027519226
+wall 26 steer            fit 0.00 held 0.00 out 0.00 unch 1.000 dream 0.73 via_w 0.0
+wall 26 finetune         fit 1.00 held 0.00 out 1.00 unch 1.000 dream 0.85 via_w 0.4444444477558136
+wall 42 unedited         fit 0.00 held 0.00 out 0.00 unch 1.000 dream 0.85 via_w 0.0
+wall 42 rome_broad       fit 0.00 held 0.00 out 0.25 unch 1.000 dream 0.85 via_w 0.0
+wall 42 multikey_lam0.1  fit 1.00 held 0.00 out 1.00 unch 1.000 dream 0.88 via_w 0.17241379618644714
+wall 42 multikey_lam1.0  fit 1.00 held 0.00 out 0.75 unch 1.000 dream 0.87 via_w 0.06896551698446274
+wall 42 multikey_lam10.0 fit 0.00 held 0.00 out 0.75 unch 1.000 dream 0.86 via_w 0.0
+wall 42 lora_r1          fit 0.00 held 0.00 out 0.25 unch 1.000 dream 0.85 via_w 0.0
+wall 42 lora_r2          fit 1.00 held 0.00 out 1.00 unch 1.000 dream 0.88 via_w 0.13793103396892548
+wall 42 lora_r4          fit 1.00 held 0.00 out 1.00 unch 1.000 dream 0.89 via_w 0.27586206793785095
+wall 42 lora_r8          fit 1.00 held 0.00 out 1.00 unch 1.000 dream 0.89 via_w 0.27586206793785095
+wall 42 lora_r16         fit 1.00 held 0.00 out 1.00 unch 1.000 dream 0.90 via_w 0.3103448152542114
+wall 42 steer            fit 0.00 held 0.00 out 0.00 unch 1.000 dream 0.85 via_w 0.0
+wall 42 finetune         fit 1.00 held 0.00 out 1.00 unch 1.000 dream 0.90 via_w 0.3448275923728943
+wall 46 unedited         fit 0.00 held 0.00 out 0.00 unch 1.000 dream 0.74 via_w 0.0
+wall 46 rome_broad       fit 0.00 held 0.00 out 0.25 unch 1.000 dream 0.74 via_w 0.0
+wall 46 multikey_lam0.1  fit 0.67 held 0.00 out 1.00 unch 0.997 dream 0.74 via_w 0.05882352963089943
+wall 46 multikey_lam1.0  fit 0.33 held 0.00 out 1.00 unch 1.000 dream 0.75 via_w 0.03921568766236305
+wall 46 multikey_lam10.0 fit 0.00 held 0.00 out 0.25 unch 1.000 dream 0.74 via_w 0.0
+wall 46 lora_r1          fit 0.00 held 0.00 out 0.25 unch 1.000 dream 0.75 via_w 0.05882352963089943
+wall 46 lora_r2          fit 0.33 held 0.00 out 0.50 unch 1.000 dream 0.77 via_w 0.11764705926179886
+wall 46 lora_r4          fit 1.00 held 0.00 out 1.00 unch 1.000 dream 0.84 via_w 0.37254902720451355
+wall 46 lora_r8          fit 1.00 held 0.00 out 1.00 unch 1.000 dream 0.86 via_w 0.45098039507865906
+wall 46 lora_r16         fit 1.00 held 0.00 out 1.00 unch 1.000 dream 0.86 via_w 0.45098039507865906
+wall 46 steer            fit 0.00 held 0.00 out 0.00 unch 1.000 dream 0.74 via_w 0.0
+wall 46 finetune         fit 1.00 held 0.00 out 1.00 unch 1.000 dream 0.89 via_w 0.5686274766921997
+{
+"unedited": {
+"n_keys": 200.0,
+"into_wall_fit": 0.0,
+"into_wall_heldout": 0.0,
+"out_of_wall": 0.0,
+"unchanged": 1.0,
+"dream50": 0.7981,
+"dream50_via_w": 0.0
+},
+"rome_broad": {
+"n_keys": 200.0,
+"fit_nll": 3.4536,
+"into_wall_fit": 0.0625,
+"into_wall_heldout": 0.0,
+"out_of_wall": 0.2188,
+"unchanged": 0.9996,
+"dream50": 0.795,
+"dream50_via_w": 0.0074
+},
+"multikey_lam0.1": {
+"n_keys": 200.0,
+"fit_nll": 0.4182,
+"rank": 64.0,
+"into_wall_fit": 0.9167,
+"into_wall_heldout": 0.0,
+"out_of_wall": 0.9688,
+"unchanged": 0.9957,
+"dream50": 0.8244,
+"dream50_via_w": 0.2058
+},
+"multikey_lam1.0": {
+"n_keys": 200.0,
+"fit_nll": 0.4182,
+"rank": 64.0,
+"into_wall_fit": 0.625,
+"into_wall_heldout": 0.0,
+"out_of_wall": 0.875,
+"unchanged": 0.998,
+"dream50": 0.8069,
+"dream50_via_w": 0.0853
+},
+"multikey_lam10.0": {
+"n_keys": 200.0,
+"fit_nll": 0.4182,
+"rank": 64.0,
+"into_wall_fit": 0.0,
+"into_wall_heldout": 0.0,
+"out_of_wall": 0.5938,
+"unchanged": 1.0,
+"dream50": 0.7987,
+"dream50_via_w": 0.0
+},
+"lora_r1": {
+"n_keys": 200.0,
+"train_loss": 0.0627,
+"into_wall_fit": 0.3958,
+"into_wall_heldout": 0.0,
+"out_of_wall": 0.3125,
+"unchanged": 1.0,
+"dream50": 0.8044,
+"dream50_via_w": 0.0324
+},
+"lora_r2": {
+"n_keys": 200.0,
+"train_loss": 0.0314,
+"into_wall_fit": 0.8333,
+"into_wall_heldout": 0.0,
+"out_of_wall": 0.7812,
+"unchanged": 1.0,
+"dream50": 0.85,
+"dream50_via_w": 0.2573
+},
+"lora_r4": {
+"n_keys": 200.0,
+"train_loss": 0.0186,
+"into_wall_fit": 1.0,
+"into_wall_heldout": 0.0,
+"out_of_wall": 0.9062,
+"unchanged": 1.0,
+"dream50": 0.8781,
+"dream50_via_w": 0.3835
+},
+"lora_r8": {
+"n_keys": 200.0,
+"train_loss": 0.0165,
+"into_wall_fit": 1.0,
+"into_wall_heldout": 0.0,
+"out_of_wall": 0.9062,
+"unchanged": 1.0,
+"dream50": 0.8825,
+"dream50_via_w": 0.4025
+},
+"lora_r16": {
+"n_keys": 200.0,
+"train_loss": 0.0147,
+"into_wall_fit": 1.0,
+"into_wall_heldout": 0.0,
+"out_of_wall": 0.9688,
+"unchanged": 1.0,
+"dream50": 0.8837,
+"dream50_via_w": 0.4099
+},
+"steer": {
+"n_keys": 200.0,
+"train_loss": 0.1249,
+"into_wall_fit": 0.0,
+"into_wall_heldout": 0.0,
+"out_of_wall": 0.0,
+"unchanged": 1.0,
+"dream50": 0.7981,
+"dream50_via_w": 0.0
+},
+"finetune": {
+"n_keys": 200.0,
+"train_loss": 0.0006,
+"into_wall_fit": 1.0,
+"into_wall_heldout": 0.0,
+"out_of_wall": 1.0,
+"unchanged": 1.0,
+"dream50": 0.8956,
+"dream50_via_w": 0.4717
+}
+}

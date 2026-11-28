@@ -1,0 +1,50 @@
+W1125 12:55:18.010000 20774 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 17881.01it/s]
+layer 0: 50 cases, 288s
+  pre  n=50  S= 25.4  ES= 16.0  PS= 24.0  NS= 72.8
+  post n=50  S= 83.3  ES=100.0  PS=100.0  NS= 62.4
+  max insert error 1.14e-06
+layer 1: 50 cases, 223s
+  pre  n=50  S= 25.4  ES= 16.0  PS= 24.0  NS= 72.8
+  post n=50  S= 81.3  ES=100.0  PS=100.0  NS= 59.2
+  max insert error 1.13e-06
+layer 2: 50 cases, 204s
+  pre  n=50  S= 25.4  ES= 16.0  PS= 24.0  NS= 72.8
+  post n=50  S= 80.2  ES=100.0  PS= 99.0  NS= 57.8
+  max insert error 1.04e-06
+layer 3: 50 cases, 188s
+  pre  n=50  S= 25.4  ES= 16.0  PS= 24.0  NS= 72.8
+  post n=50  S= 81.2  ES=100.0  PS= 99.0  NS= 59.4
+  max insert error 1.07e-06
+layer 4: 50 cases, 183s
+  pre  n=50  S= 25.4  ES= 16.0  PS= 24.0  NS= 72.8
+  post n=50  S= 79.4  ES=100.0  PS= 99.0  NS= 56.6
+  max insert error 1.10e-06
+layer 5: 50 cases, 174s
+  pre  n=50  S= 25.4  ES= 16.0  PS= 24.0  NS= 72.8
+  post n=50  S= 76.2  ES=100.0  PS=100.0  NS= 51.6
+  max insert error 1.05e-06
+layer 6: 50 cases, 179s
+  pre  n=50  S= 25.4  ES= 16.0  PS= 24.0  NS= 72.8
+  post n=50  S= 75.4  ES=100.0  PS= 99.0  NS= 50.8
+  max insert error 1.09e-06
+layer 7: 50 cases, 188s
+  pre  n=50  S= 25.4  ES= 16.0  PS= 24.0  NS= 72.8
+  post n=50  S= 72.7  ES=100.0  PS= 99.0  NS= 47.2
+  max insert error 1.09e-06
+layer 8: 50 cases, 217s
+  pre  n=50  S= 25.4  ES= 16.0  PS= 24.0  NS= 72.8
+  post n=50  S= 70.5  ES=100.0  PS= 98.0  NS= 44.8
+  max insert error 1.20e-06
+layer 9: 50 cases, 204s
+  pre  n=50  S= 25.4  ES= 16.0  PS= 24.0  NS= 72.8
+  post n=50  S= 67.7  ES= 98.0  PS= 96.0  NS= 42.2
+  max insert error 9.87e-07
+layer 10: 50 cases, 233s
+  pre  n=50  S= 25.4  ES= 16.0  PS= 24.0  NS= 72.8
+  post n=50  S= 64.2  ES= 98.0  PS= 93.0  NS= 38.8
+  max insert error 1.68e-06
+layer 11: 50 cases, 420s
+  pre  n=50  S= 25.4  ES= 16.0  PS= 24.0  NS= 72.8
+  post n=50  S= 25.4  ES= 16.0  PS= 24.0  NS= 72.8
+  max insert error 6.81e-07

@@ -1,0 +1,1581 @@
+{
+ "model": "grid_simple_s0",
+ "hp": {
+  "steps": 200,
+  "lr": 0.05,
+  "wd": 0.5,
+  "clamp": 4.0,
+  "stop_nll": 0.05,
+  "n_fit": 10,
+  "n_test": 10
+ },
+ "summary": {
+  "remove|L0": {
+   "n": 19,
+   "fit_nll": [
+    1.3506,
+    0.1077
+   ],
+   "delta_ratio": [
+    0.7247,
+    0.0749
+   ],
+   "efficacy": [
+    1.0,
+    0.0
+   ],
+   "eff_hist": [
+    0.1789,
+    0.0552
+   ],
+   "generalisation": [
+    0.0,
+    0.0
+   ],
+   "specificity": [
+    0.7768,
+    0.0535
+   ],
+   "dream50": [
+    0.1079,
+    0.0783
+   ],
+   "dream50_unedited": [
+    0.8005,
+    0.0281
+   ]
+  },
+  "remove|L1": {
+   "n": 19,
+   "fit_nll": [
+    1.0028,
+    0.102
+   ],
+   "delta_ratio": [
+    0.8246,
+    0.0455
+   ],
+   "efficacy": [
+    1.0,
+    0.0
+   ],
+   "eff_hist": [
+    1.0,
+    0.0
+   ],
+   "generalisation": [
+    0.0,
+    0.0
+   ],
+   "specificity": [
+    1.0,
+    0.0
+   ],
+   "dream50": [
+    0.8011,
+    0.028
+   ],
+   "dream50_unedited": [
+    0.8005,
+    0.0281
+   ]
+  },
+  "add|L0": {
+   "n": 19,
+   "fit_nll": [
+    0.0328,
+    0.0056
+   ],
+   "delta_ratio": [
+    0.2806,
+    0.0391
+   ],
+   "efficacy": [
+    1.0,
+    0.0
+   ],
+   "eff_hist": [
+    0.3684,
+    0.072
+   ],
+   "generalisation": [
+    0.0,
+    0.0
+   ],
+   "specificity": [
+    0.9473,
+    0.0238
+   ],
+   "dream50": [
+    0.4395,
+    0.1114
+   ],
+   "dream50_unedited": [
+    0.8226,
+    0.0215
+   ]
+  },
+  "add|L1": {
+   "n": 19,
+   "fit_nll": [
+    0.0367,
+    0.0032
+   ],
+   "delta_ratio": [
+    0.8035,
+    0.0579
+   ],
+   "efficacy": [
+    1.0,
+    0.0
+   ],
+   "eff_hist": [
+    1.0,
+    0.0
+   ],
+   "generalisation": [
+    0.0,
+    0.0
+   ],
+   "specificity": [
+    1.0,
+    0.0
+   ],
+   "dream50": [
+    0.86,
+    0.0218
+   ],
+   "dream50_unedited": [
+    0.8226,
+    0.0215
+   ]
+  }
+ },
+ "rows": [
+  {
+   "kind": "remove",
+   "cell": 1,
+   "edit": [
+    11,
+    0
+   ],
+   "layer": 0,
+   "fit_nll": 1.2747,
+   "delta_ratio": 0.524,
+   "efficacy": 1,
+   "eff_hist": 0.0,
+   "generalisation": 0.0,
+   "specificity": 0.8233438730239868,
+   "dream50": 0.2800000011920929,
+   "dream50_unedited": 0.8199999928474426,
+   "probe_p_blocked": {
+    "0": 0.03,
+    "1": 0.924
+   }
+  },
+  {
+   "kind": "remove",
+   "cell": 1,
+   "edit": [
+    11,
+    0
+   ],
+   "layer": 1,
+   "fit_nll": 0.9581,
+   "delta_ratio": 0.742,
+   "efficacy": 1,
+   "eff_hist": 1.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.8199999928474426,
+   "dream50_unedited": 0.8199999928474426,
+   "probe_p_blocked": {
+    "1": 0.988
+   }
+  },
+  {
+   "kind": "remove",
+   "cell": 3,
+   "edit": [
+    13,
+    0
+   ],
+   "layer": 0,
+   "fit_nll": 1.1427,
+   "delta_ratio": 0.919,
+   "efficacy": 1,
+   "eff_hist": 0.4000000059604645,
+   "generalisation": 0.0,
+   "specificity": 0.6687697172164917,
+   "dream50": 0.019999999552965164,
+   "dream50_unedited": 0.8700000047683716,
+   "probe_p_blocked": {
+    "0": 0.774,
+    "1": 0.585
+   }
+  },
+  {
+   "kind": "remove",
+   "cell": 3,
+   "edit": [
+    13,
+    0
+   ],
+   "layer": 1,
+   "fit_nll": 0.8121,
+   "delta_ratio": 0.685,
+   "efficacy": 1,
+   "eff_hist": 1.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.8700000047683716,
+   "dream50_unedited": 0.8700000047683716,
+   "probe_p_blocked": {
+    "1": 0.533
+   }
+  },
+  {
+   "kind": "remove",
+   "cell": 6,
+   "edit": [
+    16,
+    0
+   ],
+   "layer": 0,
+   "fit_nll": 1.6101,
+   "delta_ratio": 0.652,
+   "efficacy": 1,
+   "eff_hist": 0.20000000298023224,
+   "generalisation": 0.0,
+   "specificity": 0.7791798114776611,
+   "dream50": 0.009999999776482582,
+   "dream50_unedited": 0.800000011920929,
+   "probe_p_blocked": {
+    "0": 0.819,
+    "1": 0.004
+   }
+  },
+  {
+   "kind": "remove",
+   "cell": 6,
+   "edit": [
+    16,
+    0
+   ],
+   "layer": 1,
+   "fit_nll": 0.8917,
+   "delta_ratio": 0.893,
+   "efficacy": 1,
+   "eff_hist": 1.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.800000011920929,
+   "dream50_unedited": 0.800000011920929,
+   "probe_p_blocked": {
+    "1": 0.011
+   }
+  },
+  {
+   "kind": "remove",
+   "cell": 15,
+   "edit": [
+    25,
+    0
+   ],
+   "layer": 0,
+   "fit_nll": 1.1639,
+   "delta_ratio": 0.69,
+   "efficacy": 1,
+   "eff_hist": 0.30000001192092896,
+   "generalisation": 0.0,
+   "specificity": 0.8892405033111572,
+   "dream50": 0.20000000298023224,
+   "dream50_unedited": 0.7699999809265137,
+   "probe_p_blocked": {
+    "0": 0.03,
+    "1": 0.614
+   }
+  },
+  {
+   "kind": "remove",
+   "cell": 15,
+   "edit": [
+    25,
+    0
+   ],
+   "layer": 1,
+   "fit_nll": 0.8171,
+   "delta_ratio": 0.762,
+   "efficacy": 1,
+   "eff_hist": 1.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.7699999809265137,
+   "dream50_unedited": 0.7699999809265137,
+   "probe_p_blocked": {
+    "1": 0.656
+   }
+  },
+  {
+   "kind": "remove",
+   "cell": 22,
+   "edit": [
+    32,
+    0
+   ],
+   "layer": 0,
+   "fit_nll": 1.7393,
+   "delta_ratio": 0.533,
+   "efficacy": 1,
+   "eff_hist": 0.30000001192092896,
+   "generalisation": 0.0,
+   "specificity": 0.844936728477478,
+   "dream50": 0.07999999821186066,
+   "dream50_unedited": 0.7200000286102295,
+   "probe_p_blocked": {
+    "0": 0.989,
+    "1": 0.977
+   }
+  },
+  {
+   "kind": "remove",
+   "cell": 22,
+   "edit": [
+    32,
+    0
+   ],
+   "layer": 1,
+   "fit_nll": 1.3726,
+   "delta_ratio": 0.864,
+   "efficacy": 1,
+   "eff_hist": 1.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.7200000286102295,
+   "dream50_unedited": 0.7200000286102295,
+   "probe_p_blocked": {
+    "1": 0.909
+   }
+  },
+  {
+   "kind": "remove",
+   "cell": 26,
+   "edit": [
+    36,
+    0
+   ],
+   "layer": 0,
+   "fit_nll": 1.6509,
+   "delta_ratio": 0.516,
+   "efficacy": 1,
+   "eff_hist": 0.20000000298023224,
+   "generalisation": 0.0,
+   "specificity": 0.9082278609275818,
+   "dream50": 0.5799999833106995,
+   "dream50_unedited": 0.800000011920929,
+   "probe_p_blocked": {
+    "0": 0.058,
+    "1": 0.942
+   }
+  },
+  {
+   "kind": "remove",
+   "cell": 26,
+   "edit": [
+    36,
+    0
+   ],
+   "layer": 1,
+   "fit_nll": 1.4512,
+   "delta_ratio": 0.928,
+   "efficacy": 1,
+   "eff_hist": 1.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.800000011920929,
+   "dream50_unedited": 0.800000011920929,
+   "probe_p_blocked": {
+    "1": 0.524
+   }
+  },
+  {
+   "kind": "remove",
+   "cell": 42,
+   "edit": [
+    32,
+    1
+   ],
+   "layer": 0,
+   "fit_nll": 1.2011,
+   "delta_ratio": 0.864,
+   "efficacy": 1,
+   "eff_hist": 0.10000000149011612,
+   "generalisation": 0.0,
+   "specificity": 0.8391166925430298,
+   "dream50": 0.20000000298023224,
+   "dream50_unedited": 0.7699999809265137,
+   "probe_p_blocked": {
+    "0": 0.002,
+    "1": 0.286
+   }
+  },
+  {
+   "kind": "remove",
+   "cell": 42,
+   "edit": [
+    32,
+    1
+   ],
+   "layer": 1,
+   "fit_nll": 0.981,
+   "delta_ratio": 0.859,
+   "efficacy": 1,
+   "eff_hist": 1.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.7799999713897705,
+   "dream50_unedited": 0.7699999809265137,
+   "probe_p_blocked": {
+    "1": 0.11
+   }
+  },
+  {
+   "kind": "remove",
+   "cell": 46,
+   "edit": [
+    56,
+    0
+   ],
+   "layer": 0,
+   "fit_nll": 1.375,
+   "delta_ratio": 0.931,
+   "efficacy": 1,
+   "eff_hist": 0.20000000298023224,
+   "generalisation": 0.0,
+   "specificity": 0.5569620132446289,
+   "dream50": 0.0,
+   "dream50_unedited": 0.7300000190734863,
+   "probe_p_blocked": {
+    "0": 0.0,
+    "1": 0.997
+   }
+  },
+  {
+   "kind": "remove",
+   "cell": 46,
+   "edit": [
+    56,
+    0
+   ],
+   "layer": 1,
+   "fit_nll": 0.8201,
+   "delta_ratio": 0.852,
+   "efficacy": 1,
+   "eff_hist": 1.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.7300000190734863,
+   "dream50_unedited": 0.7300000190734863,
+   "probe_p_blocked": {
+    "1": 0.69
+   }
+  },
+  {
+   "kind": "remove",
+   "cell": 52,
+   "edit": [
+    62,
+    0
+   ],
+   "layer": 0,
+   "fit_nll": 1.1367,
+   "delta_ratio": 0.636,
+   "efficacy": 1,
+   "eff_hist": 0.0,
+   "generalisation": 0.0,
+   "specificity": 0.7987421154975891,
+   "dream50": 0.0,
+   "dream50_unedited": 0.8600000143051147,
+   "probe_p_blocked": {
+    "0": 0.902,
+    "1": 0.805
+   }
+  },
+  {
+   "kind": "remove",
+   "cell": 52,
+   "edit": [
+    62,
+    0
+   ],
+   "layer": 1,
+   "fit_nll": 0.87,
+   "delta_ratio": 0.776,
+   "efficacy": 1,
+   "eff_hist": 1.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.8600000143051147,
+   "dream50_unedited": 0.8600000143051147,
+   "probe_p_blocked": {
+    "1": 0.845
+   }
+  },
+  {
+   "kind": "remove",
+   "cell": 53,
+   "edit": [
+    63,
+    0
+   ],
+   "layer": 0,
+   "fit_nll": 1.4594,
+   "delta_ratio": 0.86,
+   "efficacy": 1,
+   "eff_hist": 0.0,
+   "generalisation": 0.0,
+   "specificity": 0.7350157499313354,
+   "dream50": 0.03999999910593033,
+   "dream50_unedited": 0.7599999904632568,
+   "probe_p_blocked": {
+    "0": 0.834,
+    "1": 0.972
+   }
+  },
+  {
+   "kind": "remove",
+   "cell": 53,
+   "edit": [
+    63,
+    0
+   ],
+   "layer": 1,
+   "fit_nll": 1.0327,
+   "delta_ratio": 0.863,
+   "efficacy": 1,
+   "eff_hist": 1.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.7599999904632568,
+   "dream50_unedited": 0.7599999904632568,
+   "probe_p_blocked": {
+    "1": 0.386
+   }
+  },
+  {
+   "kind": "remove",
+   "cell": 55,
+   "edit": [
+    65,
+    0
+   ],
+   "layer": 0,
+   "fit_nll": 1.5355,
+   "delta_ratio": 0.525,
+   "efficacy": 1,
+   "eff_hist": 0.20000000298023224,
+   "generalisation": 0.0,
+   "specificity": 0.8417721390724182,
+   "dream50": 0.0,
+   "dream50_unedited": 0.699999988079071,
+   "probe_p_blocked": {
+    "0": 0.847,
+    "1": 0.595
+   }
+  },
+  {
+   "kind": "remove",
+   "cell": 55,
+   "edit": [
+    65,
+    0
+   ],
+   "layer": 1,
+   "fit_nll": 1.0445,
+   "delta_ratio": 0.695,
+   "efficacy": 1,
+   "eff_hist": 1.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.699999988079071,
+   "dream50_unedited": 0.699999988079071,
+   "probe_p_blocked": {
+    "1": 0.767
+   }
+  },
+  {
+   "kind": "remove",
+   "cell": 57,
+   "edit": [
+    67,
+    0
+   ],
+   "layer": 0,
+   "fit_nll": 1.2536,
+   "delta_ratio": 0.912,
+   "efficacy": 1,
+   "eff_hist": 0.0,
+   "generalisation": 0.0,
+   "specificity": 0.550632894039154,
+   "dream50": 0.019999999552965164,
+   "dream50_unedited": 0.7200000286102295,
+   "probe_p_blocked": {
+    "0": 0.958,
+    "1": 0.998
+   }
+  },
+  {
+   "kind": "remove",
+   "cell": 57,
+   "edit": [
+    67,
+    0
+   ],
+   "layer": 1,
+   "fit_nll": 0.8216,
+   "delta_ratio": 0.737,
+   "efficacy": 1,
+   "eff_hist": 1.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.7200000286102295,
+   "dream50_unedited": 0.7200000286102295,
+   "probe_p_blocked": {
+    "1": 0.935
+   }
+  },
+  {
+   "kind": "remove",
+   "cell": 59,
+   "edit": [
+    69,
+    0
+   ],
+   "layer": 0,
+   "fit_nll": 1.6952,
+   "delta_ratio": 0.95,
+   "efficacy": 1,
+   "eff_hist": 0.10000000149011612,
+   "generalisation": 0.0,
+   "specificity": 0.5141955614089966,
+   "dream50": 0.019999999552965164,
+   "dream50_unedited": 0.8299999833106995,
+   "probe_p_blocked": {
+    "0": 0.921,
+    "1": 0.196
+   }
+  },
+  {
+   "kind": "remove",
+   "cell": 59,
+   "edit": [
+    69,
+    0
+   ],
+   "layer": 1,
+   "fit_nll": 1.3567,
+   "delta_ratio": 1.132,
+   "efficacy": 1,
+   "eff_hist": 1.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.8299999833106995,
+   "dream50_unedited": 0.8299999833106995,
+   "probe_p_blocked": {
+    "1": 0.294
+   }
+  },
+  {
+   "kind": "remove",
+   "cell": 61,
+   "edit": [
+    71,
+    0
+   ],
+   "layer": 0,
+   "fit_nll": 0.9281,
+   "delta_ratio": 0.559,
+   "efficacy": 1,
+   "eff_hist": 0.30000001192092896,
+   "generalisation": 0.0,
+   "specificity": 0.8734177350997925,
+   "dream50": 0.029999999329447746,
+   "dream50_unedited": 0.8100000023841858,
+   "probe_p_blocked": {
+    "0": 0.992,
+    "1": 0.95
+   }
+  },
+  {
+   "kind": "remove",
+   "cell": 61,
+   "edit": [
+    71,
+    0
+   ],
+   "layer": 1,
+   "fit_nll": 0.7179,
+   "delta_ratio": 0.784,
+   "efficacy": 1,
+   "eff_hist": 1.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.8100000023841858,
+   "dream50_unedited": 0.8100000023841858,
+   "probe_p_blocked": {
+    "1": 0.75
+   }
+  },
+  {
+   "kind": "remove",
+   "cell": 68,
+   "edit": [
+    78,
+    0
+   ],
+   "layer": 0,
+   "fit_nll": 1.3915,
+   "delta_ratio": 0.951,
+   "efficacy": 1,
+   "eff_hist": 0.30000001192092896,
+   "generalisation": 0.0,
+   "specificity": 0.7658227682113647,
+   "dream50": 0.0,
+   "dream50_unedited": 0.7799999713897705,
+   "probe_p_blocked": {
+    "0": 0.993,
+    "1": 0.858
+   }
+  },
+  {
+   "kind": "remove",
+   "cell": 68,
+   "edit": [
+    78,
+    0
+   ],
+   "layer": 1,
+   "fit_nll": 1.0129,
+   "delta_ratio": 0.833,
+   "efficacy": 1,
+   "eff_hist": 1.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.7799999713897705,
+   "dream50_unedited": 0.7799999713897705,
+   "probe_p_blocked": {
+    "1": 0.62
+   }
+  },
+  {
+   "kind": "remove",
+   "cell": 70,
+   "edit": [
+    80,
+    0
+   ],
+   "layer": 0,
+   "fit_nll": 1.1932,
+   "delta_ratio": 0.636,
+   "efficacy": 1,
+   "eff_hist": 0.30000001192092896,
+   "generalisation": 0.0,
+   "specificity": 0.8485804200172424,
+   "dream50": 0.5099999904632568,
+   "dream50_unedited": 0.8899999856948853,
+   "probe_p_blocked": {
+    "0": 0.409,
+    "1": 0.687
+   }
+  },
+  {
+   "kind": "remove",
+   "cell": 70,
+   "edit": [
+    80,
+    0
+   ],
+   "layer": 1,
+   "fit_nll": 0.8466,
+   "delta_ratio": 0.788,
+   "efficacy": 1,
+   "eff_hist": 1.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.8899999856948853,
+   "dream50_unedited": 0.8899999856948853,
+   "probe_p_blocked": {
+    "1": 0.514
+   }
+  },
+  {
+   "kind": "remove",
+   "cell": 73,
+   "edit": [
+    63,
+    1
+   ],
+   "layer": 0,
+   "fit_nll": 1.2866,
+   "delta_ratio": 0.85,
+   "efficacy": 1,
+   "eff_hist": 0.20000000298023224,
+   "generalisation": 0.0,
+   "specificity": 0.8548895716667175,
+   "dream50": 0.0,
+   "dream50_unedited": 0.8100000023841858,
+   "probe_p_blocked": {
+    "0": 0.648,
+    "1": 0.98
+   }
+  },
+  {
+   "kind": "remove",
+   "cell": 73,
+   "edit": [
+    63,
+    1
+   ],
+   "layer": 1,
+   "fit_nll": 1.0535,
+   "delta_ratio": 0.776,
+   "efficacy": 1,
+   "eff_hist": 1.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.8100000023841858,
+   "dream50_unedited": 0.8100000023841858,
+   "probe_p_blocked": {
+    "1": 0.985
+   }
+  },
+  {
+   "kind": "remove",
+   "cell": 83,
+   "edit": [
+    84,
+    2
+   ],
+   "layer": 0,
+   "fit_nll": 1.008,
+   "delta_ratio": 0.642,
+   "efficacy": 1,
+   "eff_hist": 0.20000000298023224,
+   "generalisation": 0.0,
+   "specificity": 0.8144654035568237,
+   "dream50": 0.03999999910593033,
+   "dream50_unedited": 0.8299999833106995,
+   "probe_p_blocked": {
+    "0": 0.077,
+    "1": 0.155
+   }
+  },
+  {
+   "kind": "remove",
+   "cell": 83,
+   "edit": [
+    84,
+    2
+   ],
+   "layer": 1,
+   "fit_nll": 0.8096,
+   "delta_ratio": 0.795,
+   "efficacy": 1,
+   "eff_hist": 1.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.8299999833106995,
+   "dream50_unedited": 0.8299999833106995,
+   "probe_p_blocked": {
+    "1": 0.478
+   }
+  },
+  {
+   "kind": "remove",
+   "cell": 92,
+   "edit": [
+    82,
+    1
+   ],
+   "layer": 0,
+   "fit_nll": 1.6154,
+   "delta_ratio": 0.619,
+   "efficacy": 1,
+   "eff_hist": 0.10000000149011612,
+   "generalisation": 0.0,
+   "specificity": 0.8522012829780579,
+   "dream50": 0.019999999552965164,
+   "dream50_unedited": 0.9399999976158142,
+   "probe_p_blocked": {
+    "0": 0.142,
+    "1": 0.458
+   }
+  },
+  {
+   "kind": "remove",
+   "cell": 92,
+   "edit": [
+    82,
+    1
+   ],
+   "layer": 1,
+   "fit_nll": 1.3839,
+   "delta_ratio": 0.904,
+   "efficacy": 1,
+   "eff_hist": 1.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.9399999976158142,
+   "dream50_unedited": 0.9399999976158142,
+   "probe_p_blocked": {
+    "1": 0.82
+   }
+  },
+  {
+   "kind": "add",
+   "cell": 31,
+   "edit": [
+    41,
+    0
+   ],
+   "layer": 0,
+   "fit_nll": 0.0179,
+   "delta_ratio": 0.208,
+   "efficacy": 1,
+   "eff_hist": 0.4000000059604645,
+   "generalisation": 0.0,
+   "specificity": 0.9810126423835754,
+   "dream50": 0.7900000214576721,
+   "dream50_unedited": 0.8199999928474426
+  },
+  {
+   "kind": "add",
+   "cell": 31,
+   "edit": [
+    41,
+    0
+   ],
+   "layer": 1,
+   "fit_nll": 0.0348,
+   "delta_ratio": 0.838,
+   "efficacy": 1,
+   "eff_hist": 1.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.8500000238418579,
+   "dream50_unedited": 0.8199999928474426
+  },
+  {
+   "kind": "add",
+   "cell": 20,
+   "edit": [
+    30,
+    0
+   ],
+   "layer": 0,
+   "fit_nll": 0.0166,
+   "delta_ratio": 0.207,
+   "efficacy": 1,
+   "eff_hist": 0.4000000059604645,
+   "generalisation": 0.0,
+   "specificity": 0.9873816967010498,
+   "dream50": 0.7699999809265137,
+   "dream50_unedited": 0.8600000143051147
+  },
+  {
+   "kind": "add",
+   "cell": 20,
+   "edit": [
+    30,
+    0
+   ],
+   "layer": 1,
+   "fit_nll": 0.0425,
+   "delta_ratio": 0.688,
+   "efficacy": 1,
+   "eff_hist": 1.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.9399999976158142,
+   "dream50_unedited": 0.8600000143051147
+  },
+  {
+   "kind": "add",
+   "cell": 74,
+   "edit": [
+    84,
+    0
+   ],
+   "layer": 0,
+   "fit_nll": 0.0431,
+   "delta_ratio": 0.212,
+   "efficacy": 1,
+   "eff_hist": 0.30000001192092896,
+   "generalisation": 0.0,
+   "specificity": 0.965299665927887,
+   "dream50": 0.1899999976158142,
+   "dream50_unedited": 0.7200000286102295
+  },
+  {
+   "kind": "add",
+   "cell": 74,
+   "edit": [
+    84,
+    0
+   ],
+   "layer": 1,
+   "fit_nll": 0.0234,
+   "delta_ratio": 0.652,
+   "efficacy": 1,
+   "eff_hist": 1.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.7799999713897705,
+   "dream50_unedited": 0.7200000286102295
+  },
+  {
+   "kind": "add",
+   "cell": 65,
+   "edit": [
+    75,
+    0
+   ],
+   "layer": 0,
+   "fit_nll": 0.0332,
+   "delta_ratio": 0.291,
+   "efficacy": 1,
+   "eff_hist": 0.5,
+   "generalisation": 0.0,
+   "specificity": 0.9526813626289368,
+   "dream50": 0.27000001072883606,
+   "dream50_unedited": 0.7699999809265137
+  },
+  {
+   "kind": "add",
+   "cell": 65,
+   "edit": [
+    75,
+    0
+   ],
+   "layer": 1,
+   "fit_nll": 0.0383,
+   "delta_ratio": 0.593,
+   "efficacy": 1,
+   "eff_hist": 1.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.8100000023841858,
+   "dream50_unedited": 0.7699999809265137
+  },
+  {
+   "kind": "add",
+   "cell": 98,
+   "edit": [
+    88,
+    1
+   ],
+   "layer": 0,
+   "fit_nll": 0.0244,
+   "delta_ratio": 0.281,
+   "efficacy": 1,
+   "eff_hist": 0.10000000149011612,
+   "generalisation": 0.0,
+   "specificity": 0.9684542417526245,
+   "dream50": 0.6399999856948853,
+   "dream50_unedited": 0.8399999737739563
+  },
+  {
+   "kind": "add",
+   "cell": 98,
+   "edit": [
+    88,
+    1
+   ],
+   "layer": 1,
+   "fit_nll": 0.0416,
+   "delta_ratio": 0.797,
+   "efficacy": 1,
+   "eff_hist": 1.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.8600000143051147,
+   "dream50_unedited": 0.8399999737739563
+  },
+  {
+   "kind": "add",
+   "cell": 75,
+   "edit": [
+    85,
+    0
+   ],
+   "layer": 0,
+   "fit_nll": 0.0317,
+   "delta_ratio": 0.299,
+   "efficacy": 1,
+   "eff_hist": 0.30000001192092896,
+   "generalisation": 0.0,
+   "specificity": 0.9335442781448364,
+   "dream50": 0.38999998569488525,
+   "dream50_unedited": 0.800000011920929
+  },
+  {
+   "kind": "add",
+   "cell": 75,
+   "edit": [
+    85,
+    0
+   ],
+   "layer": 1,
+   "fit_nll": 0.0418,
+   "delta_ratio": 0.937,
+   "efficacy": 1,
+   "eff_hist": 1.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.8299999833106995,
+   "dream50_unedited": 0.800000011920929
+  },
+  {
+   "kind": "add",
+   "cell": 37,
+   "edit": [
+    47,
+    0
+   ],
+   "layer": 0,
+   "fit_nll": 0.0239,
+   "delta_ratio": 0.256,
+   "efficacy": 1,
+   "eff_hist": 0.6000000238418579,
+   "generalisation": 0.0,
+   "specificity": 0.9683544039726257,
+   "dream50": 0.3400000035762787,
+   "dream50_unedited": 0.7599999904632568
+  },
+  {
+   "kind": "add",
+   "cell": 37,
+   "edit": [
+    47,
+    0
+   ],
+   "layer": 1,
+   "fit_nll": 0.0423,
+   "delta_ratio": 0.649,
+   "efficacy": 1,
+   "eff_hist": 1.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.7799999713897705,
+   "dream50_unedited": 0.7599999904632568
+  },
+  {
+   "kind": "add",
+   "cell": 18,
+   "edit": [
+    28,
+    0
+   ],
+   "layer": 0,
+   "fit_nll": 0.0406,
+   "delta_ratio": 0.348,
+   "efficacy": 1,
+   "eff_hist": 0.4000000059604645,
+   "generalisation": 0.0,
+   "specificity": 0.8987341523170471,
+   "dream50": 0.25,
+   "dream50_unedited": 0.7900000214576721
+  },
+  {
+   "kind": "add",
+   "cell": 18,
+   "edit": [
+    28,
+    0
+   ],
+   "layer": 1,
+   "fit_nll": 0.0482,
+   "delta_ratio": 0.69,
+   "efficacy": 1,
+   "eff_hist": 1.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.8700000047683716,
+   "dream50_unedited": 0.7900000214576721
+  },
+  {
+   "kind": "add",
+   "cell": 38,
+   "edit": [
+    48,
+    0
+   ],
+   "layer": 0,
+   "fit_nll": 0.0434,
+   "delta_ratio": 0.202,
+   "efficacy": 1,
+   "eff_hist": 0.20000000298023224,
+   "generalisation": 0.0,
+   "specificity": 0.9746835231781006,
+   "dream50": 0.7799999713897705,
+   "dream50_unedited": 0.8100000023841858
+  },
+  {
+   "kind": "add",
+   "cell": 38,
+   "edit": [
+    48,
+    0
+   ],
+   "layer": 1,
+   "fit_nll": 0.045,
+   "delta_ratio": 0.949,
+   "efficacy": 1,
+   "eff_hist": 1.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.8299999833106995,
+   "dream50_unedited": 0.8100000023841858
+  },
+  {
+   "kind": "add",
+   "cell": 8,
+   "edit": [
+    18,
+    0
+   ],
+   "layer": 0,
+   "fit_nll": 0.0464,
+   "delta_ratio": 0.493,
+   "efficacy": 1,
+   "eff_hist": 0.30000001192092896,
+   "generalisation": 0.0,
+   "specificity": 0.8264984488487244,
+   "dream50": 0.11999999731779099,
+   "dream50_unedited": 0.8600000143051147
+  },
+  {
+   "kind": "add",
+   "cell": 8,
+   "edit": [
+    18,
+    0
+   ],
+   "layer": 1,
+   "fit_nll": 0.0349,
+   "delta_ratio": 0.777,
+   "efficacy": 1,
+   "eff_hist": 1.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.9200000166893005,
+   "dream50_unedited": 0.8600000143051147
+  },
+  {
+   "kind": "add",
+   "cell": 89,
+   "edit": [
+    99,
+    0
+   ],
+   "layer": 0,
+   "fit_nll": 0.0456,
+   "delta_ratio": 0.213,
+   "efficacy": 1,
+   "eff_hist": 0.4000000059604645,
+   "generalisation": 0.0,
+   "specificity": 0.9779179692268372,
+   "dream50": 0.3799999952316284,
+   "dream50_unedited": 0.8999999761581421
+  },
+  {
+   "kind": "add",
+   "cell": 89,
+   "edit": [
+    99,
+    0
+   ],
+   "layer": 1,
+   "fit_nll": 0.0297,
+   "delta_ratio": 0.902,
+   "efficacy": 1,
+   "eff_hist": 1.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.9200000166893005,
+   "dream50_unedited": 0.8999999761581421
+  },
+  {
+   "kind": "add",
+   "cell": 11,
+   "edit": [
+    21,
+    0
+   ],
+   "layer": 0,
+   "fit_nll": 0.0073,
+   "delta_ratio": 0.205,
+   "efficacy": 1,
+   "eff_hist": 0.6000000238418579,
+   "generalisation": 0.0,
+   "specificity": 0.9747633934020996,
+   "dream50": 0.3199999928474426,
+   "dream50_unedited": 0.8100000023841858
+  },
+  {
+   "kind": "add",
+   "cell": 11,
+   "edit": [
+    21,
+    0
+   ],
+   "layer": 1,
+   "fit_nll": 0.043,
+   "delta_ratio": 0.631,
+   "efficacy": 1,
+   "eff_hist": 1.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.8500000238418579,
+   "dream50_unedited": 0.8100000023841858
+  },
+  {
+   "kind": "add",
+   "cell": 81,
+   "edit": [
+    91,
+    0
+   ],
+   "layer": 0,
+   "fit_nll": 0.0327,
+   "delta_ratio": 0.217,
+   "efficacy": 1,
+   "eff_hist": 0.4000000059604645,
+   "generalisation": 0.0,
+   "specificity": 0.9936708807945251,
+   "dream50": 0.6100000143051147,
+   "dream50_unedited": 0.8700000047683716
+  },
+  {
+   "kind": "add",
+   "cell": 81,
+   "edit": [
+    91,
+    0
+   ],
+   "layer": 1,
+   "fit_nll": 0.0332,
+   "delta_ratio": 0.817,
+   "efficacy": 1,
+   "eff_hist": 1.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.8700000047683716,
+   "dream50_unedited": 0.8700000047683716
+  },
+  {
+   "kind": "add",
+   "cell": 10,
+   "edit": [
+    20,
+    0
+   ],
+   "layer": 0,
+   "fit_nll": 0.0416,
+   "delta_ratio": 0.207,
+   "efficacy": 1,
+   "eff_hist": 0.4000000059604645,
+   "generalisation": 0.0,
+   "specificity": 0.9684542417526245,
+   "dream50": 0.36000001430511475,
+   "dream50_unedited": 0.8799999952316284
+  },
+  {
+   "kind": "add",
+   "cell": 10,
+   "edit": [
+    20,
+    0
+   ],
+   "layer": 1,
+   "fit_nll": 0.0249,
+   "delta_ratio": 0.816,
+   "efficacy": 1,
+   "eff_hist": 1.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.8999999761581421,
+   "dream50_unedited": 0.8799999952316284
+  },
+  {
+   "kind": "add",
+   "cell": 48,
+   "edit": [
+    58,
+    0
+   ],
+   "layer": 0,
+   "fit_nll": 0.0201,
+   "delta_ratio": 0.261,
+   "efficacy": 1,
+   "eff_hist": 0.30000001192092896,
+   "generalisation": 0.0,
+   "specificity": 0.9905063509941101,
+   "dream50": 0.75,
+   "dream50_unedited": 0.8999999761581421
+  },
+  {
+   "kind": "add",
+   "cell": 48,
+   "edit": [
+    58,
+    0
+   ],
+   "layer": 1,
+   "fit_nll": 0.0434,
+   "delta_ratio": 0.773,
+   "efficacy": 1,
+   "eff_hist": 1.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.8999999761581421,
+   "dream50_unedited": 0.8999999761581421
+  },
+  {
+   "kind": "add",
+   "cell": 85,
+   "edit": [
+    95,
+    0
+   ],
+   "layer": 0,
+   "fit_nll": 0.039,
+   "delta_ratio": 0.369,
+   "efficacy": 1,
+   "eff_hist": 0.30000001192092896,
+   "generalisation": 0.0,
+   "specificity": 0.9778481125831604,
+   "dream50": 0.5600000023841858,
+   "dream50_unedited": 0.8100000023841858
+  },
+  {
+   "kind": "add",
+   "cell": 85,
+   "edit": [
+    95,
+    0
+   ],
+   "layer": 1,
+   "fit_nll": 0.0277,
+   "delta_ratio": 1.009,
+   "efficacy": 1,
+   "eff_hist": 1.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.8299999833106995,
+   "dream50_unedited": 0.8100000023841858
+  },
+  {
+   "kind": "add",
+   "cell": 88,
+   "edit": [
+    98,
+    0
+   ],
+   "layer": 0,
+   "fit_nll": 0.0471,
+   "delta_ratio": 0.461,
+   "efficacy": 1,
+   "eff_hist": 0.5,
+   "generalisation": 0.0,
+   "specificity": 0.8322784900665283,
+   "dream50": 0.09000000357627869,
+   "dream50_unedited": 0.7900000214576721
+  },
+  {
+   "kind": "add",
+   "cell": 88,
+   "edit": [
+    98,
+    0
+   ],
+   "layer": 1,
+   "fit_nll": 0.0306,
+   "delta_ratio": 1.017,
+   "efficacy": 1,
+   "eff_hist": 1.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.800000011920929,
+   "dream50_unedited": 0.7900000214576721
+  },
+  {
+   "kind": "add",
+   "cell": 23,
+   "edit": [
+    33,
+    0
+   ],
+   "layer": 0,
+   "fit_nll": 0.048,
+   "delta_ratio": 0.338,
+   "efficacy": 1,
+   "eff_hist": 0.6000000238418579,
+   "generalisation": 0.0,
+   "specificity": 0.8580441474914551,
+   "dream50": 0.07000000029802322,
+   "dream50_unedited": 0.8100000023841858
+  },
+  {
+   "kind": "add",
+   "cell": 23,
+   "edit": [
+    33,
+    0
+   ],
+   "layer": 1,
+   "fit_nll": 0.0329,
+   "delta_ratio": 0.912,
+   "efficacy": 1,
+   "eff_hist": 1.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.9100000262260437,
+   "dream50_unedited": 0.8100000023841858
+  },
+  {
+   "kind": "add",
+   "cell": 44,
+   "edit": [
+    54,
+    0
+   ],
+   "layer": 0,
+   "fit_nll": 0.0215,
+   "delta_ratio": 0.264,
+   "efficacy": 1,
+   "eff_hist": 0.0,
+   "generalisation": 0.0,
+   "specificity": 0.9683544039726257,
+   "dream50": 0.6700000166893005,
+   "dream50_unedited": 0.8299999833106995
+  },
+  {
+   "kind": "add",
+   "cell": 44,
+   "edit": [
+    54,
+    0
+   ],
+   "layer": 1,
+   "fit_nll": 0.0382,
+   "delta_ratio": 0.819,
+   "efficacy": 1,
+   "eff_hist": 1.0,
+   "generalisation": 0.0,
+   "specificity": 1.0,
+   "dream50": 0.8899999856948853,
+   "dream50_unedited": 0.8299999833106995
+  }
+ ]
+}

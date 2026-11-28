@@ -1,0 +1,11 @@
+grid_complex_s0: 4.809M params, device mps, resuming at step 0
+step 500 loss 0.0021 val_state_acc 1.0000 lr 4.88e-04 elapsed 56s
+step 1000 loss 0.0009 val_state_acc 1.0000 lr 4.52e-04 elapsed 110s
+step 1500 loss 0.0006 val_state_acc 1.0000 lr 3.97e-04 elapsed 173s
+step 2000 loss 0.0005 val_state_acc 1.0000 lr 3.27e-04 elapsed 239s
+step 2500 loss 0.0004 val_state_acc 1.0000 lr 2.50e-04 elapsed 299s
+step 3000 loss 0.0004 val_state_acc 1.0000 lr 1.73e-04 elapsed 347s
+step 3500 loss 0.0003 val_state_acc 1.0000 lr 1.03e-04 elapsed 403s
+step 4000 loss 0.0003 val_state_acc 1.0000 lr 4.78e-05 elapsed 450s
+step 4500 loss 0.0003 val_state_acc 1.0000 lr 1.23e-05 elapsed 501s
+step 5000 loss 0.0003 val_state_acc 1.0000 lr 4.93e-11 elapsed 547s

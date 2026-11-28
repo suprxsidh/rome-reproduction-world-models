@@ -1,0 +1,3 @@
+ball_complex_s1 next_vy    majority 0.198 | L-1=0.198  L0=0.574  L1=0.715  L2=0.988  L3=0.985  L4=0.976  L5=0.973
+ball_complex_s1 cur_vy     majority 0.094 | L-1=0.087  L0=0.599  L1=0.741  L2=0.996  L3=0.993  L4=0.986  L5=0.980
+ball_complex_s1 bounce     majority 0.894 | L-1=0.894  L0=0.900  L1=0.919  L2=0.985  L3=0.986  L4=0.989  L5=0.991
