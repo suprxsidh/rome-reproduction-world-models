@@ -2,7 +2,7 @@
 
 ## What this is
 
-This repo tests whether the ROME method (Meng et al. 2022) works on small transformer world models. ROME finds where a model stores a fact and edits it with a rank-one weight change. We train tiny transformers on three simulated worlds: a grid, a bouncing ball, and a lane-crossing game. We then run the four checks from the paper on each world. Pass marks were fixed before we saw results. Everything runs on a laptop. Checkpoints and data are not in the repo.
+This repo tests whether the ROME method (Meng et al. 2022) works on small transformer world models. ROME finds where a model stores a fact and edits it with a rank-one weight change. We train tiny transformers on three simulated worlds: a grid, a bouncing ball, and a lane-crossing game. We then run the four checks from the paper on each world. Pass marks were fixed after the first seed and before the multi-seed runs and the lanes world. Everything runs on a laptop. Checkpoints and data are not in the repo.
 
 ## Results (larger 6-layer models, 3 seeds)
 
@@ -15,6 +15,10 @@ Pass marks: R1 MLP repair at least 50%. R2 best edit layer within 1 of traced la
 | lanes | pass, 98% at L5 | fail, best L1-3 | pass, 98/96/100 | fail |
 
 Repair % counts how much of the correct answer an MLP restores after noise. Scores are percent of cases.
+
+![Best edit layer across seeds for each world](results/figs/fig_seeds_layer.png)
+
+*Best edit layer per seed, by world.*
 
 ## Findings
 

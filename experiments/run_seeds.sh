@@ -2,7 +2,7 @@
 # Seeds 1-2: ROME + FT edit runs. Safe to stop and rerun: skips runs whose result file exists
 # (results are written only at the end of a run, so an existing file is a finished run).
 # Usage: zsh experiments/run_seeds.sh
-P=~/coding-projects/world-model-rewrite; PY=$P/.venv/bin/python
+P="${0:A:h:h}"; PY=$P/.venv/bin/python
 for s in 1 2; do for f in grid_simple grid_complex ball_simple ball_complex; do
   c=$P/results/ckpt/${f}_s$s.pt
   if [ ${f%%_*} = ball ]; then rome_args=(rome 20); rome_out=${f}_s${s}_rome_p20; else rome_args=(rome); rome_out=${f}_s${s}_rome; fi
