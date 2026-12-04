@@ -57,7 +57,7 @@ python analysis/seed_table.py
 python analysis/e8_table.py
 ```
 
-The shell runners assume a `.venv` and the repo at `~/coding-projects/world-model-rewrite`. Edit the path in each runner first.
+The shell runners assume a `.venv` in the repo root.
 
 ## Repo layout
 
