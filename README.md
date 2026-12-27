@@ -37,7 +37,7 @@ Small 2-layer models fail R1 in grid and ball. Attention does the work there.
 - More than 3 seeds.
 - Other worlds or real language models.
 
-The lanes world is our own design, not from the paper. Its results are less well checked than grid and ball.
+The lanes world is modelled on Crossy Road, not from the paper. Its results are less well checked than grid and ball.
 
 ## How to rerun
 
