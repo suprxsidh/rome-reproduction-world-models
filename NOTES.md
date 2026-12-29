@@ -2,36 +2,17 @@
 
 Started: 2026-11-22. Milestone: M0 (setup and foundations).
 
-## Level assessment
-- Python: reads it, drives Claude Code, does not write it by hand.
-- Maths: vectors, matrices, derivatives seen 2-3 years ago. Rusty.
-- ML: intermediate user-level exposure (builds with AI). No hand-trained models.
-- PyTorch: used only through AI.
-- Session length: 1-hour bursts.
-- Goal: really understand the paper-style project. Wants short chunks of text (low attention span), reads every word. Will ask doubts himself.
-
-## Concepts covered
-(none yet)
-
-## Quiz log
-(none yet)
-
+## E2 and E3 log
 - E2 full (paper-faithful ROME, CounterFact, 50 cases/layer): best layer 0, S 83.3, ES 100, PS 100, NS 62.4 (unedited NS 72.8). Paper GPT-2 XL: S 89.2, NS 75.4. Spill grows with depth. Layer 11 edit does nothing (no later layer reads it) = sanity check passed.
 - E3: maze 10x10 (20 walls), ball 32x32 (energy-exact bounce; mirrored bounce drifted past token limit). Ball data uses burn-in starts (else dreams broke after context reset: 48% -> 99.6%).
 - 4 models (simple 2L/64 0.12M, complex 6L/256 4.8M): all 100% held-out next-state. 50-step dreams error-free: grid 100/100, ball simple 99.6, ball complex 100.
 - Memory incident: 3 parallel jobs summed 6.8 GB. Fix: chunked eval, MPS cap 2 GB/run, sum all jobs before starting one.
-
-## Open confusions
-(none yet)
 
 ## Results so far (2026-11-24)
 - E1 causal tracing, GPT-2 small, 17 facts: single-layer MLP repair at last subject token works only at layer 0 (mean score 0.29; 16 of 17 facts). Layers 1-11 give ~0. Late attention (layer 9) moves the fact to the last token. Differs from the paper (mid layers, GPT-2 XL). Layer 0 may only assemble "Lou"+"vre", not store the fact.
 - E2 ROME edit, Louvre: Paris -> Rome, layers 0,1,2,4,6,8 (one fact, 3 paraphrases, 6 neighbours). Edit works at all layers (P(Rome) 0.92-0.99). Layer 0: least spill (avg neighbour change 0.002) but 1 of 3 paraphrases fails (0.03). Layer 6: paraphrases 0.98/0.98/0.69 but more spill (0.070). Update is rank one (2nd singular value 0.0).
 - Files: rome/causal_trace.py, avg_trace.py, avg_trace_w1.py, export_viz.py, rome_edit.py; results/how_it_works.html (explainer page); papers/rome_2202.05262.pdf.
 - Deviation from paper: delta fitted on the plain prompt only (no prefix averaging, no KL term); position 0 excluded from key covariance.
-
-## Open confusions
-- User asked for plainer explanations of attention, LayerNorm, "measuring a component". Revisit later (his words: "ill come back to the explanation part later").
 
 ## Where we left off / next step
 E2 final (500 cases, layer 0, 95% CI): unedited S 33.6 ES 25.2 PS 28.1 NS 71.0; edited S 84.1 ES 100.0 PS 99.0±0.6 NS 64.2±2.9. Next: E4 (locate rules in 4 models).

@@ -82,6 +82,14 @@ The shell runners assume a `.venv` in the repo root.
 - `results/e4`, `e5`, `e8`: result JSON. `results/e5/seed_table.md` and `results/e8/e8_table.md` are the locked tables.
 - `NOTES.md`: full results log. `E8_SPEC.md`: lanes design.
 
+## How Claude was used
+
+I built this project with Claude Code, and the commits credit it as co-author.
+
+- **My part:** the goal of testing ROME on world models instead of a language model, comparing a small and a larger model on each world, the full GPT-2 replication, the lanes world idea, and the scope at each step.
+- **Claude's part:** it wrote the code, ran the experiments and drafted the notes, under my direction.
+- **Checks:** multiple seeds, unedited baselines and pass marks. A separate Claude review of the code found deviations from the paper. They were fixed or documented, and the GPT-2 run was repeated with the same scores. See the code review section in `NOTES.md`.
+
 ## Citations
 
 - Meng, K., Bau, D., Andonian, A., Belinkov, Y. (2022). Locating and Editing Factual Associations in GPT. NeurIPS. arXiv:2202.05262.
