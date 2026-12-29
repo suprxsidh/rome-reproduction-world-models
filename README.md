@@ -20,6 +20,18 @@ Repair % counts how much of the correct answer an MLP restores after noise. Scor
 
 *Best edit layer per seed, by world.*
 
+## Paper check on GPT-2 small
+
+We also reimplemented ROME from the paper and ran it on GPT-2 small (500 CounterFact edits, layer 0). ES is edit success, PS is success on paraphrases, NS is neighbouring facts left correct, and S is their harmonic mean.
+
+| Model | S | ES | PS | NS |
+|---|---|---|---|---|
+| GPT-2 small, unedited | 33.6 | 25.2 | 28.1 | 71.0 |
+| GPT-2 small, ROME (ours) | 84.1 | 100.0 | 99.0 | 64.2 |
+| GPT-2 XL, ROME (paper) | 89.2 | 100.0 | 96.4 | 75.4 |
+
+Edits land and carry over to paraphrases, but neighbouring facts suffer more than in the paper. Tracing also differs: on 17 facts, single-layer MLP repair worked only at layer 0, not in the middle layers. We did not run the paper's fluency and consistency metrics.
+
 ## Findings
 
 1. Rules are computed at the prediction token. In lanes, attention in layers 1-3 moves the facts to that token. MLPs in layers 3-5 then decide. MLPs at the water token do nothing.
@@ -32,10 +44,10 @@ Small 2-layer models fail R1 in grid and ball. Attention does the work there.
 ## Not tested
 
 - MEMIT or other batch editing methods.
-- Models larger than 6 layers and 256 dimensions.
+- World models larger than 6 layers and 256 dimensions.
 - FT+L (fine-tuning with a norm limit) in lanes. We ran it on grid and ball only.
 - More than 3 seeds.
-- Other worlds or real language models.
+- Other worlds, or language models larger than GPT-2 small.
 
 The lanes world is modelled on Crossy Road, not from the paper. Its results are less well checked than grid and ball.
 
@@ -53,6 +65,7 @@ python experiments/e5_edit.py results/ckpt/ball_complex_s1.pt rome 20
 zsh experiments/run_seeds.sh
 zsh experiments/run_e8.sh
 zsh experiments/run_e8b.sh
+python rome/rome_full.py --layers 0 --n 500 --tag rerun
 python analysis/seed_table.py
 python analysis/e8_table.py
 ```

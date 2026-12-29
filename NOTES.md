@@ -95,7 +95,7 @@ Full table: `results/e5/paper_table.md`. Figure: `results/figs/fig_layer_sweep.p
 
 ## Seeds 1-2 (running 2026-11-26)
 All 8 models trained, traced, probed (16:34). Edit runs: `zsh experiments/run_seeds.sh` (resumable, skips finished runs).
-Pass marks fixed before results: R1 MLP repair >=50%, peak layer +-1 across seeds; R2 best edit layer within 1 of traced;
+Pass marks fixed after seed 0, before seeds 1-2 and the lanes world: R1 MLP repair >=50%, peak layer +-1 across seeds; R2 best edit layer within 1 of traced;
 R3 ES>=95, PS>=90, NS>=95 at best layer; R4 ROME S >= FT S and ROME NS > FT NS. Must hold on every seed.
 
 ## Seeds 0-2 verdict (2026-11-26, done 17:39)
